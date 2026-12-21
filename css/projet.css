@@ -1,0 +1,107 @@
+/* ===================================================================
+   Page « Projet » : cahier d'étude en réseaux de concepts
+   (s'ajoute à style.css, réutilise ses variables)
+   =================================================================== */
+.projet { padding-top: 1.5rem; padding-bottom: 3rem; }
+
+.onglets {
+  position: sticky; top: var(--haut-entete, 62px); z-index: 20;
+  display: flex; gap: 0.35rem; overflow-x: auto;
+  background: var(--blanc); padding: 0.6rem 0; margin-bottom: 1rem;
+  border-bottom: 1px solid #d8d8d8;
+}
+.onglets a {
+  white-space: nowrap; padding: 0.5rem 0.95rem; border-radius: 8px;
+  background: var(--gris-clair); color: var(--bleu-fonce); font-weight: 600; font-size: 0.95rem;
+}
+.onglets a:hover { background: var(--bleu-clair); text-decoration: none; }
+.onglets a[aria-current] { background: var(--bleu-fonce); color: var(--blanc); }
+
+.etape { max-width: 900px; margin: 0 auto; padding: 1rem 0 2rem; scroll-margin-top: 170px; }
+.etape:focus { outline: none; }
+.js-projet .etape:not(.active) { display: none; }
+.etape [hidden] { display: none !important; }
+
+.boutons { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.projet .btn { border: none; cursor: pointer; font-family: inherit; font-size: 1rem; }
+.projet .btn-contour { background: var(--blanc); border: 2px solid var(--bleu); color: var(--bleu); }
+.cahier-equipe {
+  background: var(--bleu-clair); border-radius: var(--rayon); padding: 1.2rem 1.4rem; margin: 1.6rem 0;
+}
+.cahier-equipe h3 { margin-top: 0; }
+.note-site { font-size: 0.9rem; color: var(--gris); }
+
+.deplier { border: 1px solid #cfdce5; border-radius: var(--rayon); padding: 0.7rem 1rem; margin: 1rem 0; }
+.deplier summary { cursor: pointer; font-weight: 700; color: var(--bleu); }
+.deplier[open] summary { margin-bottom: 0.7rem; }
+.grille { min-width: 780px; font-size: 0.88rem; }
+.grille tbody th { background: var(--bleu-clair); width: 18%; }
+
+/* Axe recul / progrès */
+.evenements { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 1rem; }
+.evenement { border: 1px solid #d8d8d8; border-radius: var(--rayon); padding: 1rem 1.1rem; display: flex; flex-direction: column; }
+.evenement .annees { font-weight: 800; color: var(--bleu); font-size: 1.15rem; }
+.evenement p { font-size: 0.95rem; flex: 1; }
+.evenement input { width: 100%; accent-color: var(--bleu); height: 28px; }
+.axe-bornes { display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--gris); }
+.axe-bornes output { font-weight: 700; color: var(--bleu-fonce); }
+.retour-axe:not(:empty) { background: #fdf6e3; border-radius: 8px; padding: 0.8rem 1rem; margin-top: 1rem; }
+
+.figure-projet { padding: 0.8rem; box-shadow: none; }
+.figure-projet img { background: var(--blanc); }
+.figure-projet figcaption { border-top: none; padding: 0.4rem 0 0; font-weight: 600; }
+.deux-liens { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.8rem; }
+.deux-liens p { background: var(--gris-clair); border-radius: 8px; padding: 0.7rem 1rem; }
+.deux-liens span { display: block; font-weight: 700; font-size: 0.85rem; color: var(--rouge); }
+.deux-liens p + p span { color: #1b5e20; }
+
+/* Atelier de réseau */
+.atelier { border: 1px solid #cfdce5; border-radius: var(--rayon); padding: 0.9rem; margin: 1rem 0; }
+.toile { position: relative; height: 420px; background: #f7fafc; border-radius: 8px; overflow: hidden; }
+.toile svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.toile svg text { font: italic 14px "Segoe UI", Tahoma, sans-serif; fill: var(--gris-fonce); paint-order: stroke; stroke: #f7fafc; stroke-width: 6px; stroke-linejoin: round; }
+.boite {
+  position: absolute; transform: translate(-50%, -50%); width: 150px; padding: 0.5rem 0.4rem;
+  background: var(--blanc); border: 2px solid var(--bleu-fonce); border-radius: 8px;
+  font-family: inherit; font-weight: 600; font-size: 0.88rem; line-height: 1.25; text-align: center; color: var(--gris-fonce);
+  cursor: grab; touch-action: none; user-select: none;
+}
+.boite:active { cursor: grabbing; }
+.ajout-lien { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: 0.7rem; align-items: end; margin-top: 0.9rem; }
+.projet label { font-weight: 600; font-size: 0.92rem; }
+.projet select, .projet input[type="text"], .projet input[type="url"], .apa input {
+  display: block; width: 100%; margin-top: 0.25rem; padding: 0.55rem 0.6rem;
+  border: 1px solid #8aa3b3; border-radius: 6px; font: inherit; font-weight: 400; background: var(--blanc); color: var(--gris-fonce);
+}
+.phrases:not(:empty) { margin-top: 0.8rem !important; }
+.phrases button { border: none; background: none; color: var(--rouge); cursor: pointer; font: inherit; font-size: 0.88rem; text-decoration: underline; }
+.atelier .msg { min-height: 1.5rem; margin: 0.4rem 0 0; font-size: 0.92rem; color: var(--rouge); }
+
+.a-cocher { list-style: none; margin-left: 0 !important; }
+.a-cocher label { display: flex; gap: 0.6rem; font-weight: 400; font-size: 1rem; cursor: pointer; padding: 0.2rem 0; }
+.a-cocher input { width: 20px; height: 20px; flex: none; margin-top: 0.2rem; accent-color: var(--bleu); }
+
+/* Fiches de réalité */
+.choix-realite { background: var(--bleu-clair); border-radius: var(--rayon); padding: 1rem 1.2rem; }
+.fiche { border: 1px solid #cfdce5; border-radius: var(--rayon); padding: 1.2rem 1.4rem; margin: 1.2rem 0; }
+.fiche h3 { margin-top: 0; font-size: 1.35rem; }
+.fiche h4 { margin: 1rem 0 0.3rem; }
+.fiche-changement { font-size: 1.1rem; }
+.fiche .amorces { margin-left: 0 !important; }
+.fiche-sources { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0 1.6rem; }
+.fiche-sources ul { margin-left: 1.1rem; }
+
+/* Références APA */
+.apa { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.8rem 1rem; margin-bottom: 1rem; }
+.apa-sortie { font-size: 1.05rem; overflow-wrap: anywhere; min-height: 1.6rem; }
+.apa-note:not(:empty) { color: var(--rouge); font-weight: 600; }
+
+@media (max-width: 720px) {
+  .ajout-lien { grid-template-columns: 1fr; }
+  .boite { width: 112px; font-size: 0.78rem; }
+  .toile { height: 460px; }
+}
+@media print {
+  .onglets, .atelier, .apa, .apa-copier, .vider { display: none !important; }
+  .js-projet .etape:not(.active) { display: none; }
+}
