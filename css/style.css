@@ -888,6 +888,11 @@ tbody tr:nth-child(even) {
   transition: transform var(--transition), box-shadow var(--transition);
 }
 
+/* La recherche masque les cartes avec l'attribut hidden */
+.doc-carte[hidden] {
+  display: none;
+}
+
 .doc-carte:hover {
   transform: translateY(-4px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.13);
