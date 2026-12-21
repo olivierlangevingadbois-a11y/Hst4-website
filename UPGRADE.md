@@ -53,6 +53,12 @@
   de fausses « photos historiques » : les documents d'époque viennent de la banque.
   Intégration au retour des fichiers.
 
+- [x] **Étape 11 : projet « Notre cahier d'étude »** (`pages/projet.html`,
+  `css/projet.css`, `js/projet.js`, `gabarits/cahier-equipe.pptx`) : consignes par
+  période, 12 fiches de départ, atelier de réseau, références APA. Lien direct vers
+  une recherche dans la banque de documents (`?q=mots`). Ne jamais publier les
+  corrigés ou le guide de l'enseignant dans ce dépôt : le site est public.
+
 ## Notes de contexte
 
 - 435 documents dans la banque (`data/repertoire_images.json`), tous d'origine

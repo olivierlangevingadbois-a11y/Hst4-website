@@ -245,6 +245,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
     champRecherche.addEventListener("input", filtrer);
     if (filtreDossier) filtreDossier.addEventListener("change", filtrer);
+
+    // Lien direct vers une recherche : documents-periode-4.html?q=oka
+    const motsAdresse = new URLSearchParams(location.search).get("q");
+    if (motsAdresse) {
+      champRecherche.value = motsAdresse;
+      filtrer();
+    }
   }
 
   // --- Visionneuse d'images (lightbox) ---

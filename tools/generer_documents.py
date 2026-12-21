@@ -34,6 +34,7 @@ def menu(active):
         <li><a href="documents.html"{cls('documents')}>Documents</a></li>
         <li><a href="methode.html"{cls('methode')}>Méthode</a></li>
         <li><a href="revision.html"{cls('revision')}>Révision</a></li>
+        <li><a href="projet.html">Projet</a></li>
       </ul>"""
 
 def header(title, desc, active):

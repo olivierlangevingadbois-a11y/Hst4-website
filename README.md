@@ -32,7 +32,8 @@ interactifs.
 │   ├── documents-periode-3.html Galerie de documents (119)
 │   ├── documents-periode-4.html Galerie de documents (80)
 │   ├── methode.html             Méthode historique
-│   └── revision.html            Quiz de révision interactifs
+│   ├── revision.html            Quiz de révision interactifs
+│   └── projet.html              Projet d'équipe : cahier d'étude en réseaux
 ├── css/
 │   └── style.css                Feuille de style (responsive)
 ├── js/
@@ -56,6 +57,19 @@ n'est copié dans le dépôt). Pour régénérer après une mise à jour du JSON
 ```bash
 python3 tools/generer_documents.py
 ```
+
+## Projet : cahier d'étude en réseaux de concepts
+
+La page `pages/projet.html` guide les élèves pendant 4 périodes. Elle utilise
+`css/projet.css` et `js/projet.js`. Le travail des élèves se fait dans
+`gabarits/cahier-equipe.pptx`, qu'ils gardent dans leur OneDrive : le site
+n'envoie ni n'enregistre aucune donnée d'élève.
+
+Deux boutons sont cachés tant que leur lien est vide. Pour les activer, colle les
+adresses en haut de `js/projet.js`, dans `LIENS_PROJET` :
+
+- `devoirTeams` : le lien du devoir Teams (une copie du cahier par équipe);
+- `dossierClasse` : le dossier partagé avec tous les réseaux, pour la période 4.
 
 ## Technologies
 

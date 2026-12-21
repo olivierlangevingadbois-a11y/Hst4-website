@@ -695,7 +695,7 @@ tbody tr:nth-child(even) {
   }
 }
 
-@media (max-width: 720px) {
+@media (max-width: 1000px) {
   .btn-menu {
     display: block;
   }
@@ -716,6 +716,9 @@ tbody tr:nth-child(even) {
   .menu a {
     padding: 0.7rem 0.6rem;
   }
+}
+
+@media (max-width: 720px) {
   .hero h1 {
     font-size: 1.8rem;
   }
