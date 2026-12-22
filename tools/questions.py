@@ -82,23 +82,17 @@ class Redacteur:
     """Transforme le texte de contenu/ en HTML."""
 
     n = ""  # numéro de la période, s'il y a lieu
-
-    def __init__(self):
-        self.lexique = {}
+    docs_partiels = False  # vrai si une question « docs » peut ne proposer qu'une partie du dossier
 
     # ---------- texte ----------
+    def concept(self, forme, cle):
+        """Mot cliquable; les pages de période ajoutent la définition (tools/lexique.py)."""
+        return forme
+
     def ligne(self, s, concepts=True):
         s = esc(s).replace("&#x27;", "’").replace("&quot;", '"')
         s = s.replace("'", "’")
-
-        def concept(m):
-            mot, definition = m.group(1), m.group(2)
-            if not concepts:
-                return mot
-            self.lexique.setdefault(mot, definition)
-            return (f'<button type="button" class="mot" data-def="{esc(definition)}">{mot}</button>')
-
-        s = re.sub(r"\[\[(.+?)\|(.+?)\]\]", concept, s)
+        s = re.sub(r"\[\[(.+?)\|(.+?)\]\]", lambda m: self.concept(m.group(1), m.group(2)) if concepts else m.group(1), s)
         s = re.sub(r"\*\*\*(.+?)\*\*\*", r"<strong><em>\1</em></strong>", s)
         s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
         s = re.sub(r"\*(.+?)\*", r"<em>\1</em>", s)
@@ -217,7 +211,8 @@ class Redacteur:
 
     def _docs(self, ident, corps, hasard, titres, longue):
         options = [re.match(r"([+-]) (\d+) // (.+)$", l) or erreur(f"{ident} : {l}") for l in corps[1:]]
-        if [int(o.group(2)) for o in options] != list(range(1, len(titres) + 1)):
+        nums = [int(o.group(2)) for o in options]
+        if nums != sorted(set(nums)) or nums[-1] > len(titres) or (len(nums) < len(titres) and not self.docs_partiels):
             erreur(f"{ident} : il faut une ligne par document")
         if not any(o.group(1) == "+" for o in options) or all(o.group(1) == "+" for o in options):
             erreur(f"{ident} : il faut des documents à garder et d'autres à écarter")

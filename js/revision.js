@@ -110,10 +110,12 @@
         p.passage.removeAttribute("id");
         const definitions = el("dl", "relecture-mots");
         p.passage.querySelectorAll(".mot").forEach(function (mot) {
-          const t = mot.textContent;
+          const t = mot.dataset.nom || mot.textContent;
           definitions.appendChild(el("dt", "", t.charAt(0).toUpperCase() + t.slice(1)));
-          definitions.appendChild(el("dd", "", mot.dataset.def));
-          mot.replaceWith(el("strong", "", t));
+          const definition = el("dd");
+          definition.innerHTML = mot.dataset.def;
+          definitions.appendChild(definition);
+          mot.replaceWith(el("strong", "", mot.textContent));
         });
         contenu.appendChild(p.passage);
         if (definitions.children.length) contenu.appendChild(definitions);

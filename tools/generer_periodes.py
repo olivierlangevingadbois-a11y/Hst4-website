@@ -5,7 +5,7 @@ Format du contenu
   # Titre                      partie (trois ou quatre par page)
   ## ancre | Titre | Court     réalité à connaître
   ### a | Énoncé               énoncé du programme (data/programme.json)
-  [[mot|définition]]           concept cliquable
+  (les mots du lexique deviennent cliquables tout seuls : contenu/lexique.md)
   tab: Légende                 tableau; les lignes suivantes commencent par |
   fig: 942 | Légende           image de la banque (numéro fileid de RÉCITUS)
   doc: mots | Texte du lien    recherche dans la banque de documents
@@ -13,13 +13,15 @@ Format du contenu
   date: 1840 | Fait            ligne du temps
 
 Le script s'arrête si un énoncé du programme manque, si une image ou une
-recherche ne donne rien, ou si une question est mal formée.
+recherche ne donne rien, si une question est mal formée ou si un mot du
+lexique n'apparaît pas dans le passage qui doit l'expliquer.
 """
 import json
 import os
 import re
 
 from gabarit import PERIODES, RACINE, esc, page
+from lexique import LEXIQUE, Liens
 from questions import BANQUE, Redacteur, erreur, lire, nb_resultats, normaliser
 
 PROGRAMME = json.loads(lire("data", "programme.json"))
@@ -27,12 +29,18 @@ PROGRAMME = json.loads(lire("data", "programme.json"))
 
 class Page(Redacteur):
     def __init__(self, numero):
-        super().__init__()
         self.n = numero
+        self.liens = Liens(numero)
+        self.mots = {m.cle: m for m in LEXIQUE[numero]}
         self.meta = {}
         self.parties = []      # [titre, [sections]]
         self.dates = []
         self.nb_questions = 0
+
+    def concept(self, forme, cle):
+        mot = self.mots[cle]
+        nom = "" if normaliser(mot.nom) == normaliser(forme).replace("’", "'") else f' data-nom="{self.attribut(mot.nom)}"'
+        return f'<button type="button" class="mot"{nom} data-def="{self.attribut(mot.definition)}">{forme}</button>'
 
     def question_de_lecture(self, section, entete, corps):
         m = re.match(r"q: (\w+)(?: @([a-h,]+))?$", entete)
@@ -58,6 +66,11 @@ class Page(Redacteur):
         section = None
         sortie = None  # liste où l'on ajoute le HTML courant
         item = None
+        passage = ""   # ancre de l'énoncé courant, par exemple « aanb-c »
+
+        def lier(s):
+            return self.ligne(self.liens.poser(s, passage) if passage else s)
+
         while i < len(lignes):
             l = lignes[i].rstrip()
             i += 1
@@ -74,6 +87,7 @@ class Page(Redacteur):
                 section = {"ancre": ancre, "titre": titre, "court": court, "intro": [], "items": [], "lettres": "", "q": [], "nq": 0}
                 self.parties[-1][1].append(section)
                 sortie = section["intro"]
+                passage = ancre
                 continue
             if l.startswith("### "):
                 lettre, titre = [x.strip() for x in l[4:].split("|")]
@@ -81,6 +95,7 @@ class Page(Redacteur):
                 section["items"].append(item)
                 section["lettres"] += lettre
                 sortie = item["html"]
+                passage = f'{section["ancre"]}-{lettre}'
                 continue
             if l.startswith("date: "):
                 an, texte = l[6:].split(" | ")
@@ -117,12 +132,15 @@ class Page(Redacteur):
                 while i < len(lignes) and lignes[i].startswith("- "):
                     puces.append(lignes[i][2:])
                     i += 1
-                sortie.append("<ul>\n" + "\n".join(f"<li>{self.ligne(p)}</li>" for p in puces) + "\n</ul>")
+                sortie.append("<ul>\n" + "\n".join(f"<li>{lier(p)}</li>" for p in puces) + "\n</ul>")
                 continue
-            sortie.append(f"<p>{self.ligne(l)}</p>")
+            sortie.append(f"<p>{lier(l)}</p>")
         self.verifier()
 
     def verifier(self):
+        if self.liens.oublies():
+            erreur(f"période {self.n} : mots absents du passage indiqué dans contenu/lexique.md : "
+                   + ", ".join(f"{m.nom} ({m.ref})" for m in self.liens.oublies()))
         attendu = PROGRAMME[self.n]
         sections = {s["ancre"]: s for _, ss in self.parties for s in ss}
         if set(sections) != set(attendu):
@@ -173,8 +191,7 @@ class Page(Redacteur):
             savoirs.append("</fieldset>")
 
         lexique = "\n".join(
-            f"<dt>{mot[0].upper() + mot[1:]}</dt><dd>{d}</dd>"
-            for mot, d in sorted(self.lexique.items(), key=lambda x: normaliser(x[0]))
+            f"<dt>{self.ligne(m.titre)}</dt><dd>{self.ligne(m.definition)}</dd>" for m in self.mots.values()
         )
         dates = "\n".join(f'<li><span class="date">{a}</span> <span>{self.ligne(t)}</span></li>' for a, t in self.dates)
 
@@ -207,7 +224,8 @@ class Page(Redacteur):
         <li><span class="s-partie">Réviser</span>
         <ol><li><a href="#dates">Dates à retenir</a></li>
         <li><a href="#lexique">Lexique</a></li>
-        <li><a href="#savoirs">Tout ce que tu dois savoir</a></li></ol></li>
+        <li><a href="#savoirs">Tout ce que tu dois savoir</a></li>
+        <li><a href="#mini-examen">Mini-examen</a></li></ol></li>
       </ol>
       </nav>
       <button type="button" class="effacer-progres" hidden>Effacer ma progression</button>
@@ -227,7 +245,8 @@ class Page(Redacteur):
 
       <section id="lexique">
         <h2 class="partie">Lexique de la période</h2>
-        <details class="lexique"><summary>Afficher les {len(self.lexique)} définitions</summary>
+        <p>Pour te tester, ouvre la <a href="lexique.html#chapitre-{n}">page Lexique</a> et cache les définitions.</p>
+        <details class="lexique"><summary>Afficher les {len(self.mots)} définitions</summary>
         <dl>
 {lexique}
         </dl></details>
@@ -241,7 +260,13 @@ class Page(Redacteur):
         </div>
       </section>
 
-      <p class="suite"><a class="btn" href="revision.html">Pratiquer les opérations intellectuelles</a> <a href="documents-periode-{n}.html">Analyser les documents de la période</a></p>
+      <section id="mini-examen">
+        <h2 class="partie">Mini-examen</h2>
+        <p>Dix questions sur ce chapitre seulement, avec un dossier de documents. Chaque question te suggère l’opération intellectuelle à utiliser. La correction vient à la fin, avec des réponses modèles et les passages à relire.</p>
+        <p class="suite"><a class="btn" href="mini-examen-{n}.html">Faire le mini-examen</a> <span class="resultat-examen" data-examen-resultat="{n}"></span></p>
+      </section>
+
+      <p class="suite"><a href="revision.html">Pratiquer une opération à la fois</a> <a href="documents-periode-{n}.html">Analyser les documents de la période</a></p>
 
       <nav class="nav-periodes" aria-label="Navigation entre les périodes">
         {prec}
@@ -264,7 +289,7 @@ def generer():
         nb_enonces = sum(len(v) for v in PROGRAMME[n].values())
         stats[n] = {"sections": nb_sections, "questions": p.nb_questions}
         print(f"periode-{n}.html : {nb_sections} sections, {nb_enonces}/{nb_enonces} énoncés du programme, "
-              f"{p.nb_questions} questions, {len(p.lexique)} définitions")
+              f"{p.nb_questions} questions, {len(p.mots)} définitions")
     return stats
 
 
