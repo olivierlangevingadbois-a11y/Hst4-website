@@ -31,7 +31,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // --- Les onglets se collent sous l'en-tête, dont la hauteur varie ---
   function mesurerEntete() {
-    document.documentElement.style.setProperty("--haut-entete", $(".site-header").offsetHeight + "px");
+    document.documentElement.style.setProperty("--haut-entete", $(".frise").offsetHeight + "px");
   }
   window.addEventListener("resize", mesurerEntete);
   mesurerEntete();

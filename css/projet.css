@@ -59,7 +59,7 @@
 .atelier { border: 1px solid #cfdce5; border-radius: var(--rayon); padding: 0.9rem; margin: 1rem 0; }
 .toile { position: relative; height: 420px; background: #f7fafc; border-radius: 8px; overflow: hidden; }
 .toile svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.toile svg text { font: italic 14px "Segoe UI", Tahoma, sans-serif; fill: var(--gris-fonce); paint-order: stroke; stroke: #f7fafc; stroke-width: 6px; stroke-linejoin: round; }
+.toile svg text { font: italic 14px "Atkinson Next", Verdana, sans-serif; fill: var(--gris-fonce); paint-order: stroke; stroke: #f7fafc; stroke-width: 6px; stroke-linejoin: round; }
 .boite {
   position: absolute; transform: translate(-50%, -50%); width: 150px; padding: 0.5rem 0.4rem;
   background: var(--blanc); border: 2px solid var(--bleu-fonce); border-radius: 8px;

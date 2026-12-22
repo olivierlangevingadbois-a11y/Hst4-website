@@ -1,102 +1,73 @@
-# Histoire du Québec et du Canada — Secondaire 4
+# Histoire du Québec et du Canada, 4e secondaire
 
-Site web de cours pour le programme d'**Histoire du Québec et du Canada de 4ᵉ secondaire**
-(de 1840 à aujourd'hui), destiné aux élèves et publié sur
-[courshistoire.com](https://www.courshistoire.com).
+Site de cours pour les élèves, publié avec GitHub Pages à partir de la branche `main`.
+Site **statique** : HTML, CSS et JavaScript, sans dépendance externe.
 
-## Contenu
+## Modifier la matière
 
-Le site couvre les **quatre périodes** du programme du ministère de l'Éducation :
-
-1. **La formation du régime fédéral canadien** (1840–1896)
-2. **Les nationalismes et l'autonomie du Canada** (1896–1945)
-3. **La modernisation du Québec et la Révolution tranquille** (1945–1980)
-4. **Les choix de société dans le Québec contemporain** (1980 à aujourd'hui)
-
-S'ajoutent une page de **méthode historique** et une page de **quiz de révision**
-interactifs.
-
-## Structure du projet
-
-```
-.
-├── index.html                   Page d'accueil
-├── pages/
-│   ├── periode-1.html           Notes de cours 1840–1896
-│   ├── periode-2.html           Notes de cours 1896–1945
-│   ├── periode-3.html           Notes de cours 1945–1980
-│   ├── periode-4.html           Notes de cours 1980 à aujourd'hui
-│   ├── documents.html           Hub des dossiers documentaires
-│   ├── documents-periode-1.html Galerie de documents (124)
-│   ├── documents-periode-2.html Galerie de documents (112)
-│   ├── documents-periode-3.html Galerie de documents (119)
-│   ├── documents-periode-4.html Galerie de documents (80)
-│   ├── methode.html             Méthode historique
-│   ├── revision.html            Quiz de révision interactifs
-│   └── projet.html              Projet d'équipe : cahier d'étude en réseaux
-├── css/
-│   └── style.css                Feuille de style (responsive)
-├── js/
-│   └── main.js                  Menu mobile, quiz, année dynamique
-├── images/
-│   └── hero.svg                 Image de bannière
-├── data/
-│   └── repertoire_images.json   Source des 435 documents (RÉCITUS)
-└── tools/
-    └── generer_documents.py     Génère les pages de galerie depuis le JSON
-```
-
-## Dossiers documentaires (galeries générées)
-
-Les pages `pages/documents-periode-*.html` et `pages/documents.html` sont
-**générées automatiquement** à partir de `data/repertoire_images.json` (435 documents
-issus de RÉCITUS — Service national du RÉCIT de l'univers social — et partenaires).
-Les images sont affichées directement depuis `documents.recitus.qc.ca` (aucun fichier
-n'est copié dans le dépôt). Pour régénérer après une mise à jour du JSON :
+Le texte des quatre pages de période se trouve dans `contenu/periode-1.md` à
+`periode-4.md`. Après une modification :
 
 ```bash
-python3 tools/generer_documents.py
+python3 tools/generer_site.py
 ```
 
-## Projet : cahier d'étude en réseaux de concepts
+Ne modifie pas `pages/periode-*.html` ni `pages/documents*.html` à la main : elles
+sont réécrites à chaque fois.
 
-La page `pages/projet.html` guide les élèves pendant 4 périodes. Elle utilise
-`css/projet.css` et `js/projet.js`. Le travail des élèves se fait dans
-`gabarits/cahier-equipe.pptx`, qu'ils gardent dans leur OneDrive : le site
-n'envoie ni n'enregistre aucune donnée d'élève.
+| Dans le fichier | Résultat |
+|---|---|
+| `# Titre` | grande partie |
+| `## ancre \| Titre \| Titre court` | section (le titre court va dans le sommaire) |
+| `### a \| Énoncé` | connaissance au programme |
+| `[[mot\|définition]]` | concept cliquable, ajouté au lexique |
+| `fig: 1234 \| Légende` | document de la banque (numéro `fileid`), avec sa source |
+| `doc: mots \| Texte du lien` | lien vers une recherche dans la banque |
+| `q: choix @a b` | question; `@a b` indique les passages à relire après une erreur |
+| `date: 1867 \| Texte` | ligne du temps |
 
-Deux boutons sont cachés tant que leur lien est vide. Pour les activer, colle les
-adresses en haut de `js/projet.js`, dans `LIENS_PROJET` :
+Quatre types de questions : `choix`, `classer`, `ordre` et `trous`. Le plus simple est
+de copier une question qui existe déjà.
 
-- `devoirTeams` : le lien du devoir Teams (une copie du cahier par équipe);
-- `dossierClasse` : le dossier partagé avec tous les réseaux, pour la période 4.
+**Contrôle automatique.** `data/programme.json` contient la liste des 219 connaissances
+au programme. Le script s'arrête et dit laquelle manque si une connaissance n'est plus
+traitée, si une image n'existe pas dans la banque ou si une question est mal écrite.
 
-## Technologies
+## Structure
 
-Site **statique** : HTML5, CSS3 et JavaScript sans dépendance externe. Il peut être
-servi par n'importe quel hébergeur de fichiers statiques.
+```
+contenu/       matière des quatre périodes (à modifier ici)
+data/          programme.json (connaissances), repertoire_images.json (435 documents)
+tools/         generer_site.py lance tout; gabarit.py contient la navigation et le pied de page
+pages/         pages du site; methode, revision et projet sont écrites à la main
+css/ js/       style.css, projet.css; main.js, lecture.js (questions et progression), projet.js
+polices/       Barlow Condensed et Atkinson Hyperlegible Next (licence OFL)
+gabarits/      cahier-equipe.pptx
+```
 
-## Développement local
+La progression des élèves est gardée dans leur navigateur (`localStorage`). Rien n'est
+envoyé ailleurs.
 
-Aucune compilation n'est nécessaire. Pour prévisualiser localement :
+## Voir le site sur son ordinateur
 
 ```bash
 python3 -m http.server 8000
 # puis ouvrir http://localhost:8000
 ```
 
-## Illustrations des pages de notes
+## Documents d'époque
 
-Chaque page de notes (`pages/periode-*.html`) contient des `<figure>` illustrées par
-des images de RÉCITUS, avec **légende et mention de source** (auteur, dépôt d'archives
-et licence) dans le `<figcaption>`. Pour remplacer ou ajouter une image, modifie le
-`src` (un lien `documents.recitus.qc.ca/...?fileid=NNNN`) et la légende.
+Les 435 documents viennent de RÉCITUS (Service national du RÉCIT de l'univers social) et
+de ses partenaires. Les images sont affichées à partir de `documents.recitus.qc.ca`.
+Toujours **indiquer la source** et respecter la **licence** de chaque document.
 
-> ⚠️ Toujours **créditer la source** et respecter la **licence** de chaque document.
+## Projet : cahier d'étude en réseaux de concepts
 
-## Pistes d'amélioration
+La page `pages/projet.html` guide les élèves pendant 4 périodes. Leur travail se fait
+dans `gabarits/cahier-equipe.pptx`, qu'ils gardent dans leur OneDrive.
 
-- Ajouter des cartes historiques et des GIF/images d'archives de BAnQ (voir ci-dessus).
-- Enrichir les quiz et ajouter un calcul de score.
-- Ajouter des fiches PDF imprimables par période.
-- Compléter les encadrés « Façon de répondre » de la page Méthode pour chaque opération intellectuelle.
+Deux boutons sont cachés tant que leur lien est vide. Pour les activer, colle les
+adresses en haut de `js/projet.js`, dans `LIENS_PROJET` :
+
+- `devoirTeams` : le lien du devoir Teams (une copie du cahier par équipe);
+- `dossierClasse` : le dossier partagé avec tous les réseaux, pour la période 4.

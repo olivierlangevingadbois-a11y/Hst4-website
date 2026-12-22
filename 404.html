@@ -3,26 +3,63 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Page introuvable — Histoire du Québec et du Canada, Sec. 4</title>
-  <meta name="robots" content="noindex" />
-  <meta property="og:title" content="Page introuvable — Histoire du Québec et du Canada, Sec. 4" />
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="fr_CA" />
+  <title>Page introuvable | Histoire, 4e secondaire</title>
+  <script>
+    // Cette page est servie pour n'importe quelle adresse : on fixe la racine du site,
+    // qui est un sous-dossier sur github.io et « / » sur un domaine personnalisé.
+    document.write('<base href="' + (/\.github\.io$/.test(location.hostname) ? "/" + location.pathname.split("/")[1] + "/" : "/") + '">');
+  </script>
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <main class="contenu" style="padding:4rem 1.2rem; text-align:center; min-height:60vh;">
-    <h1 style="font-size:3rem;">404</h1>
-    <p>Cette page n'existe pas (ou plus). Repères utiles :</p>
-    <p style="margin-top:1.5rem;">
-      <a class="btn" href="index.html">Accueil</a>
-      <a class="btn" href="pages/documents.html" style="margin-left:.6rem;">Documents</a>
-      <a class="btn" href="pages/revision.html" style="margin-left:.6rem;">Révision</a>
-    </p>
+  <header class="site-header">
+    <div class="barre">
+      <a class="marque" href="index.html">Histoire du Québec et du Canada <span>4<sup>e</sup> secondaire</span></a>
+      <nav class="outils" aria-label="Outils">
+        <a href="pages/documents.html">Documents</a>
+        <a href="pages/methode.html">Méthode</a>
+        <a href="pages/revision.html">Révision</a>
+        <a href="pages/projet.html">Projet</a>
+      </nav>
+    </div>
+  </header>
+  <nav class="frise" aria-label="Les quatre périodes">
+    <a class="p1" href="pages/periode-1.html"><span class="an">1840</span> <span class="nom">Régime fédéral</span></a>
+    <a class="p2" href="pages/periode-2.html"><span class="an">1896</span> <span class="nom">Nationalismes</span></a>
+    <a class="p3" href="pages/periode-3.html"><span class="an">1945</span> <span class="nom">Modernisation</span></a>
+    <a class="p4" href="pages/periode-4.html"><span class="an">1980</span> <span class="nom">Choix de société</span></a>
+  </nav>
+  <div class="entete-periode">
+    <div class="contenu">
+      <h1>Cette page n'existe pas</h1>
+    </div>
+  </div>
+  <main class="contenu page-banque">
+    <p>L'adresse a peut-être changé. Choisis une période dans la frise ci-dessus, ou retourne à <a href="index.html">l'accueil</a>.</p>
   </main>
   <footer class="site-footer">
-    <p class="copyright">© <span class="annee-courante">2026</span> courshistoire.com — Histoire du Québec et du Canada, 4<sup>e</sup> secondaire.</p>
+    <div class="pied">
+      <nav aria-label="Périodes">
+        <h2>Les périodes</h2>
+        <ul>
+        <li><a href="pages/periode-1.html">La formation du régime fédéral canadien</a> <span>1840–1896</span></li>
+        <li><a href="pages/periode-2.html">Les nationalismes et l&#x27;autonomie du Canada</a> <span>1896–1945</span></li>
+        <li><a href="pages/periode-3.html">La modernisation du Québec et la Révolution tranquille</a> <span>1945–1980</span></li>
+        <li><a href="pages/periode-4.html">Les choix de société dans le Québec contemporain</a> <span>1980 à nos jours</span></li>
+        </ul>
+      </nav>
+      <nav aria-label="Outils de travail">
+        <h2>Les outils</h2>
+        <ul>
+          <li><a href="pages/documents.html">Documents d'époque</a></li>
+          <li><a href="pages/methode.html">Méthode et opérations intellectuelles</a></li>
+          <li><a href="pages/revision.html">Révision</a></li>
+          <li><a href="pages/projet.html">Projet : cahier d'étude</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="copyright">© <span class="annee-courante">2026</span> courshistoire.com. Documents : RÉCITUS et ses partenaires. Illustrations des en-têtes générées par IA.</p>
   </footer>
   <script src="js/main.js"></script>
 </body>

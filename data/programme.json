@@ -1,0 +1,342 @@
+{
+  "_note": "Connaissances à couvrir par période (progression des apprentissages, 4e secondaire). tools/generer_periodes.py refuse de produire une page si un énoncé manque dans contenu/periode-N.md.",
+  "1": {
+    "acte-union": [
+      "Contexte sociopolitique et économique",
+      "Structure politique",
+      "Dispositions administratives",
+      "Territoire de la Province du Canada"
+    ],
+    "economie-coloniale": [
+      "Adoption du libre-échange par le Royaume-Uni",
+      "Traité de réciprocité avec les États-Unis"
+    ],
+    "gouvernement-responsable": [
+      "Alliance des Réformistes",
+      "Fonctionnement du gouvernement responsable",
+      "Instabilité ministérielle"
+    ],
+    "affaires-indiennes": [
+      "Création des réserves indiennes au Bas-Canada",
+      "Missions catholiques et protestantes",
+      "Loi sur les Indiens"
+    ],
+    "aanb": [
+      "Grande Coalition",
+      "Conférences",
+      "Structure du fédéralisme canadien",
+      "Territoire du Dominion du Canada"
+    ],
+    "relations": [
+      "Champs de compétence",
+      "Répartition des revenus",
+      "Conférence interprovinciale",
+      "Soulèvements des Métis",
+      "Écoles catholiques hors Québec"
+    ],
+    "politique-nationale": [
+      "Crise économique de 1873",
+      "Politique tarifaire",
+      "Chemin de fer transcontinental du Canadien Pacifique",
+      "Colonisation des terres de l'Ouest"
+    ],
+    "migrations": [
+      "Exode rural",
+      "Émigration vers les États-Unis",
+      "Ouverture de régions de colonisation",
+      "Immigration transatlantique"
+    ],
+    "femmes": [
+      "Statuts juridique et politique",
+      "Secteurs d'activité",
+      "Communautés religieuses féminines",
+      "Organisations féminines anglophones"
+    ],
+    "eglise": [
+      "Ultramontanisme",
+      "Anticléricalisme",
+      "Nationalisme de survivance",
+      "Dualisme confessionnel des institutions sociales"
+    ],
+    "culture": [
+      "Œuvres patriotiques",
+      "Émergence de la littérature féminine",
+      "Enseignement supérieur"
+    ],
+    "industrialisation": [
+      "Capitalisme industriel",
+      "Réseau de transport continental de l'est",
+      "Secteurs de production",
+      "Division du travail",
+      "Conditions de vie et de travail des hommes, des femmes et des enfants",
+      "Mouvement ouvrier",
+      "Urbanisation"
+    ],
+    "foret": [
+      "Régions d'exploitation",
+      "Industrie du bois de sciage"
+    ],
+    "agriculture": [
+      "Production laitière",
+      "Mécanisation",
+      "Droits seigneuriaux"
+    ]
+  },
+  "2": {
+    "empire": [
+      "Impérialisme",
+      "Nationalisme canadien-français",
+      "Soutien militaire canadien",
+      "Statut de Westminster"
+    ],
+    "clerico-nationalisme": [
+      "L'Action française",
+      "Programme de restauration sociale",
+      "Rôle des francophones dans l'économie"
+    ],
+    "politique-interieure": [
+      "Ère libérale",
+      "Pouvoirs fiscaux",
+      "Minorité franco-catholique",
+      "Gouverne des populations des Premières Nations et de la nation inuite",
+      "Territoire canadien"
+    ],
+    "industrialisation": [
+      "Ressources naturelles",
+      "Production manufacturière et domestique",
+      "Industrie de guerre",
+      "Capitalisme de monopole",
+      "Investissements étrangers",
+      "Rôle de l'État",
+      "Échanges commerciaux"
+    ],
+    "villes": [
+      "Santé publique",
+      "Infrastructures",
+      "Services"
+    ],
+    "culture": [
+      "Radio",
+      "Cinéma",
+      "Romans du terroir",
+      "Sport professionnel",
+      "Cabarets"
+    ],
+    "femmes": [
+      "Accès à l'éducation",
+      "Marché du travail",
+      "Reconnaissance juridique",
+      "Droit de vote et d'éligibilité"
+    ],
+    "syndicats": [
+      "Syndicats américains et catholiques",
+      "Grèves",
+      "Législation ouvrière"
+    ],
+    "eglise": [
+      "Importance de l'effectif religieux",
+      "Influence morale et culturelle",
+      "Coopératives"
+    ],
+    "education": [
+      "Fréquentation scolaire des francophones et des anglophones",
+      "Législation",
+      "Scolarisation des garçons et des filles",
+      "Perfectionnement des pratiques agricoles"
+    ],
+    "migrations": [
+      "Origines ethniques des immigrants",
+      "Structures d'accueil",
+      "Contrôle de l'immigration",
+      "Montée de la xénophobie"
+    ],
+    "guerre-1": [
+      "Intérêts nationaux européens",
+      "Gouvernement de guerre",
+      "Crise de la conscription",
+      "Effort de guerre des hommes et des femmes",
+      "Rétablissement civil des soldats",
+      "Société des Nations"
+    ],
+    "depression": [
+      "Krach boursier de 1929",
+      "Problèmes socioéconomiques",
+      "Colonisation",
+      "Mesures des gouvernements fédéral et provincial"
+    ],
+    "capitalisme": [
+      "Keynésianisme",
+      "Idéologies sociopolitiques"
+    ],
+    "guerre-2": [
+      "Climat politique et économique européen",
+      "Gouvernement de guerre",
+      "Plébiscite sur la conscription",
+      "Effort de guerre des hommes et des femmes",
+      "Démobilisation"
+    ]
+  },
+  "3": {
+    "rapports-force": [
+      "Guerre froide",
+      "Souveraineté canadienne dans l'Arctique",
+      "Luttes sociales aux États-Unis et en France"
+    ],
+    "agglomeration": [
+      "Banlieue",
+      "Infrastructures"
+    ],
+    "demographie": [
+      "Bébé-boum",
+      "Dénatalité",
+      "Taux de natalité de la population autochtone"
+    ],
+    "arrivants": [
+      "Communautés culturelles",
+      "Création du ministère de l'Immigration du Québec",
+      "Accueil de réfugiés"
+    ],
+    "regions": [
+      "Modernisation de l'agriculture",
+      "Protection du territoire agricole",
+      "Exploitation des ressources naturelles"
+    ],
+    "federation": [
+      "Programmes fédéraux dans le domaine social",
+      "Continentalisation de l'économie",
+      "Commission Laurendeau-Dunton",
+      "Négociations constitutionnelles"
+    ],
+    "pensionnats": [
+      "Régime des pensionnats indiens du Canada",
+      "Organisation socio-institutionnelle",
+      "Activités éducatives"
+    ],
+    "consommation": [
+      "Influence de la culture américaine",
+      "Publicité",
+      "Augmentation du pouvoir d'achat"
+    ],
+    "duplessisme": [
+      "Libéralisme économique",
+      "Conservatisme social",
+      "Autonomie provinciale",
+      "Cléricalisme",
+      "Financement de l'éducation et de la santé",
+      "Contestation"
+    ],
+    "neonationalisme": [
+      "Mouvement de décolonisation",
+      "Identité territoriale",
+      "Mouvement indépendantiste",
+      "Création du Parti québécois"
+    ],
+    "revolution-tranquille": [
+      "Mesures économiques et sociales progressistes",
+      "Création de ministères et de sociétés d'État",
+      "Réforme des institutions démocratiques",
+      "Protection de la langue française",
+      "Droits et libertés de la personne",
+      "Délégation du Québec à l'étranger",
+      "Déconfessionnalisation"
+    ],
+    "feminisme": [
+      "Gains juridiques",
+      "Autonomie économique",
+      "Droits sexuels et reproductifs",
+      "Métiers non traditionnels et activités professionnelles"
+    ],
+    "culture": [
+      "Chanson d'expression française",
+      "Émergence du théâtre québécois",
+      "Lieux de diffusion culturelle",
+      "Diversité des manifestations culturelles"
+    ],
+    "syndicats": [
+      "Syndicalisation des employés de l'État",
+      "Conflits",
+      "Fronts communs",
+      "Action sociale et politique des syndicats"
+    ],
+    "autochtones": [
+      "Revendications territoriales et politiques",
+      "Reconnaissance des droits ancestraux",
+      "Politique indienne du gouvernement du Canada",
+      "Gouvernance"
+    ]
+  },
+  "4": {
+    "role-etat": [
+      "Politiques néolibérales",
+      "Financement des programmes sociaux",
+      "Économie sociale",
+      "Société civile",
+      "Consultations publiques",
+      "Neutralité de l'État"
+    ],
+    "autochtones": [
+      "Loi constitutionnelle de 1982",
+      "Crise d'Oka",
+      "Ententes et conventions",
+      "Commission de vérité et réconciliation du Canada"
+    ],
+    "mondialisation": [
+      "Québec inc.",
+      "Accords de libre-échange",
+      "Secteurs d'exportation"
+    ],
+    "statut-politique": [
+      "Référendum sur la souveraineté-association",
+      "Rapatriement de la Constitution",
+      "Accord du lac Meech",
+      "Commission Bélanger-Campeau",
+      "Rapport Allaire",
+      "Accord de Charlottetown",
+      "Référendum sur la souveraineté",
+      "Actions postréférendaires"
+    ],
+    "demographie": [
+      "Vieillissement de la population",
+      "Politique familiale",
+      "Appartenance ethnoculturelle",
+      "Santé publique",
+      "Conditions de vie dans les collectivités autochtones"
+    ],
+    "egalite": [
+      "Équité salariale",
+      "Parité",
+      "Conciliation travail-famille"
+    ],
+    "culture": [
+      "Financement de la culture",
+      "Diffusion de la culture",
+      "Politique culturelle"
+    ],
+    "langue": [
+      "Langue d'affichage",
+      "Langue d'enseignement",
+      "Langues autochtones"
+    ],
+    "environnement": [
+      "Contrôle des normes environnementales",
+      "Exploitation des ressources"
+    ],
+    "devitalisation": [
+      "Villes mono-industrielles",
+      "Services de proximité",
+      "Mouvements migratoires",
+      "Relève agricole",
+      "Poids politique"
+    ],
+    "relations-internationales": [
+      "Représentation dans les organisations et conférences internationales",
+      "Missions économiques",
+      "Missions à l'étranger de l'armée canadienne"
+    ],
+    "information": [
+      "Utilisation d'Internet",
+      "Information continue",
+      "Intégration et concentration des médias"
+    ]
+  }
+}
