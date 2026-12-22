@@ -59,6 +59,15 @@
   une recherche dans la banque de documents (`?q=mots`). Ne jamais publier les
   corrigés ou le guide de l'enseignant dans ce dépôt : le site est public.
 
+- [x] **Étape 12 : matière complète et lecture interactive** (`contenu/`,
+  `data/programme.json`, `tools/generer_periodes.py`, `js/lecture.js`) : les 219
+  connaissances au programme sont traitées, avec un contrôle automatique qui remplace
+  la vérification à l'œil de l'étape 9. 98 questions dans le texte (choix, classer,
+  ordre, trous), définitions cliquables, progression gardée dans le navigateur.
+- [x] **Étape 13 : nouveau visuel** (`css/style.css`, `tools/gabarit.py`) : couleurs
+  tirées des illustrations, frise des quatre périodes toujours visible, polices
+  hébergées dans le dépôt. `python3 tools/generer_site.py` régénère tout le site.
+
 ## Notes de contexte
 
 - 435 documents dans la banque (`data/repertoire_images.json`), tous d'origine

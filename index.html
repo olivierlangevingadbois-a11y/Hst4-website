@@ -3,175 +3,139 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Histoire du Québec et du Canada — Secondaire 4</title>
-  <meta name="description" content="Site de cours d'Histoire du Québec et du Canada de 4e secondaire : les quatre périodes de 1840 à aujourd'hui, notes de cours, lignes du temps et quiz de révision." />
-  <meta property="og:title" content="Histoire du Québec et du Canada — Secondaire 4" />
-  <meta property="og:description" content="Site de cours d'Histoire du Québec et du Canada de 4e secondaire : les quatre périodes de 1840 à aujourd'hui, notes de cours, lignes du temps et quiz de révision." />
+  <title>Histoire du Québec et du Canada, 4e secondaire</title>
+  <meta name="description" content="Toute la matière de 4e secondaire, de 1840 à nos jours : des textes à lire avec des questions, des documents d'époque et la méthode pour répondre." />
+  <meta property="og:title" content="Histoire du Québec et du Canada, 4e secondaire" />
+  <meta property="og:description" content="Toute la matière de 4e secondaire, de 1840 à nos jours : des textes à lire avec des questions, des documents d'époque et la méthode pour répondre." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="fr_CA" />
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="preload" href="polices/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/style.css" />
 </head>
-<body>
+<body class="accueil">
   <a class="evitement" href="#contenu-principal">Aller au contenu</a>
   <header class="site-header">
-    <nav class="barre-nav" aria-label="Navigation principale">
-      <a href="index.html" class="logo">
-        <span class="ecusson">HQC</span>
-        <span>Histoire du Québec et du Canada · Sec. 4</span>
-      </a>
-      <button class="btn-menu" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
-      <ul class="menu">
-        <li><a href="index.html" class="actif">Accueil</a></li>
-        <li><a href="pages/periode-1.html">1840–1896</a></li>
-        <li><a href="pages/periode-2.html">1896–1945</a></li>
-        <li><a href="pages/periode-3.html">1945–1980</a></li>
-        <li><a href="pages/periode-4.html">1980 à aujourd'hui</a></li>
-        <li><a href="pages/documents.html">Documents</a></li>
-        <li><a href="pages/methode.html">Méthode</a></li>
-        <li><a href="pages/revision.html">Révision</a></li>
-        <li><a href="pages/projet.html">Projet</a></li>
-      </ul>
-    </nav>
+    <div class="barre">
+      <a class="marque" href="index.html">Histoire du Québec et du Canada <span>4<sup>e</sup> secondaire</span></a>
+      <nav class="outils" aria-label="Outils">
+        <a href="pages/documents.html">Documents</a>
+        <a href="pages/methode.html">Méthode</a>
+        <a href="pages/revision.html">Révision</a>
+        <a href="pages/projet.html">Projet</a>
+      </nav>
+    </div>
   </header>
+  <nav class="frise" aria-label="Les quatre périodes">
+    <a class="p1" href="pages/periode-1.html"><span class="an">1840</span> <span class="nom">Régime fédéral</span></a>
+    <a class="p2" href="pages/periode-2.html"><span class="an">1896</span> <span class="nom">Nationalismes</span></a>
+    <a class="p3" href="pages/periode-3.html"><span class="an">1945</span> <span class="nom">Modernisation</span></a>
+    <a class="p4" href="pages/periode-4.html"><span class="an">1980</span> <span class="nom">Choix de société</span></a>
+  </nav>
 
   <main id="contenu-principal">
-    <section class="hero">
+    <div class="accueil-tete">
       <div class="contenu">
-        <h1>Histoire du Québec et du Canada</h1>
-        <p>4<sup>e</sup> secondaire · De 1840 à nos jours. Quatre périodes pour comprendre comment le Québec et le Canada se sont transformés sur les plans politique, économique, social et territorial.</p>
-        <a href="#periodes" class="btn">Explorer les périodes</a>
-        <a href="pages/revision.html" class="btn btn-secondaire">Réviser pour l'examen</a>
-      </div>
-    </section>
-
-    <section id="periodes">
-      <div class="contenu">
-        <div class="section-titre">
-          <h2>Les quatre périodes du cours</h2>
-          <p>Le programme de 4<sup>e</sup> secondaire couvre l'histoire du Québec et du Canada de 1840 jusqu'à aujourd'hui.</p>
-        </div>
-
-        <div class="grille-periodes">
-          <article class="carte-periode">
-            <img class="vignette-periode" src="images/bannieres/periode-1.webp" alt="" loading="lazy" width="1600" height="600" />
-            <div class="corps">
-              <span class="numero">Période 1</span>
-              <h3>La formation du régime fédéral canadien</h3>
-              <span class="annees">1840 – 1896</span>
-              <p>De l'Acte d'Union à la Confédération : l'industrialisation, le gouvernement responsable et la naissance du Canada en 1867.</p>
-              <a class="lien-carte" href="pages/periode-1.html">Voir la période →</a>
-            </div>
-          </article>
-
-          <article class="carte-periode">
-            <img class="vignette-periode" src="images/bannieres/periode-2.webp" alt="" loading="lazy" width="1600" height="600" />
-            <div class="corps">
-              <span class="numero">Période 2</span>
-              <h3>Les nationalismes et l'autonomie du Canada</h3>
-              <span class="annees">1896 – 1945</span>
-              <p>Industrialisation, urbanisation, deux guerres mondiales, crise économique et montée des nationalismes canadien et canadien-français.</p>
-              <a class="lien-carte" href="pages/periode-2.html">Voir la période →</a>
-            </div>
-          </article>
-
-          <article class="carte-periode">
-            <img class="vignette-periode" src="images/bannieres/periode-3.webp" alt="" loading="lazy" width="1600" height="600" />
-            <div class="corps">
-              <span class="numero">Période 3</span>
-              <h3>La modernisation du Québec et la Révolution tranquille</h3>
-              <span class="annees">1945 – 1980</span>
-              <p>De Duplessis à la Révolution tranquille : l'État-providence, l'affirmation nationale et le premier référendum.</p>
-              <a class="lien-carte" href="pages/periode-3.html">Voir la période →</a>
-            </div>
-          </article>
-
-          <article class="carte-periode">
-            <img class="vignette-periode" src="images/bannieres/periode-4.webp" alt="" loading="lazy" width="1600" height="600" />
-            <div class="corps">
-              <span class="numero">Période 4</span>
-              <h3>Les choix de société dans le Québec contemporain</h3>
-              <span class="annees">1980 à aujourd'hui</span>
-              <p>Référendums, néolibéralisme, mondialisation, enjeux autochtones, environnementaux et identitaires du Québec actuel.</p>
-              <a class="lien-carte" href="pages/periode-4.html">Voir la période →</a>
-            </div>
-          </article>
+        <h1>De 1840 à aujourd'hui</h1>
+        <div>
+          <p class="intro">Toute la matière d'histoire de 4<sup>e</sup> secondaire, à lire en répondant à des questions au fil du texte.</p>
+          <p class="entete-actions"><a class="btn" data-reprendre href="pages/periode-1.html">Commencer en 1840</a></p>
         </div>
       </div>
-    </section>
+      <figure class="fresque">
+        <img src="images/bannieres/accueil.webp" alt="" width="1440" height="600" />
+        <figcaption>Illustration générée par IA</figcaption>
+      </figure>
+    </div>
 
-    <section>
-      <div class="contenu">
-        <div class="encadre concept">
-          <span class="titre-encadre">Projet de classe : notre cahier d'étude, le Québec depuis 1980</span>
-          <p>12 équipes, 12 réalités, 12 réseaux de concepts réunis dans un seul cahier. <a href="pages/projet.html">Ouvrir le projet →</a></p>
+    <div class="contenu">
+    <ol class="chapitres">
+      <li>
+        <span class="annees">1840–1896</span>
+        <h2><a href="pages/periode-1.html">La formation du régime fédéral canadien</a></h2>
+        <p>L'Acte d'Union, la Confédération, les premières usines et le chemin de fer d'un océan à l'autre.</p>
+        <p class="avancement" data-avancement="1">14 sections, 24 questions de lecture</p>
+      </li>
+      <li>
+        <span class="annees">1896–1945</span>
+        <h2><a href="pages/periode-2.html">Les nationalismes et l'autonomie du Canada</a></h2>
+        <p>Deux guerres mondiales, la conscription, l'électricité, la crise et le droit de vote des femmes.</p>
+        <p class="avancement" data-avancement="2">15 sections, 31 questions de lecture</p>
+      </li>
+      <li>
+        <span class="annees">1945–1980</span>
+        <h2><a href="pages/periode-3.html">La modernisation du Québec et la Révolution tranquille</a></h2>
+        <p>Duplessis, « Maîtres chez nous », les cégeps, la loi 101 et la Baie-James.</p>
+        <p class="avancement" data-avancement="3">15 sections, 22 questions de lecture</p>
+      </li>
+      <li>
+        <span class="annees">1980 à nos jours</span>
+        <h2><a href="pages/periode-4.html">Les choix de société dans le Québec contemporain</a></h2>
+        <p>Deux référendums, Oka, la mondialisation, l'environnement et Internet.</p>
+        <p class="avancement" data-avancement="4">12 sections, 21 questions de lecture</p>
+      </li>
+    </ol>
+    </div>
+
+    <div class="bloc bloc-teinte">
+      <div class="contenu exemple-lecture">
+        <div>
+          <h2>Un texte qui te pose des questions</h2>
+          <p>Après chaque section, tu vérifies ce que tu as compris. Si tu te trompes, le site te dit pourquoi et te ramène au passage à relire.</p>
+          <p>Tes sections réussies restent cochées sur cet appareil. Rien n'est envoyé à ton enseignant ni ailleurs.</p>
+        </div>
+        <div class="verif">
+          <p class="verif-titre">Essaie</p>
+          <div class="verif-q" data-type="classer" data-demo="1" data-explication="L’école, l’hôpital, la route : le quotidien relève surtout du Québec.">
+            <p class="consigne">Classe chaque élément</p>
+            <p class="enonce">Qui s'en occupe, selon la Constitution?</p>
+            <ul class="classer">
+              <li data-bon="1"><span class="element" id="demo-1">Ton école</span><span class="cats" role="group" aria-labelledby="demo-1"><button type="button" data-v="1" aria-pressed="false">Québec</button><button type="button" data-v="2" aria-pressed="false">Ottawa</button></span></li>
+              <li data-bon="2"><span class="element" id="demo-2">Les billets de banque</span><span class="cats" role="group" aria-labelledby="demo-2"><button type="button" data-v="1" aria-pressed="false">Québec</button><button type="button" data-v="2" aria-pressed="false">Ottawa</button></span></li>
+              <li data-bon="2"><span class="element" id="demo-3">L'armée</span><span class="cats" role="group" aria-labelledby="demo-3"><button type="button" data-v="1" aria-pressed="false">Québec</button><button type="button" data-v="2" aria-pressed="false">Ottawa</button></span></li>
+            </ul>
+            <div class="retour" role="status"></div>
+          </div>
         </div>
       </div>
-    </section>
+    </div>
 
-    <section class="bg-clair">
-      <div class="contenu">
-        <div class="section-titre">
-          <h2>Comment utiliser ce site</h2>
-        </div>
-        <div class="grille-periodes">
-          <article class="carte-periode">
-            <div class="corps">
-              <h3>📖 Notes de cours</h3>
-              <p>Chaque période présente le contexte, les concepts clés, les causes et les conséquences, illustrés par des lignes du temps.</p>
-            </div>
-          </article>
-          <article class="carte-periode">
-            <div class="corps">
-              <h3>📂 Dossiers documentaires</h3>
-              <p>La page <a href="pages/documents.html">Documents</a> rassemble plus de 400 sources (photos, gravures, caricatures, cartes, vidéos) à analyser, classées par période.</p>
-            </div>
-          </article>
-          <article class="carte-periode">
-            <div class="corps">
-              <h3>🧭 Méthode historique</h3>
-              <p>La page <a href="pages/methode.html">Méthode</a> explique comment situer dans le temps, établir des faits et interpréter des documents.</p>
-            </div>
-          </article>
-          <article class="carte-periode">
-            <div class="corps">
-              <h3>✅ Révision active</h3>
-              <p>La page <a href="pages/revision.html">Révision</a> offre des quiz interactifs pour vérifier ta compréhension avant l'examen.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
+    <div class="contenu bloc">
+      <h2>Pour travailler</h2>
+      <ul class="liste-outils">
+        <li><a href="pages/documents.html">Documents d'époque</a><p>Plus de 400 photos, caricatures, cartes et vidéos avec leur source, à chercher par mot-clé.</p></li>
+        <li><a href="pages/methode.html">Méthode</a><p>La recette de réponse pour chacune des neuf opérations intellectuelles.</p></li>
+        <li><a href="pages/revision.html">Révision</a><p>Des séries de questions par opération intellectuelle et quatre réponses longues guidées.</p></li>
+        <li><a href="pages/projet.html">Projet de classe</a><p>12 équipes, 12 réalités depuis 1980, un seul cahier d'étude.</p></li>
+      </ul>
+    </div>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-grille">
-      <div>
-        <h4>Le cours</h4>
-        <p>Histoire du Québec et du Canada, 4<sup>e</sup> secondaire. Programme du ministère de l'Éducation du Québec.</p>
-      </div>
-      <div>
-        <h4>Les périodes</h4>
+    <div class="pied">
+      <nav aria-label="Périodes">
+        <h2>Les périodes</h2>
         <ul>
-          <li><a href="pages/periode-1.html">1. La formation du régime fédéral (1840–1896)</a></li>
-          <li><a href="pages/periode-2.html">2. Nationalismes et autonomie (1896–1945)</a></li>
-          <li><a href="pages/periode-3.html">3. Modernisation du Québec (1945–1980)</a></li>
-          <li><a href="pages/periode-4.html">4. Le Québec contemporain (1980–…)</a></li>
+        <li><a href="pages/periode-1.html">La formation du régime fédéral canadien</a> <span>1840–1896</span></li>
+        <li><a href="pages/periode-2.html">Les nationalismes et l&#x27;autonomie du Canada</a> <span>1896–1945</span></li>
+        <li><a href="pages/periode-3.html">La modernisation du Québec et la Révolution tranquille</a> <span>1945–1980</span></li>
+        <li><a href="pages/periode-4.html">Les choix de société dans le Québec contemporain</a> <span>1980 à nos jours</span></li>
         </ul>
-      </div>
-      <div>
-        <h4>Outils</h4>
+      </nav>
+      <nav aria-label="Outils de travail">
+        <h2>Les outils</h2>
         <ul>
-          <li><a href="pages/documents.html">Dossiers documentaires</a></li>
-          <li><a href="pages/methode.html">Méthode historique</a></li>
-          <li><a href="pages/revision.html">Quiz de révision</a></li>
+          <li><a href="pages/documents.html">Documents d'époque</a></li>
+          <li><a href="pages/methode.html">Méthode et opérations intellectuelles</a></li>
+          <li><a href="pages/revision.html">Révision</a></li>
           <li><a href="pages/projet.html">Projet : cahier d'étude</a></li>
         </ul>
-      </div>
+      </nav>
     </div>
-    <p class="copyright">© <span class="annee-courante">2026</span> courshistoire.com — Ressource pédagogique pour la classe d'histoire.</p>
+    <p class="copyright">© <span class="annee-courante">2026</span> courshistoire.com. Documents : RÉCITUS et ses partenaires. Illustrations des en-têtes générées par IA.</p>
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/lecture.js"></script>
 </body>
 </html>

@@ -1,20 +1,10 @@
 /* ===================================================================
    Histoire du Québec et du Canada — Secondaire 4
-   Scripts : menu mobile, quiz interactif, année dynamique
+   Scripts communs : quiz de révision, recherche dans la banque, visionneuse,
+   impression, année dynamique. (Lecture interactive : js/lecture.js)
    =================================================================== */
 
 document.addEventListener("DOMContentLoaded", function () {
-  // --- Menu mobile ---
-  const btnMenu = document.querySelector(".btn-menu");
-  const menu = document.querySelector(".menu");
-  if (btnMenu && menu) {
-    btnMenu.addEventListener("click", function () {
-      menu.classList.toggle("ouvert");
-      const ouvert = menu.classList.contains("ouvert");
-      btnMenu.setAttribute("aria-expanded", ouvert ? "true" : "false");
-    });
-  }
-
   // --- Année dynamique dans le pied de page ---
   document.querySelectorAll(".annee-courante").forEach(function (el) {
     el.textContent = new Date().getFullYear();
@@ -110,7 +100,7 @@ document.addEventListener("DOMContentLoaded", function () {
       ' aria-valuemin="0" aria-valuemax="' + questions.length + '" aria-valuenow="0">' +
       '<span class="quiz-jauge-remplie"></span></div>' +
       '<p class="quiz-etat" role="status"></p>' +
-      '<button type="button" class="btn-recommencer">↺ Recommencer la série</button>';
+      '<button type="button" class="btn-recommencer">Recommencer la série</button>';
     quiz.parentNode.insertBefore(tableau, quiz);
 
     const jauge = tableau.querySelector(".quiz-jauge");
@@ -127,13 +117,15 @@ document.addEventListener("DOMContentLoaded", function () {
 
     function afficherEtat() {
       const m = meilleur();
-      let texte = bonnes + " bonne(s) réponse(s) sur " + repondues + " question(s) répondues (série de " + questions.length + ")";
+      let texte = repondues
+        ? bonnes + (bonnes > 1 ? " bonnes réponses" : " bonne réponse") + " sur " + repondues + " (série de " + questions.length + ")"
+        : questions.length + " questions";
       if (repondues === questions.length) {
         texte = "Série terminée : " + bonnes + "/" + questions.length + " au premier essai.";
         try {
           if (m === null || bonnes > Number(m)) {
             localStorage.setItem(cle, String(bonnes));
-            texte += " Nouveau record !";
+            if (m !== null) texte += " Nouveau record!";
           }
         } catch (e) { /* stockage indisponible : on ignore */ }
       }
@@ -238,7 +230,7 @@ document.addEventListener("DOMContentLoaded", function () {
       if (compte) {
         compte.textContent =
           mots.length || dossier
-            ? visibles + " document(s) affiché(s)"
+            ? (visibles || "Aucun") + (visibles > 1 ? " documents trouvés" : " document trouvé")
             : "";
       }
     }
@@ -258,20 +250,20 @@ document.addEventListener("DOMContentLoaded", function () {
   // Ouvre les images de la banque dans une visionneuse plein écran avec
   // légende et navigation clavier; les vidéos continuent d'ouvrir leur lien.
   const vignettes = Array.from(
-    document.querySelectorAll(".doc-carte:not(.video) .vignette, figure.q-doc img")
+    document.querySelectorAll(".doc-carte:not(.video) .vignette, figure.q-doc img, figure.document img")
   );
   if (vignettes.length) {
     let visionneuse = null;
     let indexCourant = 0;
 
     function infosVignette(v) {
-      if (v.matches("figure.q-doc img")) {
+      if (v.matches("figure.q-doc img, figure.document img")) {
         const fig = v.closest("figure");
         const cap = fig.querySelector("figcaption");
         return { src: v.src, titre: v.alt, source: cap ? cap.textContent : "" };
       }
       const carte = v.closest(".doc-carte");
-      const titre = carte.querySelector("h4");
+      const titre = carte.querySelector("h3");
       const source = carte.querySelector(".doc-source");
       return {
         src: v.getAttribute("href"),

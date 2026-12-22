@@ -1,217 +1,146 @@
 #!/usr/bin/env python3
-import json, html, re, os, collections
+"""Fabrique pages/documents.html et documents-periode-1..4.html à partir de
+data/repertoire_images.json. Ne pas modifier ces pages à la main."""
+import collections
+import json
+import os
+import re
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.join(ROOT, "data", "repertoire_images.json")
+from gabarit import PERIODES, RACINE, esc, page
 
-data = json.load(open(SRC, encoding="utf-8"))
+SOURCE = os.path.join(RACINE, "data", "repertoire_images.json")
 
-PERIODS = [
-    ("Période 1", "1", "La formation du régime fédéral canadien", "1840 – 1896"),
-    ("Période 2", "2", "Les nationalismes et l'autonomie du Canada", "1896 – 1945"),
-    ("Période 3", "3", "La modernisation du Québec et la Révolution tranquille", "1945 – 1980"),
-    ("Période 4", "4", "Les choix de société dans le Québec contemporain", "1980 à aujourd'hui"),
-]
-
-def esc(s):
-    return html.escape(s or "", quote=True)
 
 def clean(s):
-    if not s:
-        return ""
-    return re.sub(r"\s+", " ", s).strip()
+    return re.sub(r"\s+", " ", s or "").strip()
 
-def menu(active):
-    # active in {accueil,1,2,3,4,documents,methode,revision}
-    def cls(k):
-        return ' class="actif"' if k == active else ""
-    return f"""      <ul class="menu">
-        <li><a href="../index.html"{cls('accueil')}>Accueil</a></li>
-        <li><a href="periode-1.html"{cls('1')}>1840–1896</a></li>
-        <li><a href="periode-2.html"{cls('2')}>1896–1945</a></li>
-        <li><a href="periode-3.html"{cls('3')}>1945–1980</a></li>
-        <li><a href="periode-4.html"{cls('4')}>1980 à aujourd'hui</a></li>
-        <li><a href="documents.html"{cls('documents')}>Documents</a></li>
-        <li><a href="methode.html"{cls('methode')}>Méthode</a></li>
-        <li><a href="revision.html"{cls('revision')}>Révision</a></li>
-        <li><a href="projet.html">Projet</a></li>
-      </ul>"""
-
-def header(title, desc, active):
-    return f"""<!DOCTYPE html>
-<html lang="fr-CA">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{esc(title)}</title>
-  <meta name="description" content="{esc(desc)}" />
-  <meta property="og:title" content="{esc(title)}" />
-  <meta property="og:description" content="{esc(desc)}" />
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="fr_CA" />
-  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
-  <link rel="stylesheet" href="../css/style.css" />
-</head>
-<body>
-  <a class="evitement" href="#contenu-principal">Aller au contenu</a>
-  <header class="site-header">
-    <nav class="barre-nav" aria-label="Navigation principale">
-      <a href="../index.html" class="logo">
-        <span class="ecusson">HQC</span>
-        <span>Histoire du Québec et du Canada · Sec. 4</span>
-      </a>
-      <button class="btn-menu" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
-{menu(active)}
-    </nav>
-  </header>
-"""
-
-FOOTER = """  <footer class="site-footer">
-    <p class="copyright">© <span class="annee-courante">2026</span> courshistoire.com — Histoire du Québec et du Canada, 4<sup>e</sup> secondaire.</p>
-  </footer>
-
-  <script src="../js/main.js"></script>
-</body>
-</html>
-"""
-
-def doc_card(e):
-    is_video = e.get("type") == "video"
-    target = e.get("video_url") if is_video else e.get("image_url")
-    thumb = e.get("preview_url") or e.get("image_url")
-    # éviter le contenu mixte : forcer HTTPS (vignettes YouTube en http://)
-    if thumb:
-        thumb = thumb.replace("http://", "https://")
-    if target:
-        target = target.replace("http://", "https://")
-    title = clean(e.get("title"))
-    source = clean(e.get("image_source"))
-    excerpt = clean(e.get("excerpt"))
-    # éviter de répéter le titre au début de l'extrait
-    if excerpt and title and excerpt.startswith(title):
-        excerpt = excerpt[len(title):].strip(" :–-")
-    alt = esc(e.get("alt") or title)
-    cls = "doc-carte video" if is_video else "doc-carte"
-    parts = [f'      <article class="{cls}">']
-    parts.append(f'        <a class="vignette" href="{esc(target)}" target="_blank" rel="noopener">')
-    parts.append(f'          <img loading="lazy" src="{esc(thumb)}" alt="{alt}" />')
-    parts.append('        </a>')
-    parts.append('        <div class="doc-corps">')
-    parts.append(f'          <h4>{esc(title)}</h4>')
-    if source:
-        parts.append(f'          <p class="doc-source">{esc(source)}</p>')
-    if excerpt:
-        parts.append(f'          <p class="doc-extrait">{esc(excerpt)}</p>')
-    parts.append('        </div>')
-    parts.append('      </article>')
-    return "\n".join(parts)
 
 def slug(s):
-    s = re.sub(r"[^a-z0-9]+", "-", s.lower())
-    return s.strip("-")
+    # Ces ancres sont utilisées par methode.html et projet.html : ne pas changer la règle.
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
-# ---- générer les pages de période ----
-counts = {}
-for pname, pnum, ptitle, pyears in PERIODS:
-    entries = [e for e in data if e.get("period") == pname]
-    counts[pnum] = len(entries)
-    # regrouper par dossier en conservant l'ordre d'apparition
-    order = []
-    groups = collections.OrderedDict()
-    for e in entries:
-        dos = clean(e.get("dossier")) or "Autres documents"
-        if dos not in groups:
-            groups[dos] = []
-            order.append(dos)
-        groups[dos].append(e)
 
-    dossier_options = "\n".join(
-        f'        <option value="{slug(dos)}">{esc(dos)}</option>' for dos in order
-    )
-    out = [header(f"Dossiers documentaires — Période {pnum} ({pyears})",
-                  f"Banque de documents (images, gravures, caricatures, vidéos) de la période {pyears} pour l'analyse en classe.",
-                  "documents")]
-    out.append(f"""  <div class="entete-periode">
+def https(url):
+    # éviter le contenu mixte (vignettes YouTube en http://)
+    return (url or "").replace("http://", "https://")
+
+
+def carte(e):
+    video = e.get("type") == "video"
+    cible = https(e.get("video_url") if video else e.get("image_url"))
+    vignette = https(e.get("preview_url") or e.get("image_url"))
+    titre = clean(e.get("title"))
+    source = clean(e.get("image_source"))
+    extrait = clean(e.get("excerpt"))
+    # ne pas répéter le titre au début de l'extrait
+    if extrait and titre and extrait.startswith(titre):
+        extrait = extrait[len(titre):].strip(" :–-")
+    h = [f'      <article class="doc-carte{" video" if video else ""}">',
+         f'        <a class="vignette" href="{esc(cible)}" target="_blank" rel="noopener">',
+         f'          <img loading="lazy" src="{esc(vignette)}" alt="{esc(e.get("alt") or titre)}" />',
+         "        </a>",
+         '        <div class="doc-corps">',
+         f"          <h3>{esc(titre)}</h3>"]
+    if source:
+        h.append(f'          <p class="doc-source">{esc(source)}</p>')
+    if extrait:
+        h.append(f'          <p class="doc-extrait">{esc(extrait)}</p>')
+    h += ["        </div>", "      </article>"]
+    return "\n".join(h)
+
+
+def ecrire(nom, contenu):
+    with open(os.path.join(RACINE, "pages", nom), "w", encoding="utf-8") as f:
+        f.write(contenu)
+
+
+def generer():
+    donnees = json.load(open(SOURCE, encoding="utf-8"))
+    comptes = {}
+    for n, titre, annees, _, _ in PERIODES:
+        dossiers = collections.OrderedDict()
+        for e in donnees:
+            if e.get("period") == f"Période {n}":
+                dossiers.setdefault(clean(e.get("dossier")) or "Autres documents", []).append(e)
+        total = sum(map(len, dossiers.values()))
+        comptes[n] = total
+        options = "\n".join(f'        <option value="{slug(d)}">{esc(d)}</option>' for d in dossiers)
+        liste = "\n".join(f'        <li><a href="#{slug(d)}">{esc(d)}</a> ({len(items)})</li>' for d, items in dossiers.items())
+        sections = "\n".join(
+            f'    <section class="dossier" id="{slug(d)}">\n'
+            f'      <h2>{esc(d)} <span class="compte-docs">({len(items)})</span></h2>\n'
+            '      <div class="doc-grid">\n' + "\n".join(map(carte, items)) + "\n      </div>\n    </section>"
+            for d, items in dossiers.items())
+        i = int(n)
+        prec = (f'<a href="documents-periode-{i-1}.html"><span class="sens">Période précédente</span> Documents {PERIODES[i-2][2]}</a>'
+                if i > 1 else '<a href="documents.html"><span class="sens">Retour</span> Tous les documents</a>')
+        suiv = (f'<a class="suivant" href="documents-periode-{i+1}.html"><span class="sens">Période suivante</span> Documents {PERIODES[i][2]}</a>'
+                if i < 4 else '<a class="suivant" href="methode.html"><span class="sens">Pour les analyser</span> Méthode</a>')
+        corps = f"""  <div class="entete-periode">
     <div class="contenu">
-      <p class="fil-ariane"><a href="../index.html">Accueil</a> › <a href="documents.html">Documents</a> › Période {pnum}</p>
-      <span class="annees">{pyears}</span>
-      <h1>Dossiers documentaires — {esc(ptitle)}</h1>
+      <p class="fil-ariane"><a href="documents.html">Documents d'époque</a></p>
+      <span class="annees">{annees}</span>
+      <h1>{esc(titre)}</h1>
     </div>
   </div>
 
-  <main id="contenu-principal" class="contenu" style="padding-top:2rem; padding-bottom:3rem;">
-    <p>{len(entries)} documents répartis en {len(order)} dossiers. Clique sur une image pour l'afficher en grand format (source d'origine&nbsp;: RÉCITUS, Service national du RÉCIT de l'univers social, et partenaires). Tu peux aussi consulter les <a href="periode-{pnum}.html">notes de cours de cette période</a>.</p>
+  <main id="contenu-principal" class="contenu page-banque">
+    <p>{total} documents. Clique sur une image pour la voir en grand et lire sa source. Pour le contexte, va lire <a href="periode-{n}.html">la matière de cette période</a>.</p>
 
     <div class="barre-recherche" role="search">
-      <input type="search" id="recherche-docs" placeholder="Rechercher un document (mots-clés)…"
+      <input type="search" id="recherche-docs" placeholder="Chercher : usine, Riel, caricature…"
              aria-label="Rechercher un document par mots-clés" />
       <select id="filtre-dossier" aria-label="Filtrer par dossier">
         <option value="">Tous les dossiers</option>
-{dossier_options}
+{options}
       </select>
       <span class="compte-resultats" role="status"></span>
     </div>
 
     <nav class="encadre" aria-label="Liste des dossiers">
-      <span class="titre-encadre">Dossiers de cette période</span>
-      <ul class="liste-dossiers">""")
-    for dos in order:
-        out.append(f'        <li><a href="#{slug(dos)}">{esc(dos)}</a> ({len(groups[dos])})</li>')
-    out.append("      </ul>\n    </nav>\n")
-
-    for dos in order:
-        items = groups[dos]
-        out.append(f'    <section class="dossier" id="{slug(dos)}">')
-        out.append(f'      <h3>{esc(dos)} <span class="compte-docs">— {len(items)} document(s)</span></h3>')
-        out.append('      <div class="doc-grid">')
-        for e in items:
-            out.append(doc_card(e))
-        out.append('      </div>')
-        out.append('    </section>')
-
-    # navigation entre périodes
-    prev_link = f'<a href="documents-periode-{int(pnum)-1}.html"><span class="sens">← Période précédente</span> Documents</a>' if pnum != "1" else '<a href="documents.html"><span class="sens">← Retour</span> Tous les dossiers</a>'
-    next_link = f'<a class="suivant" href="documents-periode-{int(pnum)+1}.html"><span class="sens">Période suivante →</span> Documents</a>' if pnum != "4" else '<a class="suivant" href="periode-4.html"><span class="sens">Notes de cours →</span> Période 4</a>'
-    out.append(f'''
-    <nav class="nav-periodes" aria-label="Navigation entre les périodes">
-      {prev_link}
-      {next_link}
+      <span class="titre-encadre">Dossiers</span>
+      <ul class="liste-dossiers">
+{liste}
+      </ul>
     </nav>
-  </main>
-''')
-    out.append(FOOTER)
-    path = os.path.join(ROOT, "pages", f"documents-periode-{pnum}.html")
-    open(path, "w", encoding="utf-8").write("\n".join(out))
-    print("écrit", path, "-", len(entries), "documents")
 
-# ---- générer la page hub ----
-hub = [header("Dossiers documentaires — Histoire du Québec et du Canada, Sec. 4",
-              "Banque de documents historiques (images, gravures, caricatures, vidéos) organisée par période pour l'analyse en classe.",
-              "documents")]
-hub.append("""  <div class="entete-periode">
+{sections}
+
+    <nav class="nav-periodes" aria-label="Navigation entre les périodes">
+      {prec}
+      {suiv}
+    </nav>
+  </main>"""
+        ecrire(f"documents-periode-{n}.html", page(
+            f"Documents d'époque, {annees} | Histoire, 4e secondaire",
+            f"Photos, gravures, caricatures, cartes et vidéos de la période {annees}, à analyser en classe.",
+            corps, actif="documents", periode=n, classe=f"p{n}"))
+        print(f"documents-periode-{n}.html : {total} documents")
+
+    chapitres = "\n".join(f"""      <li class="p{n}">
+        <span class="annees">{annees}</span>
+        <h2><a href="documents-periode-{n}.html">{esc(titre)}</a></h2>
+        <p>{comptes[n]} documents</p>
+      </li>""" for n, titre, annees, _, _ in PERIODES)
+    ecrire("documents.html", page(
+        "Documents d'époque | Histoire du Québec et du Canada, 4e secondaire",
+        "Banque de documents historiques (photos, gravures, caricatures, cartes, vidéos) classés par période.",
+        f"""  <div class="entete-periode">
     <div class="contenu">
-      <p class="fil-ariane"><a href="../index.html">Accueil</a> › Documents</p>
-      <h1>Dossiers documentaires</h1>
+      <h1>Documents d'époque</h1>
     </div>
   </div>
 
-  <main id="contenu-principal" class="contenu" style="padding-top:2.5rem; padding-bottom:3rem;">
-    <p>Une banque de documents historiques (photos, gravures, caricatures, cartes et vidéos) organisée par période, pour pratiquer l'analyse de documents. Les images proviennent de RÉCITUS (Service national du RÉCIT de l'univers social) et de ses partenaires; clique sur une image pour l'afficher en grand format.</p>
+  <main id="contenu-principal" class="contenu page-banque">
+    <p>{sum(comptes.values())} photos, gravures, caricatures, cartes et vidéos pour pratiquer l'analyse de documents. Ils viennent de RÉCITUS (Service national du RÉCIT de l'univers social) et de ses partenaires, et chacun indique sa source.</p>
 
-    <div class="grille-periodes">""")
-for pname, pnum, ptitle, pyears in PERIODS:
-    hub.append(f"""      <article class="carte-periode">
-        <div class="corps">
-          <span class="numero">Période {pnum}</span>
-          <h3>{esc(ptitle)}</h3>
-          <span class="annees">{pyears}</span>
-          <p>{counts[pnum]} documents à analyser.</p>
-          <a class="lien-carte" href="documents-periode-{pnum}.html">Voir les dossiers →</a>
-        </div>
-      </article>""")
-hub.append("""    </div>
-  </main>
-""")
-hub.append(FOOTER)
-open(os.path.join(ROOT, "pages", "documents.html"), "w", encoding="utf-8").write("\n".join(hub))
-print("écrit hub documents.html ; total", sum(counts.values()), "documents")
+    <ol class="chapitres" style="margin-top:2rem">
+{chapitres}
+    </ol>
+  </main>""", actif="documents"))
+    print(f"documents.html : {sum(comptes.values())} documents")
+    return comptes
+
+
+if __name__ == "__main__":
+    generer()
