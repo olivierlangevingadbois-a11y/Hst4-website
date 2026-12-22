@@ -68,12 +68,35 @@
   tirées des illustrations, frise des quatre périodes toujours visible, polices
   hébergées dans le dépôt. `python3 tools/generer_site.py` régénère tout le site.
 
+- [x] **Étape 14 : révision refaite** (`contenu/revision.md`,
+  `tools/generer_revision.py`, `tools/questions.py`, `js/questions.js`,
+  `js/revision.js`) : remplace les étapes 1, 3 et 8. Dix ateliers (reconnaître la
+  consigne, puis un par opération), 63 exercices, 67 questions, les quatre périodes
+  dans chaque atelier. Réponses à écrire avec repérage de la recette, chaînes de
+  causalité, dossiers avec intrus, cartes, série mélangée. Un seul moteur de questions
+  pour tout le site.
+
+## Idées pour la suite
+
+Rien n'est commencé. À choisir avant de commencer.
+
+- **Étudier** : cartes éclair à partir des définitions et des dates, qui reviennent
+  selon les erreurs; plan d'étude avant l'examen de fin d'année; examen blanc
+  chronométré, avec un dossier documentaire original.
+- **Enseigner** : bilan que l'élève copie dans Teams; lien direct vers un exercice;
+  mode projection pour la classe. Les corrigés restent hors du dépôt.
+- **Matière** : frise des quatre périodes à parcourir par thème; fils conducteurs
+  (Premiers Peuples et Inuits, femmes, langue); rappel de la 3e secondaire.
+- **Documents** : méthode pour critiquer une source; vérification régulière des images
+  de RÉCITUS.
+- **Accessibilité** : lecture à voix haute; taille du texte et contraste au choix.
+- **Technique** : consultation sans réseau; contrôles automatiques à chaque
+  modification; adresse courshistoire.com; indexation par Google.
+
 ## Notes de contexte
 
 - 435 documents dans la banque (`data/repertoire_images.json`), tous d'origine
   RÉCITUS (domaine public ou Creative Commons, attribution complète).
-- 39 questions à choix multiple dans `pages/revision.html` (27 en 9 séries par OI
-  + 12 en série d'entraînement), dont 20 appuyées sur un document RÉCITUS et
-  2 sur un tableau de données maison.
+- 98 questions dans les pages de période et 67 dans `pages/revision.html`.
 - Le site est servi par GitHub Pages; la mise en privé se fait dans les
   réglages GitHub (hors de portée des outils de cette session).

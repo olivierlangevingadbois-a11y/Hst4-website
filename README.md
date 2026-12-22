@@ -6,14 +6,15 @@ Site **statique** : HTML, CSS et JavaScript, sans dépendance externe.
 ## Modifier la matière
 
 Le texte des quatre pages de période se trouve dans `contenu/periode-1.md` à
-`periode-4.md`. Après une modification :
+`periode-4.md`, et les exercices de la page Révision dans `contenu/revision.md`. Après
+une modification :
 
 ```bash
 python3 tools/generer_site.py
 ```
 
-Ne modifie pas `pages/periode-*.html` ni `pages/documents*.html` à la main : elles
-sont réécrites à chaque fois.
+Ne modifie pas `pages/periode-*.html`, `pages/revision.html` ni `pages/documents*.html`
+à la main : elles sont réécrites à chaque fois.
 
 | Dans le fichier | Résultat |
 |---|---|
@@ -33,19 +34,42 @@ de copier une question qui existe déjà.
 au programme. Le script s'arrête et dit laquelle manque si une connaissance n'est plus
 traitée, si une image n'existe pas dans la banque ou si une question est mal écrite.
 
+## Modifier la révision
+
+`contenu/revision.md` contient un atelier par opération intellectuelle. Les questions
+s'écrivent comme dans les pages de période, avec quelques éléments de plus :
+
+| Dans le fichier | Résultat |
+|---|---|
+| `# oi-4 \| 4 \| Titre \| fiche \| Question courte` | atelier (la fiche est l'ancre de la page Méthode) |
+| `recette: Texte + cle:Texte + rouge:Texte` | recette de réponse (`cle:` en jaune, `rouge:` en rouge) |
+| `piege: Texte` | mise en garde au début de l'atelier |
+| `ex: 2 \| Titre \| 2:guerre-1-c` | exercice de la période 2, avec le passage du cours à relire |
+| `cit: Titre \| « Citation » \| Source` | citation; elle doit exister mot pour mot dans la banque |
+| `texte:`, `fig:`, `tab:`, `graph:` | résumé, image de la banque, tableau, graphique à barres |
+| `q: docs` | choisir les bons documents dans un dossier |
+| `q: chaine` | placer des maillons dans l'ordre (`0.` pour un intrus) |
+| `q: carte canada` ou `q: carte quebec` | cliquer sur le bon endroit |
+| `q: rediger` | réponse écrite : `?` élément repéré, `=` modèle, `*` à cocher |
+
+Le script s'arrête si une citation est modifiée, si un renvoi au cours n'existe pas, si
+un atelier oublie une période ou si une réponse modèle ne suit pas sa propre recette.
+
 ## Structure
 
 ```
-contenu/       matière des quatre périodes (à modifier ici)
-data/          programme.json (connaissances), repertoire_images.json (435 documents)
+contenu/       matière des quatre périodes et exercices de révision (à modifier ici)
+data/          programme.json (connaissances), repertoire_images.json (435 documents), cartes.json
 tools/         generer_site.py lance tout; gabarit.py contient la navigation et le pied de page
-pages/         pages du site; methode, revision et projet sont écrites à la main
-css/ js/       style.css, projet.css; main.js, lecture.js (questions et progression), projet.js
+pages/         pages du site; methode et projet sont écrites à la main
+css/ js/       style.css, projet.css; questions.js (tous les types de questions), lecture.js
+               (pages de période), revision.js (ateliers), main.js, projet.js
 polices/       Barlow Condensed et Atkinson Hyperlegible Next (licence OFL)
 gabarits/      cahier-equipe.pptx
 ```
 
-La progression des élèves est gardée dans leur navigateur (`localStorage`). Rien n'est
+La progression des élèves est gardée dans leur navigateur (`localStorage`), et leurs
+brouillons de réponses jusqu'à la fermeture de l'onglet (`sessionStorage`). Rien n'est
 envoyé ailleurs.
 
 ## Voir le site sur son ordinateur
@@ -60,6 +84,8 @@ python3 -m http.server 8000
 Les 435 documents viennent de RÉCITUS (Service national du RÉCIT de l'univers social) et
 de ses partenaires. Les images sont affichées à partir de `documents.recitus.qc.ca`.
 Toujours **indiquer la source** et respecter la **licence** de chaque document.
+
+Les cartes viennent de Natural Earth (domaine public).
 
 ## Projet : cahier d'étude en réseaux de concepts
 

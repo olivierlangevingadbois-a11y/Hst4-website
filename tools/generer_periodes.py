@@ -9,12 +9,7 @@ Format du contenu
   tab: Légende                 tableau; les lignes suivantes commencent par |
   fig: 942 | Légende           image de la banque (numéro fileid de RÉCITUS)
   doc: mots | Texte du lien    recherche dans la banque de documents
-  q: type @a,b                 question; @ = énoncés à relire en cas d'erreur
-     choix    « + » bonne réponse, « - » mauvaise, « // » rétroaction
-     classer  « = A = B » catégories, « * élément // numéro de catégorie »
-     ordre    « 1. élément // date » dans le bon ordre
-     trous    {bonne/autre/autre} dans la phrase
-     « > »    explication affichée à la fin
+  q: type @a,b                 question (voir tools/questions.py); @ = énoncés à relire en cas d'erreur
   date: 1840 | Fait            ligne du temps
 
 Le script s'arrête si un énoncé du programme manque, si une image ou une
@@ -22,105 +17,26 @@ recherche ne donne rien, ou si une question est mal formée.
 """
 import json
 import os
-import random
 import re
-import sys
-import unicodedata
 
 from gabarit import PERIODES, RACINE, esc, page
+from questions import BANQUE, Redacteur, erreur, lire, nb_resultats, normaliser
 
-LETTRES = "abcdefgh"
-TYPES = {
-    "choix": "Choisis la bonne réponse",
-    "classer": "Classe chaque élément",
-    "ordre": "Clique sur les éléments, du premier au dernier",
-    "trous": "Complète le texte",
-}
-
-
-def erreur(msg):
-    sys.exit("ERREUR : " + msg)
-
-
-def lire(*chemin):
-    with open(os.path.join(RACINE, *chemin), encoding="utf-8") as f:
-        return f.read()
-
-
-BANQUE = json.loads(lire("data", "repertoire_images.json"))
 PROGRAMME = json.loads(lire("data", "programme.json"))
-PAR_ID = {}
-for _e in BANQUE:
-    _m = re.search(r"fileid=(\d+)", _e.get("image_url") or "")
-    if _m:
-        PAR_ID.setdefault(_m.group(1), _e)
 
 
-def normaliser(s):
-    return "".join(c for c in unicodedata.normalize("NFD", (s or "").lower()) if not unicodedata.combining(c))
-
-
-def nb_resultats(periode, requete):
-    mots = normaliser(requete).split()
-    n = 0
-    for e in BANQUE:
-        if e["period"] != f"Période {periode}":
-            continue
-        texte = normaliser(" ".join(e.get(k) or "" for k in ("title", "image_source", "excerpt")))
-        n += all(m in texte for m in mots)
-    return n
-
-
-class Page:
+class Page(Redacteur):
     def __init__(self, numero):
+        super().__init__()
         self.n = numero
         self.meta = {}
         self.parties = []      # [titre, [sections]]
         self.dates = []
-        self.lexique = {}
         self.nb_questions = 0
 
-    # ---------- texte ----------
-    def ligne(self, s, concepts=True):
-        s = esc(s).replace("&#x27;", "’").replace("&quot;", '"')
-        s = s.replace("'", "’")
-
-        def concept(m):
-            mot, definition = m.group(1), m.group(2)
-            if not concepts:
-                return mot
-            self.lexique.setdefault(mot, definition)
-            return (f'<button type="button" class="mot" data-def="{esc(definition)}">{mot}</button>')
-
-        s = re.sub(r"\[\[(.+?)\|(.+?)\]\]", concept, s)
-        s = re.sub(r"\*\*\*(.+?)\*\*\*", r"<strong><em>\1</em></strong>", s)
-        s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
-        s = re.sub(r"\*(.+?)\*", r"<em>\1</em>", s)
-        s = re.sub(r"\^(.+?)\^", r"<sup>\1</sup>", s)
-        s = re.sub(r"« ", "«\u00a0", s)
-        s = re.sub(r" ([»:%$])", "\u00a0\\1", s)
-        s = re.sub(r"(\d) (\d{3})\b", "\\1\u00a0\\2", s)
-        return s
-
-    def attribut(self, s):
-        """Rétroaction HTML rangée dans un attribut."""
-        return self.ligne(s, False).replace("&", "&amp;").replace('"', "&quot;").replace("<", "&lt;").replace(">", "&gt;")
-
-    # ---------- blocs ----------
-    def figure(self, ident, legende):
-        e = PAR_ID.get(ident) or erreur(f"période {self.n} : image {ident} absente de la banque")
-        if e["period"] != f"Période {self.n}":
-            print(f"  note : l'image {ident} vient de {e['period']}")
-        credit = re.sub(r"\s+", " ", e.get("image_source") or "").replace(" ,", ",").replace(" .", ".").strip()
-        if not credit:
-            erreur(f"image {ident} sans source")
-        url = esc(e["image_url"].replace("http://", "https://"))
-        return (f'<figure class="document">\n<img loading="lazy" src="{url}" alt="{esc(re.sub(r"[*^]", "", legende))}" />\n'
-                f'<figcaption>{self.ligne(legende)} <span class="source">{esc(credit)}</span></figcaption>\n</figure>')
-
-    def question(self, section, entete, corps):
+    def question_de_lecture(self, section, entete, corps):
         m = re.match(r"q: (\w+)(?: @([a-h,]+))?$", entete)
-        if not m or m.group(1) not in TYPES:
+        if not m:
             erreur(f"question mal formée : {entete}")
         genre, refs = m.group(1), (m.group(2) or "a").split(",")
         for r in refs:
@@ -129,80 +45,7 @@ class Page:
         section["nq"] += 1
         self.nb_questions += 1
         ident = f"q-{section['ancre']}-{section['nq']}"
-        hasard = random.Random(f"{self.n}{ident}")
-        explication = next((l[2:] for l in corps if l.startswith("> ")), "")
-        corps = [l for l in corps if not l.startswith("> ")]
-        h = []
-
-        if genre == "choix":
-            enonce, options = corps[0], corps[1:]
-            bonnes = [o for o in options if o.startswith("+ ")]
-            if len(bonnes) != 1 or len(options) < 3 or any(" // " not in o for o in options):
-                erreur(f"{ident} : il faut une seule bonne réponse et une rétroaction par choix")
-            h.append('<ul class="choix">')
-            for o in options:
-                texte, retour = o[2:].split(" // ", 1)
-                bon = ' data-bon="1"' if o[0] == "+" else ""
-                h.append(f'<li><button type="button"{bon} data-retour="{self.attribut(retour)}">{self.ligne(texte, False)}</button></li>')
-            h.append("</ul>")
-
-        elif genre == "classer":
-            enonce = corps[0]
-            cats = [c.strip() for c in corps[1].split("=") if c.strip()]
-            elements = [l[2:].split(" // ") for l in corps[2:] if l.startswith("* ")]
-            if len(cats) < 2 or any(int(v) not in range(1, len(cats) + 1) for _, v in elements):
-                erreur(f"{ident} : catégories invalides")
-            if {int(v) for _, v in elements} != set(range(1, len(cats) + 1)):
-                erreur(f"{ident} : une catégorie ne sert pas")
-            h.append('<ul class="classer">')
-            for i, (texte, v) in enumerate(elements, 1):
-                h.append(f'<li data-bon="{v}"><span class="element" id="{ident}-{i}">{self.ligne(texte, False)}</span>'
-                         f'<span class="cats" role="group" aria-labelledby="{ident}-{i}">'
-                         + "".join(f'<button type="button" data-v="{k}" aria-pressed="false">{self.ligne(c, False)}</button>'
-                                   for k, c in enumerate(cats, 1)) + "</span></li>")
-            h.append("</ul>")
-
-        elif genre == "ordre":
-            enonce = corps[0]
-            elements = [re.match(r"(\d+)\. (.+?) // (.+)$", l) or erreur(f"{ident} : {l}") for l in corps[1:]]
-            if [int(e.group(1)) for e in elements] != list(range(1, len(elements) + 1)):
-                erreur(f"{ident} : numérotation")
-            melange = elements[:]
-            while melange == elements:
-                hasard.shuffle(melange)
-            h.append('<ul class="ordre">')
-            for e in melange:
-                h.append(f'<li><button type="button" data-rang="{e.group(1)}" data-info="{self.attribut(e.group(3))}">'
-                         f'<span class="rang" aria-hidden="true"></span><span class="t">{self.ligne(e.group(2), False)}</span></button></li>')
-            h.append("</ul>")
-
-        else:  # trous
-            enonce = "Complète le texte avec les bons mots."
-
-            def trou(m, compteur=[0]):
-                compteur[0] += 1
-                choix = m.group(1).split("/")
-                if len(choix) < 3:
-                    erreur(f"{ident} : trois choix par trou")
-                bon, melange = choix[0], choix[:]
-                hasard.shuffle(melange)
-                return (f'<select data-bon="{bon}" aria-label="Mot manquant {compteur[0]}"><option value="">…</option>'
-                        + "".join(f'<option value="{c}">{c}</option>' for c in melange) + "</select>")
-
-            texte = self.ligne(corps[0], False)
-            if "{" not in texte:
-                erreur(f"{ident} : aucun trou")
-            # chaque trou reste collé à la ponctuation qui le suit
-            compte = [0]
-            texte = re.sub(r"\{(.+?)\}", lambda m: trou(m, compte), texte)
-            h.append(f'<p class="trous">{texte}</p>')
-
-        cibles = " ".join(f"{section['ancre']}-{r}" for r in refs)
-        return (f'<div class="verif-q" id="{ident}" data-type="{genre}" data-relire="{cibles}"'
-                + (f' data-explication="{self.attribut(explication)}"' if explication else "") + ">\n"
-                f'<p class="consigne">{TYPES[genre]}</p>\n'
-                f'<p class="enonce">{self.ligne(enonce, False)}</p>\n' + "\n".join(h)
-                + '\n<div class="retour" role="status"></div>\n</div>')
+        return self.question(ident, genre, corps, " ".join(f"{section['ancre']}-{r}" for r in refs), f"{self.n}{ident}")
 
     # ---------- lecture du fichier ----------
     def charger(self):
@@ -260,24 +103,14 @@ class Page:
                 while i < len(lignes) and lignes[i].strip():
                     bloc.append(lignes[i].strip())
                     i += 1
-                section["q"].append(self.question(section, l, bloc))
+                section["q"].append(self.question_de_lecture(section, l, bloc))
                 continue
             if l.startswith("tab: "):
                 rangees = []
                 while i < len(lignes) and lignes[i].startswith("|"):
-                    rangees.append([c.strip() for c in lignes[i].strip().strip("|").split("|")] if lignes[i].count("|") > 2 else [])
+                    rangees.append(lignes[i])
                     i += 1
-                n = len(rangees[0])
-                h = [f'<div class="tableau-wrap"><table>\n<caption>{self.ligne(l[5:])}</caption>\n<thead><tr>'
-                     + "".join(f'<th scope="col">{self.ligne(c)}</th>' if c else "<td></td>" for c in rangees[0]) + "</tr></thead>\n<tbody>"]
-                entete_ligne = rangees[0][0] in ("", "Idéologie", "Loi")
-                for r in rangees[1:]:
-                    r += [""] * (n - len(r))
-                    cellules = [f'<th scope="row">{self.ligne(c)}</th>' if k == 0 and entete_ligne else f"<td>{self.ligne(c)}</td>"
-                                for k, c in enumerate(r)]
-                    h.append("<tr>" + "".join(cellules) + "</tr>")
-                h.append("</tbody></table></div>")
-                sortie.append("\n".join(h))
+                sortie.append(self.tableau(l[5:], rangees))
                 continue
             if l.startswith("- "):
                 puces = [l[2:]]
@@ -417,7 +250,7 @@ class Page:
     </article>
   </main>"""
         titre = f'{m["titre"]} ({m["annees"]}) | Histoire, 4e secondaire'
-        return page(titre, m["description"], html, periode=n, classe=f"p{n}", scripts=("main.js", "lecture.js"))
+        return page(titre, m["description"], html, periode=n, classe=f"p{n}", scripts=("main.js", "questions.js", "lecture.js"))
 
 
 def generer():

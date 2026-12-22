@@ -3,25 +3,27 @@
 
 1. pages de période      (contenu/periode-N.md, data/programme.json)
 2. banque de documents   (data/repertoire_images.json)
-3. navigation et pied de page des pages écrites à la main (tools/gabarit.py)
+3. révision              (contenu/revision.md, data/cartes.json)
+4. navigation et pied de page des pages écrites à la main (tools/gabarit.py)
 """
 import os
 import re
 
 import generer_documents
 import generer_periodes
+import generer_revision
 from gabarit import RACINE, maj_page_fixe
 
 stats = generer_periodes.generer()
 generer_documents.generer()
+revision = generer_revision.generer()
 
 for chemin, actif, dans_pages in [("index.html", "", False), ("404.html", "", False),
                                   ("pages/methode.html", "methode", True),
-                                  ("pages/revision.html", "revision", True),
                                   ("pages/projet.html", "projet", True)]:
     maj_page_fixe(chemin, actif, dans_pages)
 
-# Accueil : nombre de sections et de questions par période
+# Accueil : nombre de sections, de questions et d'exercices
 accueil = os.path.join(RACINE, "index.html")
 s = open(accueil, encoding="utf-8").read()
 for n, st in stats.items():
@@ -29,5 +31,9 @@ for n, st in stats.items():
                    rf'\g<1>{st["sections"]} sections, {st["questions"]} questions de lecture\2', s, flags=re.S)
     if k != 1:
         raise SystemExit(f"index.html : zone d'avancement {n} introuvable")
+s, k = re.subn(r'(<p data-revision>).*?(</p>)',
+               rf'\g<1>{revision["exercices"]} exercices sur les neuf façons de répondre, dont {revision["ecrites"]} réponses à écrire et à comparer avec un modèle.\2', s, flags=re.S)
+if k != 1:
+    raise SystemExit("index.html : description de la révision introuvable")
 open(accueil, "w", encoding="utf-8").write(s)
 print("navigation et pied de page à jour")

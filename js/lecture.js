@@ -1,5 +1,6 @@
 /* ===================================================================
-   Lecture interactive : questions dans le texte, définitions, progression.
+   Pages de période et accueil : progression, définitions, relecture.
+   Les questions elles-mêmes sont dans js/questions.js, chargé avant.
    La progression reste dans le navigateur de l'élève (localStorage) :
    rien n'est envoyé ailleurs.
    =================================================================== */
@@ -23,18 +24,26 @@
     }
   }
 
-  function el(balise, classe, texte) {
-    const e = document.createElement(balise);
-    if (classe) e.className = classe;
-    if (texte) e.textContent = texte;
-    return e;
+  const el = window.HQC.el;
+
+  /* « Relire le passage » : ici, le passage est plus haut dans la même page. */
+  function brancher(q, reussite, dejaReussie) {
+    window.HQC.brancher(q, {
+      reussite: reussite,
+      dejaReussie: dejaReussie,
+      relire: function () {
+        const ids = (q.dataset.relire || "").split(" ").filter(function (id) { return document.getElementById(id); });
+        if (!ids.length) return null;
+        const b = el("button", "btn-petit clair", ids.length > 1 ? "Relire les passages" : "Relire le passage");
+        b.type = "button";
+        b.addEventListener("click", function () { montrerPassage(q, ids); });
+        return b;
+      },
+    });
   }
 
   const main = document.querySelector("main[data-periode]");
   if (main) pageDePeriode(main);
-  document.querySelectorAll(".verif-q[data-demo]").forEach(function (q) {
-    brancher(q, function () {});
-  });
   accueil();
 
   // ---------- Accueil : où en est l'élève ----------
@@ -223,273 +232,6 @@
       if (e.key === "Escape") fermer(true);
     });
     window.addEventListener("resize", function () { fermer(false); });
-  }
-
-  // ---------- Questions ----------
-  function brancher(q, reussite, dejaReussie) {
-    const retour = q.querySelector(".retour");
-    let erreurs = 0;
-
-    function relire() {
-      const ids = (q.dataset.relire || "").split(" ").filter(function (id) { return document.getElementById(id); });
-      if (!ids.length) return null;
-      const b = el("button", "btn-petit clair", ids.length > 1 ? "Relire les passages" : "Relire le passage");
-      b.type = "button";
-      b.addEventListener("click", function () { montrerPassage(q, ids); });
-      return b;
-    }
-
-    function dire(juste, verdict, detail) {
-      retour.className = "retour " + (juste ? "juste" : "faux");
-      retour.textContent = "";
-      const p = el("p", "");
-      p.appendChild(el("span", "verdict", verdict + " "));
-      const d = el("span");
-      d.innerHTML = detail || "";
-      p.appendChild(d);
-      retour.appendChild(p);
-      if (juste && q.dataset.explication) {
-        const x = el("p");
-        x.innerHTML = q.dataset.explication;
-        retour.appendChild(x);
-      }
-      const barre = el("div", "actions");
-      if (!juste) {
-        const r = relire();
-        if (r) barre.appendChild(r);
-      }
-      if (barre.children.length) retour.appendChild(barre);
-    }
-
-    function reussir(verdict, detail) {
-      dire(true, verdict || (erreurs ? "Voilà!" : "Bravo!"), detail);
-      q.dataset.reussie = "1";
-      if (!dejaReussie || !erreurs) reussite(erreurs === 0);
-      dejaReussie = true;
-      const recommencer = el("button", "btn-petit clair", "Refaire la question");
-      recommencer.type = "button";
-      recommencer.addEventListener("click", function () {
-        erreurs = 0;
-        retour.className = "retour";
-        retour.textContent = "";
-        delete q.dataset.reussie;
-        moteurs[q.dataset.type].vider();
-        const premier = q.querySelector("button, select");
-        if (premier) premier.focus();
-      });
-      const barre = el("div", "actions");
-      barre.appendChild(recommencer);
-      retour.appendChild(barre);
-    }
-
-    function barreVerifier(action) {
-      const barre = el("div", "actions");
-      const b = el("button", "btn-petit", "Vérifier");
-      b.type = "button";
-      b.disabled = true;
-      b.addEventListener("click", action);
-      barre.appendChild(b);
-      q.insertBefore(barre, retour);
-      return b;
-    }
-
-    function melanger(liste) {
-      const enfants = Array.from(liste.children);
-      for (let i = enfants.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        const t = enfants[i];
-        enfants[i] = enfants[j];
-        enfants[j] = t;
-      }
-      enfants.forEach(function (e) { liste.appendChild(e); });
-    }
-
-    const moteurs = {
-      choix: (function () {
-        const liste = q.querySelector(".choix");
-        if (!liste) return null;
-        const boutons = Array.from(liste.querySelectorAll("button"));
-        melanger(liste);
-        boutons.forEach(function (b) {
-          b.addEventListener("click", function () {
-            if (b.dataset.bon) {
-              b.classList.add("bon");
-              boutons.forEach(function (x) { x.disabled = true; });
-              reussir("", b.dataset.retour.replace(/^Exact\. ?/, ""));
-            } else {
-              erreurs++;
-              b.classList.add("mauvais");
-              b.disabled = true;
-              dire(false, "Pas tout à fait.", b.dataset.retour);
-            }
-          });
-        });
-        return {
-          vider: function () {
-            boutons.forEach(function (b) { b.disabled = false; b.classList.remove("bon", "mauvais"); });
-            melanger(liste);
-          },
-        };
-      })(),
-
-      classer: (function () {
-        const liste = q.querySelector(".classer");
-        if (!liste) return null;
-        const rangees = Array.from(liste.children);
-        rangees.forEach(function (li) {
-          const boutons = Array.from(li.querySelectorAll("button"));
-          boutons.forEach(function (b) {
-            b.addEventListener("click", function () {
-              boutons.forEach(function (x) { x.classList.remove("mauvais"); x.setAttribute("aria-pressed", "false"); });
-              b.setAttribute("aria-pressed", "true");
-              if (b.dataset.v === li.dataset.bon) {
-                b.classList.add("bon");
-                li.classList.add("reussi");
-                boutons.forEach(function (x) { x.disabled = true; });
-                const reste = rangees.filter(function (r) { return !r.classList.contains("reussi"); }).length;
-                if (!reste) reussir(erreurs ? "Tout est classé." : "Sans faute!", "");
-                else {
-                  retour.className = "retour";
-                  retour.textContent = "";
-                  const suivant = rangees.find(function (r) { return !r.classList.contains("reussi"); });
-                  if (document.activeElement === document.body || document.activeElement === b) {
-                    suivant.querySelector("button").focus({ preventScroll: true });
-                  }
-                }
-              } else {
-                erreurs++;
-                b.classList.add("mauvais");
-                b.disabled = true;
-                const texte = li.querySelector(".element").innerHTML;
-                dire(false, "À revoir :", texte);
-              }
-            });
-          });
-        });
-        return {
-          vider: function () {
-            rangees.forEach(function (li) {
-              li.classList.remove("reussi");
-              li.querySelectorAll("button").forEach(function (b) {
-                b.disabled = false;
-                b.classList.remove("bon", "mauvais");
-                b.setAttribute("aria-pressed", "false");
-              });
-            });
-          },
-        };
-      })(),
-
-      ordre: (function () {
-        const liste = q.querySelector(".ordre");
-        if (!liste) return null;
-        const boutons = Array.from(liste.querySelectorAll("button"));
-        let suite = [];
-        const verifier = barreVerifier(function () {
-          const juste = suite.every(function (b, i) { return Number(b.dataset.rang) === i + 1; });
-          verifier.disabled = true;
-          if (juste) {
-            boutons.forEach(function (b) {
-              b.disabled = true;
-              b.classList.add("bon");
-              const info = el("span", "info");
-              info.innerHTML = b.dataset.info;
-              b.appendChild(info);
-              liste.appendChild(b.parentNode);
-            });
-            suite.forEach(function (b) { liste.appendChild(b.parentNode); });
-            reussir(erreurs ? "C’est le bon ordre." : "Sans faute!", "");
-          } else {
-            erreurs++;
-            let bien = 0;
-            while (bien < suite.length && Number(suite[bien].dataset.rang) === bien + 1) bien++;
-            suite.slice(bien).forEach(function (b) { b.classList.add("mauvais"); });
-            suite = suite.slice(0, bien);
-            numeroter();
-            dire(false, "Pas encore.", bien
-              ? (bien === 1 ? "Le premier élément est bien placé. " : "Les " + bien + " premiers éléments sont bien placés. ") + "Reprends à partir de là."
-              : "Cherche d’abord l’élément qui vient en premier.");
-          }
-        });
-        function numeroter() {
-          boutons.forEach(function (b) {
-            const i = suite.indexOf(b);
-            const rang = b.querySelector(".rang");
-            if (i === -1) {
-              rang.textContent = "";
-              delete b.dataset.place;
-              b.removeAttribute("aria-label");
-            } else {
-              rang.textContent = i + 1;
-              b.dataset.place = i + 1;
-              b.setAttribute("aria-label", "Position " + (i + 1) + " : " + b.querySelector(".t").textContent);
-            }
-          });
-          verifier.disabled = suite.length !== boutons.length;
-        }
-        boutons.forEach(function (b) {
-          b.addEventListener("click", function () {
-            boutons.forEach(function (x) { x.classList.remove("mauvais"); });
-            const i = suite.indexOf(b);
-            if (i === -1) suite.push(b);
-            else suite.splice(i, 1);
-            numeroter();
-          });
-        });
-        return {
-          vider: function () {
-            suite = [];
-            boutons.forEach(function (b) {
-              b.disabled = false;
-              b.classList.remove("bon", "mauvais");
-              const info = b.querySelector(".info");
-              if (info) info.remove();
-            });
-            melanger(liste);
-            numeroter();
-          },
-        };
-      })(),
-
-      trous: (function () {
-        const texte = q.querySelector(".trous");
-        if (!texte) return null;
-        const listes = Array.from(texte.querySelectorAll("select"));
-        const verifier = barreVerifier(function () {
-          const fautes = listes.filter(function (s) {
-            const bon = s.value === s.dataset.bon;
-            s.classList.toggle("bon", bon);
-            s.classList.toggle("mauvais", !bon);
-            if (bon) s.disabled = true;
-            return !bon;
-          });
-          verifier.disabled = true;
-          if (!fautes.length) reussir(erreurs ? "Tout est juste maintenant." : "Sans faute!", "");
-          else {
-            erreurs++;
-            dire(false, fautes.length === 1 ? "Il reste un mot à corriger." : "Il reste " + fautes.length + " mots à corriger.", "");
-          }
-        });
-        listes.forEach(function (s) {
-          s.addEventListener("change", function () {
-            s.classList.remove("mauvais");
-            verifier.disabled = listes.some(function (x) { return !x.value; });
-          });
-        });
-        return {
-          vider: function () {
-            listes.forEach(function (s) { s.disabled = false; s.value = ""; s.classList.remove("bon", "mauvais"); });
-            verifier.disabled = true;
-          },
-        };
-      })(),
-    };
-
-    if (dejaReussie) {
-      retour.className = "retour juste";
-      retour.appendChild(el("span", "verdict", "Déjà réussie."));
-      retour.appendChild(document.createTextNode(" Tu peux la refaire pour réviser."));
-    }
   }
 
   // ---------- Relire le passage, puis revenir ----------
