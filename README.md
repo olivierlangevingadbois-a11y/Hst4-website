@@ -6,22 +6,22 @@ Site **statique** : HTML, CSS et JavaScript, sans dépendance externe.
 ## Modifier la matière
 
 Le texte des quatre pages de période se trouve dans `contenu/periode-1.md` à
-`periode-4.md`, et les exercices de la page Révision dans `contenu/revision.md`. Après
-une modification :
+`periode-4.md`, les exercices de la page Révision dans `contenu/revision.md`, les
+mini-examens dans `contenu/examen-1.md` à `examen-4.md` et les définitions dans
+`contenu/lexique.md`. Après une modification :
 
 ```bash
 python3 tools/generer_site.py
 ```
 
-Ne modifie pas `pages/periode-*.html`, `pages/revision.html` ni `pages/documents*.html`
-à la main : elles sont réécrites à chaque fois.
+Ne modifie pas à la main `pages/periode-*.html`, `mini-examen-*.html`, `revision.html`,
+`lexique.html` ni `documents*.html` : elles sont réécrites à chaque fois.
 
 | Dans le fichier | Résultat |
 |---|---|
 | `# Titre` | grande partie |
 | `## ancre \| Titre \| Titre court` | section (le titre court va dans le sommaire) |
 | `### a \| Énoncé` | connaissance au programme |
-| `[[mot\|définition]]` | concept cliquable, ajouté au lexique |
 | `fig: 1234 \| Légende` | document de la banque (numéro `fileid`), avec sa source |
 | `doc: mots \| Texte du lien` | lien vers une recherche dans la banque |
 | `q: choix @a b` | question; `@a b` indique les passages à relire après une erreur |
@@ -33,6 +33,35 @@ de copier une question qui existe déjà.
 **Contrôle automatique.** `data/programme.json` contient la liste des 219 connaissances
 au programme. Le script s'arrête et dit laquelle manque si une connaissance n'est plus
 traitée, si une image n'existe pas dans la banque ou si une question est mal écrite.
+
+## Ajouter ou corriger une définition
+
+Une ligne par mot dans `contenu/lexique.md`, sous le numéro de son chapitre :
+
+```
+Mot | Définition | formes à reconnaître dans le texte (facultatif) | passage du cours
+```
+
+Le mot devient cliquable la première fois qu'il apparaît dans le chapitre, et il s'ajoute
+à la page Lexique. Un `+` au début indique un mot qui ne vient pas de la liste de base.
+Le script s'arrête si un mot est absent du passage indiqué.
+
+## Modifier un mini-examen
+
+Chaque fichier `contenu/examen-N.md` contient un dossier de 8 documents, puis 10 questions
+qui valent 30 points et couvrent les neuf opérations :
+
+```
+q: type | points | opération (1 à 9) | passages à relire | documents à consulter
+```
+
+Dans une réponse écrite, `* 2 | Texte` est un critère de 2 points que l'élève vérifie
+lui-même. Le script s'arrête si le total n'est pas de 30, si une opération manque ou si
+une réponse modèle ne suit pas sa recette. Quand une question change, les réponses déjà
+gardées sur les appareils des élèves pour ce mini-examen sont effacées.
+
+Les bonnes réponses se trouvent dans le code de la page : c'est un outil de pratique, pas
+une évaluation notée.
 
 ## Modifier la révision
 
@@ -58,18 +87,20 @@ un atelier oublie une période ou si une réponse modèle ne suit pas sa propre 
 ## Structure
 
 ```
-contenu/       matière des quatre périodes et exercices de révision (à modifier ici)
+contenu/       matière, lexique, mini-examens et exercices de révision (à modifier ici)
 data/          programme.json (connaissances), repertoire_images.json (435 documents), cartes.json
 tools/         generer_site.py lance tout; gabarit.py contient la navigation et le pied de page
 pages/         pages du site; methode et projet sont écrites à la main
 css/ js/       style.css, projet.css; questions.js (tous les types de questions), lecture.js
-               (pages de période), revision.js (ateliers), main.js, projet.js
+               (pages de période), examen.js (mini-examens), revision.js (ateliers), lexique.js,
+               main.js, projet.js
 polices/       Barlow Condensed et Atkinson Hyperlegible Next (licence OFL)
 gabarits/      cahier-equipe.pptx
 ```
 
-La progression des élèves est gardée dans leur navigateur (`localStorage`), et leurs
-brouillons de réponses jusqu'à la fermeture de l'onglet (`sessionStorage`). Rien n'est
+La progression des élèves et leurs réponses aux mini-examens sont gardées dans leur
+navigateur (`localStorage`). Les brouillons de la page Révision disparaissent à la
+fermeture de l'onglet (`sessionStorage`). Rien n'est
 envoyé ailleurs.
 
 ## Voir le site sur son ordinateur

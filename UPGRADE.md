@@ -76,13 +76,20 @@
   causalité, dossiers avec intrus, cartes, série mélangée. Un seul moteur de questions
   pour tout le site.
 
+- [x] **Étape 15 : lexique et mini-examens** (`contenu/lexique.md`,
+  `contenu/examen-1..4.md`, `tools/lexique.py`, `tools/generer_lexique.py`,
+  `tools/generer_examens.py`, `js/lexique.js`, `js/examen.js`) : 194 définitions, dont
+  les 166 mots de la liste de l'enseignant, cliquables dans le cours et réunies sur une
+  page avec recherche. Un mini-examen original par chapitre : 8 documents, 10 questions,
+  30 points, l'opération suggérée à chaque question et la correction à la fin.
+
 ## Idées pour la suite
 
 Rien n'est commencé. À choisir avant de commencer.
 
 - **Étudier** : cartes éclair à partir des définitions et des dates, qui reviennent
   selon les erreurs; plan d'étude avant l'examen de fin d'année; examen blanc
-  chronométré, avec un dossier documentaire original.
+  chronométré sur les quatre périodes (les mini-examens portent sur un seul chapitre).
 - **Enseigner** : bilan que l'élève copie dans Teams; lien direct vers un exercice;
   mode projection pour la classe. Les corrigés restent hors du dépôt.
 - **Matière** : frise des quatre périodes à parcourir par thème; fils conducteurs
@@ -97,6 +104,7 @@ Rien n'est commencé. À choisir avant de commencer.
 
 - 435 documents dans la banque (`data/repertoire_images.json`), tous d'origine
   RÉCITUS (domaine public ou Creative Commons, attribution complète).
-- 98 questions dans les pages de période et 67 dans `pages/revision.html`.
+- 98 questions dans les pages de période, 67 dans `pages/revision.html` et 40 dans les
+  mini-examens.
 - Le site est servi par GitHub Pages; la mise en privé se fait dans les
   réglages GitHub (hors de portée des outils de cette session).

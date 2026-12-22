@@ -12,7 +12,7 @@ description: Acte d'Union, gouvernement responsable, Confédération, Politique 
 En 1840, Londres fusionne deux colonies. Le but n'est pas caché : mettre fin aux troubles et noyer les Canadiens français dans une majorité anglophone.
 
 ### a | Contexte sociopolitique et économique
-En 1837 et 1838, des rébellions éclatent au Bas-Canada et au Haut-Canada. Elles sont écrasées par l'armée. Londres envoie **Lord Durham** enquêter. Son rapport (1839) recommande d'unir les deux colonies pour [[assimiler|Faire disparaître la langue, la culture et l'identité d'un groupe en le fondant dans un autre.]] les Canadiens français, et d'accorder le gouvernement responsable. Londres retient l'union, mais refuse le gouvernement responsable.
+En 1837 et 1838, des rébellions éclatent au Bas-Canada et au Haut-Canada. Elles sont écrasées par l'armée. Londres envoie **Lord Durham** enquêter. Son rapport (1839) recommande d'unir les deux colonies pour assimiler les Canadiens français, et d'accorder le gouvernement responsable. Londres retient l'union, mais refuse le gouvernement responsable.
 
 L'économie pousse aussi vers l'union. Le Haut-Canada s'est lourdement endetté pour creuser des canaux. Les marchands anglophones veulent un seul grand territoire commercial le long du Saint-Laurent.
 
@@ -58,14 +58,14 @@ Qui choisit ces membres du gouvernement sous l'Acte d'Union?
 Seuls, les Canadiens français ne peuvent pas contrôler l'Assemblée. **Louis-Hippolyte La Fontaine** (Canada-Est) s'allie donc à **Robert Baldwin** (Canada-Ouest). Leur calcul est simple : les réformistes des deux sections, ensemble, forment une majorité. Ils réclament le même changement, le gouvernement responsable. L'assimilation prévue par Durham échoue, puisque les francophones deviennent des alliés indispensables.
 
 ### b | Fonctionnement du gouvernement responsable
-Le [[gouvernement responsable|Principe selon lequel l'exécutif doit garder l'appui de la majorité des députés élus. S'il le perd, il démissionne.]] change une règle : les ministres sont désormais choisis dans le parti qui a la majorité à l'Assemblée, et ils doivent garder l'appui des députés. S'ils le perdent, ils démissionnent.
+Le gouvernement responsable change une règle : les ministres sont désormais choisis dans le parti qui a la majorité à l'Assemblée, et ils doivent garder l'appui des députés. S'ils le perdent, ils démissionnent. C'est la responsabilité ministérielle.
 
 En **mars 1848**, le gouverneur **Lord Elgin** appelle La Fontaine et Baldwin à former le gouvernement. Le vrai test vient en 1849 : l'Assemblée vote une loi pour indemniser les victimes des rébellions au Bas-Canada. Elgin la signe, même si plusieurs s'y opposent. Des émeutiers incendient le parlement, à Montréal, mais le principe est acquis : le gouverneur suit la décision des élus.
 
 ### c | Instabilité ministérielle
-Le système a une faiblesse. Les deux sections ont le même nombre de sièges et des intérêts différents, si bien qu'aucun parti ne garde longtemps la majorité. De 1854 à 1864, une dizaine de gouvernements se succèdent. L'un d'eux, celui de Brown et Dorion, dure deux jours en 1858.
+Le système a une faiblesse. Les deux sections ont le même nombre de sièges et des intérêts différents, si bien qu'aucun parti ne garde longtemps la majorité. De 1854 à 1864, une dizaine de gouvernements se succèdent : c'est l'instabilité ministérielle. L'un d'eux, celui de Brown et Dorion, dure deux jours en 1858.
 
-Le Canada-Ouest, devenu plus peuplé, réclame la [[représentation proportionnelle|En anglais « rep by pop » : le nombre de députés d'une région dépend de sa population.]] (*rep by pop*). Le Canada-Est refuse, de peur d'être mis en minorité. C'est l'impasse.
+La démographie complique tout. Le Canada-Ouest, devenu plus peuplé, réclame la représentation proportionnelle (*rep by pop*). Le Canada-Est refuse, de peur d'être mis en minorité. C'est l'impasse.
 
 doc: Rep by pop | Le « rep by pop »
 
@@ -83,12 +83,12 @@ Quelle est la cause principale de l'instabilité ministérielle des années 1850
 ## economie-coloniale | L'économie coloniale | Économie coloniale
 
 ### a | Adoption du libre-échange par le Royaume-Uni
-Jusque-là, le blé et le bois des colonies entraient au Royaume-Uni à tarif réduit : c'est le [[protectionnisme|Politique qui protège les producteurs d'un pays en taxant les produits étrangers.]]. Dans les années 1840, les industriels britanniques veulent des matières premières au plus bas prix, peu importe leur origine. Londres adopte le [[libre-échange|Commerce sans droits de douane entre des pays.]] : les *Corn Laws*, qui avantageaient les céréales coloniales, sont abolies en 1846.
+Jusque-là, le blé et le bois des colonies entraient au Royaume-Uni à tarif réduit : c'est le protectionnisme. Dans les années 1840, les industriels britanniques veulent des matières premières au plus bas prix, peu importe leur origine. Londres adopte le libre-échange : les *Corn Laws*, qui avantageaient les céréales coloniales, sont abolies en 1846.
 
 Pour la Province du Canada, c'est un choc. Elle perd son client privilégié et traverse une crise. En 1849, des marchands de Montréal signent même un manifeste pour joindre les États-Unis.
 
 ### b | Traité de réciprocité avec les États-Unis
-La colonie cherche un nouveau marché et se tourne vers le sud. Le [[traité de réciprocité|Entente par laquelle deux pays s'accordent les mêmes avantages commerciaux.]] de **1854** permet d'échanger sans droits de douane les produits naturels : blé, bois, poisson, charbon. Les exportations vers les États-Unis augmentent et l'axe du commerce passe d'est-ouest à nord-sud.
+La colonie cherche un nouveau marché et se tourne vers le sud. Le traité de réciprocité de **1854** permet d'échanger sans droits de douane les produits naturels : blé, bois, poisson, charbon. Les exportations vers les États-Unis augmentent et l'axe du commerce passe d'est-ouest à nord-sud.
 
 Les Américains mettent fin au traité en **1866**. Les colonies doivent encore une fois trouver un marché. Elles le créeront elles-mêmes, en s'unissant.
 
@@ -119,7 +119,7 @@ L'**Acte de l'Amérique du Nord britannique (AANB)** entre en vigueur le **1^er^
 fig: 942 | La rencontre entre George Brown et John A. Macdonald, qui mène à la Grande Coalition (illustration de C. W. Jefferys).
 
 ### c | Structure du fédéralisme canadien
-Dans une [[fédération|État où les pouvoirs sont partagés entre un gouvernement central et des gouvernements régionaux, comme les provinces.]], deux ordres de gouvernement se partagent les pouvoirs.
+Dans une fédération, deux ordres de gouvernement se partagent les pouvoirs.
 
 tab: La structure du pouvoir en 1867
 | | Fédéral (Ottawa) | Provincial |
@@ -130,7 +130,7 @@ tab: La structure du pouvoir en 1867
 À la Chambre des communes, le nombre de députés dépend de la population. Le Canada-Ouest obtient donc son *rep by pop*. En échange, le Canada-Est devient une province, le Québec, maîtresse de son éducation et de ses lois civiles.
 
 ### d | Territoire du Dominion du Canada
-Le [[Dominion|État autonome à l'intérieur de l'Empire britannique. Il gère ses affaires intérieures, mais pas sa politique étrangère.]] compte **quatre provinces** en 1867 : Québec, Ontario, Nouveau-Brunswick et Nouvelle-Écosse. Il s'agrandit vite :
+Le Dominion compte **quatre provinces** en 1867 : Québec, Ontario, Nouveau-Brunswick et Nouvelle-Écosse. Il s'agrandit vite :
 
 - **1870** : la Terre de Rupert, achetée à la Compagnie de la Baie d'Hudson, et une nouvelle province, le Manitoba;
 - **1871** : la Colombie-Britannique, attirée par la promesse d'un chemin de fer;
@@ -157,7 +157,7 @@ Que gagne chacune des deux sections de la Province du Canada en 1867?
 ## relations | Les relations fédérales-provinciales | Fédéral et provinces
 
 ### a | Champs de compétence
-L'AANB dresse la liste des [[champs de compétence|Domaines dans lesquels un gouvernement a le droit de faire des lois.]] de chaque ordre de gouvernement.
+L'AANB dresse la liste des champs de compétence de chaque ordre de gouvernement.
 
 tab: Qui s'occupe de quoi?
 | Fédéral | Provincial | Partagé |
@@ -167,13 +167,13 @@ tab: Qui s'occupe de quoi?
 | Postes | Municipalités | |
 | « Indiens » et terres réservées | Droit civil, célébration du mariage | |
 
-Le fédéral a deux avantages. Il garde les **pouvoirs résiduels**, c'est-à-dire tout ce qui n'est pas dans la liste. Il possède aussi un **droit de désaveu**, qui lui permet d'annuler une loi provinciale.
+Macdonald veut centraliser le pays, et le fédéral a deux avantages. Il garde les **pouvoirs résiduels**, c'est-à-dire tout ce qui n'est pas dans la liste. Il possède aussi un **droit de désaveu**, qui lui permet d'annuler une loi provinciale.
 
 ### b | Répartition des revenus
 Le fédéral peut lever toutes les sortes de taxes, dont les droits de douane, de loin la plus grande source de revenus à l'époque. Les provinces n'ont que les impôts directs, très impopulaires, les permis et la vente de leurs terres et de leur bois. Ottawa leur verse une **subvention** selon leur population. Les provinces ont donc de grosses responsabilités et peu d'argent.
 
 ### c | Conférence interprovinciale
-Élu premier ministre du Québec en 1887, **Honoré Mercier** réunit la même année à Québec les premiers ministres de quatre autres provinces, dont l'Ontario. Cette première **conférence interprovinciale** réclame de meilleures subventions et la fin du droit de désaveu. Macdonald refuse d'y participer et n'en tient pas compte. L'idée d'[[autonomie provinciale|Volonté des provinces d'exercer leurs pouvoirs sans ingérence du gouvernement fédéral.]] est toutefois lancée, et elle restera au centre de la politique québécoise.
+Élu premier ministre du Québec en 1887, **Honoré Mercier** réunit la même année à Québec les premiers ministres de quatre autres provinces, dont l'Ontario. Cette première **conférence interprovinciale** réclame de meilleures subventions et la fin du droit de désaveu. Macdonald refuse d'y participer et n'en tient pas compte. L'idée d'autonomie provinciale est toutefois lancée, et elle restera au centre de la politique québécoise.
 
 ### d | Soulèvements des Métis
 Les **Métis** vivent dans l'Ouest, sur des terres que le Canada vient d'acheter sans les consulter.
@@ -210,20 +210,20 @@ Pourquoi la pendaison de Louis Riel a-t-elle des conséquences politiques au Qu�
 On emploie ici les termes officiels de l'époque, comme « Indiens ». On dit aujourd'hui Premières Nations.
 
 ### a | Création des réserves indiennes au Bas-Canada
-La colonisation et la coupe du bois avancent sur les territoires de chasse des Premières Nations. En **1851**, une loi met de côté un maximum de 230 000 acres pour créer des [[réserves|Terres mises de côté par l'État à l'usage d'une communauté autochtone. L'État en reste propriétaire.]] au Bas-Canada, comme Maniwaki et Betsiamites (Pessamit). Le but est de sédentariser des peuples nomades, de les pousser vers l'agriculture et de libérer le reste du territoire.
+La colonisation et la coupe du bois avancent sur les territoires de chasse des Premières Nations. En **1851**, une loi met de côté un maximum de 230 000 acres pour créer des réserves au Bas-Canada, comme Maniwaki et Betsiamites (Pessamit). Le but est de sédentariser des peuples nomades, de les pousser vers l'agriculture et de libérer le reste du territoire.
 
 ### b | Missions catholiques et protestantes
 Les Églises se partagent le terrain. Du côté catholique, les **Oblats** fondent des missions auprès des Innus, des Algonquins et des Atikamekw. Du côté protestant, les anglicans et les méthodistes sont actifs auprès des Cris et des Inuits. Les missionnaires évangélisent, ouvrent des écoles et combattent les croyances traditionnelles. Ils servent souvent d'intermédiaires entre les communautés et le gouvernement.
 
 ### c | Loi sur les Indiens
-La **Loi sur les Indiens (1876)** regroupe toutes les règles précédentes. Elle fait des Premières Nations des [[mineurs au sens de la loi|Personnes que la loi traite comme des enfants : l'État prend les décisions à leur place. On parle aussi de tutelle.]], placés sous la tutelle du gouvernement fédéral. Concrètement :
+La **Loi sur les Indiens (1876)** regroupe toutes les règles précédentes. Elle fait des Premières Nations des mineurs au sens de la loi, placés sous la tutelle du gouvernement fédéral. Concrètement :
 
 - l'État décide qui a le « statut d'Indien »;
 - une femme qui épouse un homme sans statut perd le sien, et ses enfants aussi;
 - un agent du gouvernement surveille chaque réserve;
 - pour voter, un homme doit renoncer à son statut.
 
-L'objectif à long terme est l'assimilation. Modifiée plusieurs fois, cette loi existe toujours.
+L'objectif à long terme est l'assimilation. À partir de 1883, Ottawa finance dans l'Ouest des pensionnats dirigés par les Églises, loin des communautés. Modifiée plusieurs fois, cette loi existe toujours.
 
 q: choix @c
 Quelle phrase décrit le mieux la situation créée par la Loi sur les Indiens?
@@ -255,7 +255,7 @@ Deuxième volet : **relier l'est et l'ouest**. Le **Canadien Pacifique** reçoit
 fig: 972 | Le premier train direct de l'Atlantique au Pacifique, en arrêt à Port-Arthur (1886).
 
 ### d | Colonisation des terres de l'Ouest
-Troisième volet : **peupler l'Ouest** pour y créer des consommateurs. Un colon peut obtenir 160 acres presque gratuitement s'il s'y installe et les cultive pendant trois ans. Les [[traités numérotés|Onze traités signés de 1871 à 1921. Les Premières Nations y cèdent d'immenses territoires contre des réserves et des promesses souvent mal tenues.]] ont d'abord écarté les Premières Nations de ces terres. Avant 1896, les colons viennent en petit nombre : beaucoup préfèrent les États-Unis.
+Troisième volet : **peupler l'Ouest** pour y créer des consommateurs. Un colon peut obtenir 160 acres presque gratuitement s'il s'y installe et les cultive pendant trois ans. Les traités numérotés ont d'abord écarté les Premières Nations de ces terres. Avant 1896, les colons viennent en petit nombre : beaucoup préfèrent les États-Unis.
 
 fig: 932 | « Free Farms for the Million » : une affiche du gouvernement canadien pour attirer des colons, vers 1890.
 
@@ -275,18 +275,18 @@ Quel problème la hausse des tarifs doit-elle régler?
 ## industrialisation | La première phase d'industrialisation | Première industrialisation
 
 ### a | Capitalisme industriel
-Avant, un artisan fabriquait un soulier du début à la fin dans son atelier. À partir de 1850 environ, des [[bourgeois|Personnes riches qui possèdent des entreprises, des banques ou des commerces.]], surtout anglophones, investissent leur argent dans des usines et des machines pour faire du profit. C'est le [[capitalisme industriel|Système où des propriétaires privés investissent dans des usines et paient des ouvriers pour produire et vendre avec profit.]]. Molson, Redpath et Allan font fortune à Montréal.
+Avant, un artisan fabriquait un soulier du début à la fin dans son atelier. À partir de 1850 environ, des bourgeois, surtout anglophones, investissent leur argent dans des usines et des machines pour faire du profit. C'est le capitalisme industriel, et le début de l'industrialisation. Molson, Redpath et Allan font fortune à Montréal.
 
 fig: 950 | « L'ancienne façon » et « La nouvelle façon » : la fabrication de chaussures, à la main puis à la machine (1880).
 
 ### b | Réseau de transport continental de l'est
-Une usine a besoin de matières premières et de clients. Il faut donc transporter beaucoup, vite et à bas prix. On élargit le **canal de Lachine** (années 1840), dont l'eau fait aussi tourner les machines. Le **Grand Tronc** relie Montréal à Toronto et à la côte est américaine dans les années 1850, et le **pont Victoria** traverse le fleuve en 1859. En 1876, l'**Intercolonial** rejoint les Maritimes, comme promis en 1867.
+Une usine a besoin de matières premières et de clients. Il faut donc transporter beaucoup, vite et à bas prix. On élargit le **canal de Lachine** (années 1840), dont l'eau fait aussi tourner les machines. On construit des chemins de fer. Le **Grand Tronc** relie Montréal à Toronto et à la côte est américaine dans les années 1850, et le **pont Victoria** traverse le fleuve en 1859. En 1876, l'**Intercolonial** rejoint les Maritimes, comme promis en 1867.
 
 ### c | Secteurs de production
 Les usines fabriquent surtout des biens de consommation courante : **chaussures, textile, vêtements, aliments, tabac**. S'y ajoutent le **fer** et le matériel de chemin de fer. L'énergie vient de la vapeur, produite avec du charbon importé. Le Québec attire ces industries grâce à une main-d'œuvre nombreuse et peu payée.
 
 ### d | Division du travail
-Dans l'usine, on découpe la fabrication en petites tâches. Chaque ouvrier répète la même toute la journée : c'est la [[division du travail|Répartition de la fabrication d'un produit en petites tâches simples et répétitives.]]. Un contremaître surveille la cadence. La production monte et les prix baissent, mais l'ouvrier n'a plus besoin de métier. On peut donc le payer peu et le remplacer vite, souvent par une femme ou un enfant.
+Dans l'usine, on découpe la fabrication en petites tâches. Chaque ouvrier répète la même toute la journée : c'est la division du travail. Un contremaître surveille la cadence. La production monte et les prix baissent, mais l'ouvrier n'a plus besoin de métier. On peut donc le payer peu et le remplacer vite, souvent par une femme ou un enfant.
 
 ### e | Conditions de vie et de travail des hommes, des femmes et des enfants
 On travaille de 10 à 12 heures par jour, six jours par semaine, sans indemnité en cas d'accident ou de maladie. Les femmes gagnent environ la moitié du salaire des hommes, les enfants encore moins. Des amendes punissent les retards. En 1885, l'**Acte des manufactures** fixe un âge minimum (12 ans pour les garçons, 14 ans pour les filles), mais il est peu respecté.
@@ -296,10 +296,10 @@ Les familles s'entassent près des usines dans des logements mal chauffés et sa
 fig: 1002 | La manufacture de coton Hudon, à Hochelaga, en 1874. Des familles entières y travaillent.
 
 ### f | Mouvement ouvrier
-Les ouvriers s'unissent pour négocier. Former un syndicat est un crime jusqu'en **1872**, quand une loi fédérale légalise les associations ouvrières. Les **Chevaliers du travail**, venus des États-Unis, s'implantent au Québec dans les années 1880. On réclame la journée de neuf heures, de meilleurs salaires et la fin du travail des enfants. L'Église se méfie de ces syndicats étrangers et neutres.
+Les ouvriers s'unissent pour négocier. Former un syndicat est un crime jusqu'en **1872**, quand une loi fédérale légalise les associations ouvrières. Les **Chevaliers du travail**, venus des États-Unis, s'implantent au Québec dans les années 1880. On réclame la journée de neuf heures, de meilleurs salaires et la fin du travail des enfants. Quand le patron refuse, une grève peut éclater, au risque d'un congédiement. L'Église se méfie de ces syndicats étrangers et neutres.
 
 ### g | Urbanisation
-Les usines attirent les gens des campagnes et les immigrants. Montréal passe d'environ 58 000 habitants en 1851 à 268 000 en 1901. Les quartiers se séparent selon la richesse : la bourgeoisie anglophone sur les pentes du mont Royal, les ouvriers près du canal et du port.
+Les usines attirent les gens des campagnes et les immigrants. Cette urbanisation est rapide. Montréal passe d'environ 58 000 habitants en 1851 à 268 000 en 1901. Les quartiers se séparent selon la richesse : la bourgeoisie anglophone sur les pentes du mont Royal, les ouvriers près du canal et du port.
 
 fig: 1590 | Un duplex en briques dans un quartier ouvrier de Montréal, photographié en 1903.
 
@@ -326,7 +326,7 @@ Pourquoi 1872 est-elle une date importante pour les ouvriers?
 On coupe le pin et l'épinette en **Outaouais**, en **Mauricie**, au **Saguenay–Lac-Saint-Jean** et dans le Bas-Saint-Laurent. Les compagnies, comme celle de la famille Price, louent à l'État d'immenses territoires, les concessions forestières. L'hiver, des cultivateurs et leurs fils montent au chantier pour gagner un salaire. Au printemps, les draveurs font descendre les billots sur les rivières.
 
 ### b | Industrie du bois de sciage
-Au début du siècle, on expédiait au Royaume-Uni du **bois équarri**, des troncs taillés à la hache. Après 1850, le principal client devient les **États-Unis**, dont les villes grandissent à toute vitesse. Ils demandent du [[bois de sciage|Bois coupé en planches et en madriers dans une scierie.]]. Des scieries s'installent près des chutes, qui fournissent l'énergie, et des villages naissent autour, comme Hull ou Chicoutimi.
+Au début du siècle, on expédiait au Royaume-Uni du **bois équarri**, des troncs taillés à la hache. Après 1850, le principal client devient les **États-Unis**, dont les villes grandissent à toute vitesse. Ils demandent du bois de sciage. Des scieries s'installent près des chutes, qui fournissent l'énergie, et des villages naissent autour, comme Hull ou Chicoutimi.
 
 fig: 1602 | *Le traversier des bûcherons*, de Cornelius Krieghoff (1862).
 
@@ -362,10 +362,10 @@ Pourquoi les cultivateurs du Québec passent-ils du blé au lait?
 ## migrations | Les migrations | Migrations
 
 ### a | Exode rural
-Les familles rurales comptent souvent une dizaine d'enfants, et les bonnes terres de la vallée du Saint-Laurent sont déjà occupées. Des milliers de jeunes quittent la campagne pour la ville et ses usines : c'est l'[[exode rural|Départ massif de la population des campagnes vers les villes.]].
+Les familles rurales comptent souvent une dizaine d'enfants, et les bonnes terres de la vallée du Saint-Laurent sont déjà occupées. Des milliers de jeunes quittent la campagne pour la ville et ses usines : c'est l'exode rural.
 
 ### b | Émigration vers les États-Unis
-Beaucoup vont plus loin. De 1840 à 1930, environ **900 000 Canadiens français** partent pour les États-Unis, surtout vers les usines de textile de la Nouvelle-Angleterre. Toute la famille peut y travailler. Ils recréent des paroisses et des écoles françaises dans des quartiers appelés « Petits Canadas », à Lowell ou à Manchester. Le clergé et les politiciens parlent d'une hémorragie qui menace la nation.
+Beaucoup vont plus loin. De 1840 à 1930, environ **900 000 Canadiens français** partent pour les États-Unis, surtout vers les usines de textile de la Nouvelle-Angleterre. Toute la famille peut y travailler. Ils recréent des paroisses et des écoles françaises dans des quartiers appelés « Petits Canadas », à Lowell ou à Manchester. Le clergé et les politiciens voient dans cette émigration une hémorragie qui menace la nation.
 
 fig: 1032 | L'émigration des Canadiens français vers la Nouvelle-Angleterre.
 
@@ -373,7 +373,7 @@ fig: 1032 | L'émigration des Canadiens français vers la Nouvelle-Angleterre.
 Pour garder les familles au Québec, l'Église et l'État ouvrent de nouvelles régions : les **Laurentides**, le **Saguenay–Lac-Saint-Jean**, la **Mauricie**, le **Témiscamingue**. Le **curé Antoine Labelle** fonde une vingtaine de paroisses au nord de Montréal et réclame un chemin de fer. La terre y est souvent pauvre, et le colon doit aller au chantier l'hiver pour survivre.
 
 ### d | Immigration transatlantique
-Des centaines de milliers de Britanniques traversent l'Atlantique. Les plus nombreux sont les **Irlandais**, chassés par la famine de la pomme de terre. En 1847, environ 100 000 personnes débarquent à Québec, beaucoup malades du typhus. Plus de 5 000 meurent à la station de quarantaine de **Grosse-Île**. La plupart des survivants continuent vers l'Ontario ou les États-Unis, mais une partie s'établit à Montréal et à Québec.
+Au milieu du siècle, l'immigration vient surtout du Royaume-Uni. Des centaines de milliers de Britanniques traversent l'Atlantique. Les plus nombreux sont les **Irlandais**, chassés par la famine de la pomme de terre. En 1847, environ 100 000 personnes débarquent à Québec, beaucoup malades du typhus. Plus de 5 000 meurent à la station de quarantaine de **Grosse-Île**. La plupart des survivants continuent vers l'Ontario ou les États-Unis, mais une partie s'établit à Montréal et à Québec.
 
 q: classer @a,b,c,d
 Quel mouvement de population est décrit?
@@ -394,7 +394,7 @@ Dans quel but le curé Labelle ouvre-t-il des paroisses dans les Laurentides?
 ## femmes | Le rôle des femmes | Rôle des femmes
 
 ### a | Statuts juridique et politique
-Selon le **Code civil de 1866**, une femme mariée est une [[incapable juridique|Personne qui ne peut pas signer un contrat, gérer ses biens ou poursuivre quelqu'un sans autorisation.]], comme un enfant mineur. Elle ne peut ni signer un contrat, ni gérer ses biens, ni disposer de son salaire sans l'accord de son mari. Une femme célibataire majeure ou une veuve a plus de droits. Côté politique, les rares femmes propriétaires qui pouvaient voter perdent ce droit en **1849**.
+Selon le **Code civil de 1866**, une femme mariée est une incapable juridique, comme un enfant mineur. Elle ne peut ni signer un contrat, ni gérer ses biens, ni disposer de son salaire sans l'accord de son mari. Une femme célibataire majeure ou une veuve a plus de droits. Côté politique, les rares femmes propriétaires qui pouvaient voter perdent ce droit en **1849**.
 
 ### b | Secteurs d'activité
 Au travail payé, les femmes sont domestiques, ouvrières du textile, du vêtement et du tabac, ou institutrices. Beaucoup cousent à la pièce chez elles. Sur la ferme et à la maison, elles font une part essentielle du travail, sans salaire. En général, on s'attend à ce qu'une femme quitte son emploi en se mariant.
@@ -403,7 +403,7 @@ Au travail payé, les femmes sont domestiques, ouvrières du textile, du vêteme
 Entrer en religion offre une autre voie : s'instruire, exercer un métier, diriger. Les communautés se multiplient. Les Sœurs de la Providence d'**Émilie Gamelin**, les Sœurs Grises et la Congrégation de Notre-Dame gèrent des écoles, des hôpitaux, des orphelinats et des garderies. À une époque où l'État s'en mêle peu, ce sont elles qui font fonctionner les services sociaux catholiques.
 
 ### d | Organisations féminines anglophones
-Du côté protestant, ce sont des femmes laïques, souvent bourgeoises, qui s'organisent. La **YWCA** loge les jeunes travailleuses. La **Woman's Christian Temperance Union** lutte contre l'alcool. En 1893, le **Montreal Local Council of Women** regroupe ces associations et réclame de meilleures conditions d'hygiène, puis le droit de vote.
+Du côté protestant, ce sont des femmes laïques, souvent bourgeoises, qui s'organisent. La **YWCA** loge les jeunes travailleuses. La **Woman's Christian Temperance Union** lutte contre l'alcool. En 1893, le **Montreal Local Council of Women** regroupe ces associations et réclame de meilleures conditions d'hygiène, puis le droit de vote. C'est l'un des débuts du féminisme au Québec.
 
 q: choix @a
 Que perd légalement une femme en se mariant, selon le Code civil de 1866?
@@ -424,16 +424,16 @@ Quel réseau s'en occupe?
 ## eglise | La présence de l'Église catholique | Église catholique
 
 ### a | Ultramontanisme
-L'[[ultramontanisme|Courant de pensée qui place l'Église et le pape au-dessus de l'État, y compris en politique et en éducation.]] affirme que l'Église doit guider toute la société, y compris les électeurs. Son chef de file est **Mgr Ignace Bourget**, évêque de Montréal de 1840 à 1876. Il fait venir des communautés d'Europe et multiplie les paroisses. Des curés disent en chaire pour qui voter. Mgr Laflèche, à Trois-Rivières, défend les mêmes idées.
+L'ultramontanisme affirme que l'Église doit guider toute la société, y compris les électeurs. Son chef de file est **Mgr Ignace Bourget**, évêque de Montréal de 1840 à 1876. Il fait venir des communautés d'Europe et multiplie les paroisses. Des curés disent en chaire pour qui voter. Mgr Laflèche, à Trois-Rivières, défend les mêmes idées.
 
 ### b | Anticléricalisme
-D'autres refusent que le clergé se mêle de politique : c'est l'[[anticléricalisme|Opposition à l'influence du clergé dans la vie publique. Ce n'est pas nécessairement être contre la religion.]]. Les **Rouges** et l'**Institut canadien de Montréal** (fondé en 1844), avec sa bibliothèque et ses conférences, défendent la liberté de pensée et la séparation de l'Église et de l'État. Mgr Bourget condamne l'Institut. En 1869, il refuse d'enterrer au cimetière catholique un de ses membres, Joseph Guibord. L'affaire va jusqu'à Londres, et l'Église perd.
+D'autres refusent que le clergé se mêle de politique : c'est l'anticléricalisme. Les **Rouges** et l'**Institut canadien de Montréal** (fondé en 1844), avec sa bibliothèque et ses conférences, défendent la liberté de pensée et la séparation de l'Église et de l'État. Mgr Bourget condamne l'Institut. En 1869, il refuse d'enterrer au cimetière catholique un de ses membres, Joseph Guibord. L'affaire va jusqu'à Londres, et l'Église perd.
 
 ### c | Nationalisme de survivance
 Après l'échec des rébellions, l'élite et le clergé misent sur la survie de la nation : garder la **langue française**, la **foi catholique**, les traditions et la vie à la campagne. Une famille nombreuse est un devoir. Ce **nationalisme de survivance** est défensif : il cherche à conserver, pas à prendre le pouvoir politique ou économique.
 
 ### d | Dualisme confessionnel des institutions sociales
-Chaque religion a ses propres institutions : écoles, hôpitaux, orphelinats, cimetières. C'est le [[dualisme confessionnel|Existence de deux réseaux séparés d'institutions, un catholique et un protestant.]]. À l'école, le Conseil de l'instruction publique est divisé en deux comités, un catholique et un protestant. En 1875, le gouvernement supprime son ministère de l'Instruction publique et laisse l'éducation aux Églises. Il faudra attendre 1964 pour revoir un ministère de l'Éducation.
+Chaque religion a ses propres institutions : écoles, hôpitaux, orphelinats, cimetières. C'est le dualisme confessionnel. À l'école, le Conseil de l'instruction publique est divisé en deux comités, un catholique et un protestant. L'éducation confessionnelle devient la règle. En 1875, le gouvernement supprime son ministère de l'Instruction publique et laisse l'éducation aux Églises. Il faudra attendre 1964 pour revoir un ministère de l'Éducation.
 
 fig: 910 | Mgr Ignace Bourget, évêque de Montréal, chef de file des ultramontains (1875).
 

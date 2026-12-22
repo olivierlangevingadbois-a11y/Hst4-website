@@ -4,12 +4,16 @@
 1. pages de période      (contenu/periode-N.md, data/programme.json)
 2. banque de documents   (data/repertoire_images.json)
 3. révision              (contenu/revision.md, data/cartes.json)
-4. navigation et pied de page des pages écrites à la main (tools/gabarit.py)
+4. lexique               (contenu/lexique.md)
+5. mini-examens          (contenu/examen-N.md)
+6. navigation et pied de page des pages écrites à la main (tools/gabarit.py)
 """
 import os
 import re
 
 import generer_documents
+import generer_examens
+import generer_lexique
 import generer_periodes
 import generer_revision
 from gabarit import RACINE, maj_page_fixe
@@ -17,6 +21,8 @@ from gabarit import RACINE, maj_page_fixe
 stats = generer_periodes.generer()
 generer_documents.generer()
 revision = generer_revision.generer()
+lexique = generer_lexique.generer()
+generer_examens.generer()
 
 for chemin, actif, dans_pages in [("index.html", "", False), ("404.html", "", False),
                                   ("pages/methode.html", "methode", True),
@@ -35,5 +41,8 @@ s, k = re.subn(r'(<p data-revision>).*?(</p>)',
                rf'\g<1>{revision["exercices"]} exercices sur les neuf façons de répondre, dont {revision["ecrites"]} réponses à écrire et à comparer avec un modèle.\2', s, flags=re.S)
 if k != 1:
     raise SystemExit("index.html : description de la révision introuvable")
+s, k = re.subn(r'(<p data-lexique>).*?(</p>)', rf'\g<1>{lexique["mots"]} mots du cours avec une définition courte. Cache les définitions pour te tester.\2', s, flags=re.S)
+if k != 1:
+    raise SystemExit("index.html : description du lexique introuvable")
 open(accueil, "w", encoding="utf-8").write(s)
 print("navigation et pied de page à jour")

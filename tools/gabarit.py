@@ -16,7 +16,7 @@ PERIODES = [
     ("4", "Les choix de société dans le Québec contemporain", "1980 à nos jours", "1980", "Choix de société"),
 ]
 
-OUTILS = [("documents", "Documents"), ("methode", "Méthode"), ("revision", "Révision"), ("projet", "Projet")]
+OUTILS = [("documents", "Documents"), ("methode", "Méthode"), ("revision", "Révision"), ("lexique", "Lexique"), ("projet", "Projet")]
 
 
 def esc(s):
@@ -24,7 +24,7 @@ def esc(s):
 
 
 def entete(actif="", periode="", dans_pages=True):
-    """Barre du haut et frise. actif : documents, methode, revision, projet. periode : 1 à 4."""
+    """Barre du haut et frise. actif : documents, methode, revision, lexique, projet. periode : 1 à 4."""
     racine = "../" if dans_pages else ""
     pages = "" if dans_pages else "pages/"
 
@@ -74,6 +74,7 @@ def pied(dans_pages=True):
           <li><a href="{pages}documents.html">Documents d'époque</a></li>
           <li><a href="{pages}methode.html">Méthode et opérations intellectuelles</a></li>
           <li><a href="{pages}revision.html">Révision</a></li>
+          <li><a href="{pages}lexique.html">Lexique</a></li>
           <li><a href="{pages}projet.html">Projet : cahier d'étude</a></li>
         </ul>
       </nav>

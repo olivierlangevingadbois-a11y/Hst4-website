@@ -11,7 +11,7 @@ description: Duplessis, Révolution tranquille, néonationalisme, féminisme, Ba
 ## rapports-force | Les rapports de force en Occident | Rapports de force
 
 ### a | Guerre froide
-Après 1945, deux superpuissances s'affrontent sans se faire directement la guerre : les **États-Unis**, capitalistes, et l'**URSS**, communiste. C'est la [[guerre froide|Affrontement idéologique, militaire et économique entre les États-Unis et l'URSS, de 1945 environ à 1991.]]. Le Canada choisit le camp américain. Il adhère à l'**OTAN** (1949), combat en Corée (1950-1953) et partage la défense aérienne du continent avec les États-Unis dans le **NORAD** (1957). Il joue aussi les médiateurs : en 1956, **Lester B. Pearson** propose les premiers Casques bleus de l'ONU et reçoit le prix Nobel de la paix.
+Après 1945, deux superpuissances s'affrontent sans se faire directement la guerre : les **États-Unis**, capitalistes, et l'**URSS**, communiste. C'est la guerre froide. Le Canada choisit le camp américain. Il adhère à l'**OTAN** (1949), combat en Corée (1950-1953) et partage la défense aérienne du continent avec les États-Unis dans le **NORAD** (1957). Il joue aussi les médiateurs : en 1956, **Lester B. Pearson** propose les premiers Casques bleus de l'ONU et reçoit le prix Nobel de la paix.
 
 ### b | Souveraineté canadienne dans l'Arctique
 Le chemin le plus court entre Moscou et Washington passe par le pôle Nord. Les États-Unis financent donc des lignes de **radars** dans l'Arctique canadien. Ottawa veut prouver que ce territoire est bien à lui. En **1953** et en 1955, il déplace des familles **inuites** d'Inukjuak, au Nunavik, jusqu'à 2 000 km plus au nord. On leur promet du gibier en abondance; elles trouvent le froid, la nuit et la faim. Le gouvernement s'excuse en 2010.
@@ -29,16 +29,16 @@ Pourquoi l'Arctique canadien devient-il important pendant la guerre froide?
 ## federation | La fédération canadienne | Fédération canadienne
 
 ### a | Programmes fédéraux dans le domaine social
-Après la guerre, Ottawa bâtit un [[État-providence|État qui intervient dans l'économie et offre des programmes sociaux pour protéger les citoyens.]] : allocations familiales (1945), pensions de vieillesse élargies (1951), assurance-hospitalisation (1957), assurance maladie (1966). La santé et l'aide sociale sont pourtant des compétences provinciales. Ottawa utilise son **pouvoir de dépenser** : il paie une partie des coûts si la province respecte ses conditions. Québec y voit une intrusion.
+Après la guerre, Ottawa bâtit un État-providence : allocations familiales (1945), pensions de vieillesse élargies (1951), assurance-hospitalisation (1957), assurance maladie (1966). La santé et l'aide sociale sont pourtant des compétences provinciales. Ottawa utilise son **pouvoir de dépenser**. Dans les programmes à frais partagés, il paie une partie des coûts si la province respecte ses conditions. Québec y voit une intrusion. Depuis 1957, Ottawa verse aussi de la péréquation aux provinces moins riches, dont le Québec.
 
 ### b | Continentalisation de l'économie
-L'économie canadienne s'intègre à celle des États-Unis : c'est la [[continentalisation|Intégration croissante de l'économie canadienne à celle des États-Unis.]]. La **Voie maritime du Saint-Laurent** (1959) ouvre les Grands Lacs aux gros navires. Le **Pacte de l'automobile** (1965) permet le libre-échange des voitures, surtout au profit de l'Ontario. Les capitaux américains contrôlent une grande part des mines et des usines.
+L'économie canadienne s'intègre à celle des États-Unis : c'est la continentalisation. La **Voie maritime du Saint-Laurent** (1959) ouvre les Grands Lacs aux gros navires. Le **Pacte de l'automobile** (1965) permet le libre-échange des voitures, surtout au profit de l'Ontario. Les capitaux américains contrôlent une grande part des mines et des usines.
 
 ### c | Commission Laurendeau-Dunton
 En **1963**, Ottawa crée une commission d'enquête sur le bilinguisme et le biculturalisme, dirigée par **André Laurendeau** et **Davidson Dunton**. Son constat frappe : au Québec, les Canadiens français sont parmi les groupes les moins bien payés, même lorsqu'ils sont bilingues. Conséquence directe : la **Loi sur les langues officielles (1969)** fait de l'anglais et du français les langues du gouvernement fédéral. En 1971, Pierre Elliott Trudeau choisit toutefois le **multiculturalisme** plutôt que le biculturalisme.
 
 ### d | Négociations constitutionnelles
-Québec veut plus de pouvoirs; Ottawa veut rapatrier la Constitution. Pour y arriver, il faut s'entendre sur une [[formule d'amendement|Règle qui précise combien de gouvernements doivent être d'accord pour modifier la Constitution.]]. Jean Lesage finit par refuser la formule Fulton-Favreau en 1966. En **1971**, **Robert Bourassa** rejette la **Charte de Victoria**, parce qu'elle ne donne pas au Québec assez de contrôle sur les politiques sociales. L'impasse se poursuit jusqu'en 1982.
+Québec veut plus de pouvoirs; Ottawa veut rapatrier la Constitution. Pour y arriver, il faut s'entendre sur une formule d'amendement. Jean Lesage finit par refuser la formule Fulton-Favreau en 1966. En **1971**, **Robert Bourassa** rejette la **Charte de Victoria**, parce qu'elle ne donne pas au Québec assez de contrôle sur les politiques sociales. L'impasse se poursuit jusqu'en 1982.
 
 q: choix @a
 Pourquoi Québec s'oppose-t-il à certains programmes sociaux d'Ottawa?
@@ -60,21 +60,21 @@ Remets ces événements dans l'ordre chronologique.
 Maurice Duplessis dirige le Québec de 1936 à 1939, puis de **1944 à 1959**.
 
 ### a | Libéralisme économique
-**Maurice Duplessis** croit à l'entreprise privée et au [[libéralisme économique|Idée que l'État doit intervenir le moins possible dans l'économie.]]. Il attire les compagnies, surtout américaines, avec des impôts bas, des redevances minimes et une main-d'œuvre bon marché. L'Iron Ore extrait le **fer** de la Côte-Nord et du Nouveau-Québec, et Schefferville naît en 1954. L'économie grandit vite. Mais le minerai est transformé ailleurs, et les profits s'en vont.
+Le duplessisme, c'est d'abord une idée de l'économie. **Maurice Duplessis** croit à l'entreprise privée et au libéralisme économique. Il attire les compagnies, surtout américaines, avec des impôts bas, des redevances minimes et une main-d'œuvre bon marché. L'Iron Ore extrait le **fer** de la Côte-Nord et du Nouveau-Québec, et Schefferville naît en 1954. L'économie grandit vite. Mais le minerai est transformé ailleurs, et les profits s'en vont.
 
 ### b | Conservatisme social
 Duplessis défend l'ordre et la tradition : la famille, la religion, la campagne, l'autorité. Son électorat est surtout rural, et la carte électorale avantage les campagnes. Il se méfie des syndicats, des intellectuels et des communistes, réels ou imaginaires. Il utilise la **loi du cadenas** et la police provinciale contre les grévistes et contre les Témoins de Jéhovah.
 
 ### c | Autonomie provinciale
-Contre un Ottawa qui centralise, Duplessis protège les pouvoirs du Québec. Il refuse des subventions fédérales, notamment celles destinées aux universités. En **1954**, il crée un **impôt provincial** sur le revenu. Le **21 janvier 1948**, il fait hisser le **fleurdelisé** au sommet du parlement.
+Contre un Ottawa qui centralise, Duplessis défend l'autonomie provinciale. Il refuse des subventions fédérales, notamment celles destinées aux universités. En **1954**, il crée un **impôt provincial** sur le revenu. Le **21 janvier 1948**, il fait hisser le **fleurdelisé** au sommet du parlement.
 
 fig: 1244 | « Pourquoi ne pas coexister ici? » : John Collins caricature les relations entre Duplessis et Ottawa, vers 1954.
 
 ### d | Cléricalisme
-Duplessis s'appuie sur l'Église, qui l'appuie en retour. C'est le [[cléricalisme|Forte influence du clergé dans la vie politique et sociale.]]. Le clergé dirige les écoles, les hôpitaux et l'assistance aux pauvres. Il coûte peu à l'État et encourage le respect de l'autorité. Des curés parlent en faveur de l'Union nationale. On prête à Duplessis la phrase « les évêques mangent dans ma main ».
+Duplessis s'appuie sur l'Église, qui l'appuie en retour. C'est le cléricalisme. Le clergé dirige les écoles, les hôpitaux et l'assistance aux pauvres. Il coûte peu à l'État et encourage le respect de l'autorité. Des curés parlent en faveur de l'Union nationale. On prête à Duplessis la phrase « les évêques mangent dans ma main ».
 
 ### e | Financement de l'éducation et de la santé
-L'État construit beaucoup d'écoles et d'hôpitaux, mais il ne s'engage pas à les financer régulièrement. Les communautés doivent **demander** des subventions, que Duplessis accorde ou non selon ses intérêts politiques. Il récompense les comtés qui votent bien : c'est le [[favoritisme|Pratique politique qui consiste à donner des emplois, des contrats ou des subventions à ses partisans. On dit aussi patronage.]]. Les hôpitaux facturent les patients, et peu de jeunes francophones se rendent au bout du secondaire.
+L'État construit beaucoup d'écoles et d'hôpitaux, mais il ne s'engage pas à les financer régulièrement. Les communautés doivent **demander** des subventions, que Duplessis accorde ou non selon ses intérêts politiques. Il récompense les comtés qui votent bien : c'est le favoritisme. Les hôpitaux facturent les patients, et peu de jeunes francophones se rendent au bout du secondaire.
 
 ### f | Contestation
 Certains parleront de « Grande Noirceur ». Pourtant, la contestation grandit :
@@ -106,7 +106,7 @@ Que dénonce le *Refus global*?
 Le **22 juin 1960**, le Parti libéral de **Jean Lesage** prend le pouvoir avec le slogan « C'est le temps que ça change ». En quelques années, l'État remplace l'Église et devient le moteur de l'économie.
 
 ### a | Mesures économiques et sociales progressistes
-En 1962, Lesage déclenche une élection sur un seul thème : « **Maîtres chez nous** ». En **1963**, l'État rachète les compagnies privées d'électricité et les intègre à **Hydro-Québec**, projet mené par **René Lévesque**. C'est la [[nationalisation|Achat d'une entreprise privée par l'État, qui en devient propriétaire.]]. Le but : des tarifs uniformes, des emplois de cadres en français et un outil de développement.
+La Révolution tranquille rompt avec l'époque de Duplessis par son interventionnisme. En 1962, Lesage déclenche une élection sur un seul thème : « **Maîtres chez nous** ». En **1963**, l'État rachète les compagnies privées d'électricité et les intègre à **Hydro-Québec**, projet mené par **René Lévesque**. C'est la nationalisation. Le but : des tarifs uniformes, des emplois de cadres en français et un outil de développement.
 
 fig: 1334 | Le visuel de la campagne libérale de 1962 : la clé de l'économie entre les mains des Québécois.
 
@@ -118,13 +118,13 @@ L'État améliore aussi la vie des gens :
 - **Assurance maladie (1970)** : les visites chez le médecin sont gratuites.
 
 ### b | Création de ministères et de sociétés d'État
-Le nombre de fonctionnaires bondit. Un **ministère des Affaires culturelles** (1961) et un **ministère de l'Éducation** (**1964**) voient le jour. L'État crée aussi des entreprises, les [[sociétés d'État|Entreprises qui appartiennent au gouvernement.]] : la Société générale de financement (1962), Sidbec pour l'acier (1964), SOQUEM pour les mines (1965) et surtout la **Caisse de dépôt et placement (1965)**, qui fait fructifier l'argent des rentes.
+La fonction publique grandit vite. Des technocrates, souvent jeunes et diplômés, planifient les réformes. Un **ministère des Affaires culturelles** (1961) et un **ministère de l'Éducation** (**1964**) voient le jour. L'État crée aussi des entreprises, les sociétés d'État : la Société générale de financement (1962), Sidbec pour l'acier (1964), SOQUEM pour les mines (1965) et surtout la **Caisse de dépôt et placement (1965)**, qui fait fructifier l'argent des rentes.
 
 ### c | Réforme des institutions démocratiques
 L'âge du vote passe de 21 à **18 ans** en 1964. La carte électorale est refaite pour mieux représenter les villes. En **1968**, on abolit le Conseil législatif, dont les membres étaient nommés : le Parlement n'a plus qu'une chambre, l'**Assemblée nationale**. En **1977**, une loi interdit aux entreprises et aux syndicats de financer les partis politiques.
 
 ### d | Protection de la langue française
-Les immigrants choisissent en majorité l'école anglaise. En 1968, un conflit éclate à **Saint-Léonard**. Les gouvernements réagissent par étapes :
+La plupart des immigrants allophones choisissent l'école anglaise, et des francophones craignent l'anglicisation de Montréal. En 1968, un conflit éclate à **Saint-Léonard**. Les gouvernements réagissent par étapes :
 
 tab: Trois lois, trois réponses
 | Loi | Contenu | Réaction |
@@ -143,7 +143,7 @@ En **1975**, le Québec adopte sa **Charte des droits et libertés de la personn
 Le Québec veut parler en son nom dans le monde. Il ouvre une **Maison du Québec à Paris** en **1961**. En 1965, le ministre **Paul Gérin-Lajoie** affirme que le Québec peut signer des ententes internationales dans ses propres domaines, comme l'éducation et la culture. Ottawa n'est pas d'accord : pour lui, le Canada n'a qu'une voix.
 
 ### g | Déconfessionnalisation
-Des laïques remplacent les religieux dans les hôpitaux, les services sociaux et l'éducation. C'est la [[déconfessionnalisation|Processus par lequel une institution cesse d'être liée à une religion.]]. Après le **rapport Parent** (1963-1966), l'État crée les écoles polyvalentes, les **cégeps (1967)** et l'**Université du Québec (1968)**. La pratique religieuse s'effondre en une dizaine d'années. Les commissions scolaires restent toutefois catholiques ou protestantes jusqu'en 1998.
+Des laïques remplacent les religieux dans les hôpitaux, les services sociaux et l'éducation : c'est la laïcisation. Peu à peu, ces institutions cessent d'être liées à l'Église : c'est la déconfessionnalisation. Après le **rapport Parent** (1963-1966), l'État crée les écoles polyvalentes, les **cégeps (1967)** et l'**Université du Québec (1968)**. Cette démocratisation de l'éducation ouvre les études supérieures aux jeunes de tous les milieux. La pratique religieuse s'effondre en une dizaine d'années. Les commissions scolaires restent toutefois catholiques ou protestantes jusqu'en 1998.
 
 q: choix @a
 Quel est le but principal de la nationalisation de l'électricité?
@@ -172,15 +172,15 @@ Qui dirigeait les écoles et les hôpitaux catholiques avant les années 1960?
 ## neonationalisme | Le néonationalisme | Néonationalisme
 
 ### a | Mouvement de décolonisation
-Après 1945, des dizaines de colonies d'Afrique et d'Asie obtiennent leur indépendance, comme l'Algérie en 1962. Des Québécois font le parallèle : majoritaires chez eux, mais dominés économiquement. La [[décolonisation|Processus par lequel une colonie devient un pays indépendant.]] leur fournit un vocabulaire et un espoir.
+Après 1945, des dizaines de colonies d'Afrique et d'Asie obtiennent leur indépendance, comme l'Algérie en 1962. Des Québécois font le parallèle : majoritaires chez eux, mais dominés économiquement. La décolonisation leur fournit un vocabulaire, celui de l'autodétermination, et un espoir.
 
 ### b | Identité territoriale
-Le nationalisme change de visage. Avant, la nation, c'était les **Canadiens français**, catholiques, partout au Canada. Désormais, ce sont les **Québécois**, sur le territoire du Québec, avec un État pour les défendre. C'est le [[néonationalisme|Nationalisme des années 1960, centré sur le territoire et l'État du Québec, la langue française et la modernité.]]. Les États généraux du Canada français, en 1967, confirment la rupture avec les francophones des autres provinces.
+Le nationalisme change de visage. Avant, la nation, c'était les **Canadiens français**, catholiques, partout au Canada. Désormais, ce sont les **Québécois**, sur le territoire du Québec, avec un État pour les défendre. C'est le néonationalisme. Les États généraux du Canada français, en 1967, confirment la rupture avec les francophones des autres provinces.
 
 ### c | Mouvement indépendantiste
 Le **Rassemblement pour l'indépendance nationale (RIN)**, fondé en 1960, devient un parti dirigé par Pierre Bourgault. En 1967, le président français Charles de Gaulle lance « **Vive le Québec libre!** » du balcon de l'hôtel de ville de Montréal.
 
-Un petit groupe choisit la violence. Le **Front de libération du Québec (FLQ)** pose des bombes dès 1963. En **octobre 1970**, il enlève le diplomate James Richard Cross et le ministre **Pierre Laporte**, qui est tué. Ottawa applique la **Loi sur les mesures de guerre**. L'armée est déployée et près de 500 personnes sont arrêtées sans mandat; presque toutes sont relâchées sans accusation.
+Un petit groupe choisit la violence. Le **Front de libération du Québec (FLQ)** pose des bombes dès 1963. En **octobre 1970**, il enlève le diplomate James Richard Cross et le ministre **Pierre Laporte**, qui est tué. Ottawa applique la **Loi sur les mesures de guerre**. L'armée est déployée et près de 500 personnes sont arrêtées sans mandat; presque toutes sont relâchées sans accusation. C'est la crise d'Octobre.
 
 fig: 1666 | Un soldat et un enfant à Montréal pendant la crise d'Octobre, le 18 octobre 1970.
 
@@ -212,10 +212,10 @@ Que propose René Lévesque avec la souveraineté-association?
 ## demographie | L'accroissement naturel | Accroissement naturel
 
 ### a | Bébé-boum
-Après la guerre, les soldats reviennent, l'économie roule, et on se marie jeune. De 1945 au début des années 1960, les naissances explosent : c'est le [[bébé-boum|Forte hausse des naissances après la Seconde Guerre mondiale, de 1945 à 1965 environ.]]. En 1957, les Québécoises ont en moyenne environ quatre enfants. Il faut des écoles, des logements, des hôpitaux. Vers 1965, cette génération devient une jeunesse nombreuse, qui veut du changement.
+Après la guerre, les soldats reviennent, l'économie roule, et on se marie jeune. De 1945 au début des années 1960, les naissances explosent : c'est le bébé-boum. En 1957, les Québécoises ont en moyenne environ quatre enfants. Il faut des écoles, des logements, des hôpitaux. Vers 1965, cette génération devient une jeunesse nombreuse, qui veut du changement.
 
 ### b | Dénatalité
-Puis la courbe se renverse. La **pilule**, la baisse de la pratique religieuse, les études plus longues et le travail des femmes changent les familles. En **1970**, la moyenne tombe à 2,1 enfants par femme, puis sous le seuil nécessaire pour renouveler la population. C'est la [[dénatalité|Baisse du nombre de naissances dans une population.]].
+Puis la courbe se renverse, et l'accroissement naturel ralentit. La **pilule**, la baisse de la pratique religieuse, les études plus longues et le travail des femmes changent les familles. En **1970**, la moyenne tombe à 2,1 enfants par femme, puis sous le seuil nécessaire pour renouveler la population. C'est la dénatalité.
 
 ### c | Taux de natalité de la population autochtone
 Dans les communautés autochtones, les naissances restent élevées plus longtemps. La mortalité infantile recule grâce à un meilleur accès aux soins, même si elle demeure bien plus forte que dans le reste de la population. La population autochtone augmente donc rapidement, et elle est très jeune.
@@ -235,7 +235,7 @@ Bébé-boum ou dénatalité? Trouve ce que chaque facteur favorise.
 Après 1945, l'immigration vient surtout d'Europe du Sud : **Italiens**, **Grecs**, **Portugais**. En 1962 et en 1967, le Canada abandonne la sélection selon l'origine et crée un système de points. On accueille alors davantage de gens d'**Haïti**, d'Asie, du Moyen-Orient et d'Amérique latine. Montréal se transforme : restaurants, commerces, lieux de culte, médias.
 
 ### b | Création du ministère de l'Immigration du Québec
-Inquiet de la dénatalité et de la préférence des immigrants pour l'anglais, le Québec crée son propre **ministère de l'Immigration** en **1968**. Des centres d'orientation offrent des cours de français. En **1978**, l'**entente Cullen-Couture** permet au Québec de sélectionner une partie de ses immigrants.
+Inquiet de la dénatalité et de la préférence des immigrants pour l'anglais, le Québec crée son propre **ministère de l'Immigration** en **1968**. Des centres d'orientation offrent des cours de français : c'est le début de la francisation des nouveaux arrivants. En **1978**, l'**entente Cullen-Couture** permet au Québec de sélectionner une partie de ses immigrants.
 
 ### c | Accueil de réfugiés
 Les conflits de la guerre froide chassent des populations entières. Le Québec accueille des **Hongrois** après 1956, des **Haïtiens** qui fuient la dictature des Duvalier, des **Chiliens** après le coup d'État de 1973 et, à la fin des années 1970, des **Vietnamiens** et des Cambodgiens surnommés *boat people*.
@@ -256,7 +256,7 @@ Le rock'n'roll d'Elvis, les films d'Hollywood, le jean, le *fast-food* : l'*Amer
 La publicité est partout : télé, radio, revues, panneaux. Elle associe des produits au bonheur et à la réussite. Elle vise surtout les femmes, qui font les achats, et de plus en plus les jeunes. En 1978, le Québec adopte la **Loi sur la protection du consommateur**, qui interdira la publicité destinée aux moins de 13 ans.
 
 ### c | Augmentation du pouvoir d'achat
-Les salaires augmentent plus vite que les prix : le [[pouvoir d'achat|Quantité de biens et de services qu'on peut acheter avec son revenu.]] grandit. On achète une auto, un réfrigérateur, une laveuse, un téléviseur, souvent à crédit. Les **centres commerciaux** ouvrent près des autoroutes. Certains groupes profitent peu de cette prospérité, comme les chômeurs, les personnes âgées et les Autochtones.
+De 1945 à 1975 environ, l'économie est si prospère qu'on parle des Trente Glorieuses. Les salaires augmentent plus vite que les prix : le pouvoir d'achat grandit. On achète une auto, un réfrigérateur, une laveuse, un téléviseur, souvent à crédit. Les **centres commerciaux** ouvrent près des autoroutes. La société de consommation s'installe. Certains groupes profitent peu de cette prospérité, comme les chômeurs, les personnes âgées et les Autochtones. Le choc pétrolier de **1973** met fin à ces belles années : l'inflation dépasse 10 % en 1974, et le chômage augmente.
 
 fig: 1286 | Un téléviseur des années 1950.
 
@@ -267,7 +267,7 @@ Le pouvoir d'achat augmente parce que les salaires montent plus vite que {les pr
 ## agglomeration | L'agglomération urbaine | Agglomération urbaine
 
 ### a | Banlieue
-Les jeunes familles veulent une maison, une cour et de la tranquillité. L'automobile et les prêts hypothécaires le permettent. Des champs deviennent des quartiers de bungalows sur la Rive-Sud, à **Laval** (créée en 1965) ou à Sainte-Foy. C'est l'[[étalement urbain|Expansion des villes vers la périphérie, souvent sur des terres agricoles.]]. Le centre-ville, lui, perd une partie de ses habitants.
+Les jeunes familles veulent une maison, une cour et de la tranquillité. L'automobile et les prêts hypothécaires le permettent. Des champs deviennent des quartiers de bungalows sur la Rive-Sud, à **Laval** (créée en 1965) ou à Sainte-Foy. C'est l'étalement urbain. Le centre-ville, lui, perd une partie de ses habitants.
 
 ### b | Infrastructures
 L'État construit pour l'auto : l'autoroute des Laurentides (1959), le pont Champlain (1962), le pont-tunnel Louis-Hippolyte-La Fontaine (1967). Montréal ouvre son **métro** en **1966** et ses gratte-ciel, comme la Place Ville Marie. Ces chantiers ont un coût humain : des quartiers populaires entiers sont démolis.
@@ -290,7 +290,7 @@ L'**électrification rurale** (à partir de 1945) et les tracteurs transforment 
 La banlieue s'étend sur les meilleures terres de la province. En **1978**, le ministre **Jean Garon** fait adopter la **Loi sur la protection du territoire agricole**, qui crée une zone verte où l'on ne peut pas construire sans autorisation.
 
 ### c | Exploitation des ressources naturelles
-Les grands projets se déplacent vers le nord : fer de la Côte-Nord, barrages de la **Manicouagan**, puis complexe hydroélectrique de la **Baie-James**, annoncé par Robert Bourassa en **1971**. Ils créent des milliers d'emplois, mais ils touchent des territoires autochtones, sans consultation au départ.
+Les grands projets se déplacent vers le nord : fer de la Côte-Nord, barrages de la **Manicouagan**, puis complexe hydroélectrique de la **Baie-James**, annoncé par Robert Bourassa en **1971**. Ils stimulent le développement régional et créent des milliers d'emplois, mais ils touchent des territoires autochtones, sans consultation au départ.
 
 fig: 1262 | L'évacuateur de crues de la centrale Robert-Bourassa, à la Baie-James.
 
@@ -311,7 +311,7 @@ En 1961, **Claire Kirkland-Casgrain** devient la première femme élue à Québe
 fig: 1278 | Claire Kirkland-Casgrain en 1966.
 
 ### b | Autonomie économique
-De plus en plus de femmes occupent un emploi salarié et le gardent après leur mariage. En 1961, un peu plus d'une femme sur quatre est sur le marché du travail; en 1981, presque une sur deux. Les premières garderies subventionnées ouvrent dans les années 1970, et un congé de maternité payé est instauré à la fin de la décennie.
+L'économie se tourne vers les services : bureaux, commerces, écoles, hôpitaux. Cette tertiarisation crée des emplois pour les femmes. De plus en plus d'entre elles ont un salaire et le gardent après leur mariage. En 1961, un peu plus d'une femme sur quatre est sur le marché du travail; en 1981, presque une sur deux. Les premières garderies subventionnées ouvrent dans les années 1970, et un congé de maternité payé est instauré à la fin de la décennie.
 
 ### c | Droits sexuels et reproductifs
 « Nous aurons les enfants que nous voulons », dit un slogan. En **1969**, Ottawa décriminalise la **contraception** et permet l'avortement dans certains cas, à l'hôpital. Le docteur **Henry Morgentaler** défie la loi en pratiquant des avortements dans sa clinique de Montréal. Il est emprisonné, même si des jurys l'acquittent. L'avortement est entièrement décriminalisé en 1988.
@@ -344,7 +344,7 @@ Les enseignantes, les infirmières et les fonctionnaires sont de plus en plus no
 Les années 1970 sont agitées : grève à *La Presse* (1971), conflit violent à la United Aircraft de Longueuil (1974-1975). En **1977**, le gouvernement Lévesque adopte une **loi anti-briseurs de grève**, qui interdit de remplacer les grévistes. C'est une première en Amérique du Nord.
 
 ### c | Fronts communs
-En **1972**, les trois grandes centrales, **CSN, FTQ et CEQ**, négocient ensemble avec l'État. C'est le premier [[front commun|Alliance de plusieurs syndicats qui négocient ensemble.]]. Environ 200 000 personnes font la grève. Le gouvernement impose le retour au travail, et les trois chefs, Marcel Pepin, Louis Laberge et Yvon Charbonneau, sont emprisonnés. Les employés obtiennent tout de même un salaire minimum de 100 $ par semaine.
+En **1972**, les trois grandes centrales, **CSN, FTQ et CEQ**, négocient ensemble avec l'État. C'est le premier front commun. Environ 200 000 personnes font la grève. Le gouvernement impose le retour au travail, et les trois chefs, Marcel Pepin, Louis Laberge et Yvon Charbonneau, sont emprisonnés. Les employés obtiennent tout de même un salaire minimum de 100 $ par semaine.
 
 fig: 1264 | Louis Laberge, président de la FTQ, lors de la grève d'appui aux travailleurs de la United Aircraft, le 21 juin 1975.
 
@@ -361,10 +361,10 @@ Contre qui le front commun de 1972 négocie-t-il?
 ## culture | L'effervescence socioculturelle | Effervescence culturelle
 
 ### a | Chanson d'expression française
-**Félix Leclerc** et **Gilles Vigneault** chantent le pays. Dans les **boîtes à chansons**, une guitare et un micro suffisent. En 1968, *L'Osstidcho* de **Robert Charlebois** et Louise Forestier mélange le rock, l'humour et le joual. Suivent Beau Dommage, Harmonium et **Pauline Julien**. La chanson devient un symbole de l'identité québécoise.
+**Félix Leclerc** et **Gilles Vigneault** chantent le pays. Dans les **boîtes à chansons**, une guitare et un micro suffisent. En 1968, *L'Osstidcho* de **Robert Charlebois** et Louise Forestier mélange le rock, l'humour et le joual, dans l'esprit de la contre-culture. Suivent Beau Dommage, Harmonium et **Pauline Julien**. La chanson devient un symbole de l'identité québécoise.
 
 ### b | Émergence du théâtre québécois
-En **1968**, ***Les Belles-sœurs*** de **Michel Tremblay** met en scène quinze femmes d'un quartier populaire de Montréal qui parlent [[joual|Français populaire parlé dans les milieux ouvriers de Montréal.]]. Le scandale est immense, le succès aussi. Le théâtre d'ici parle enfin des gens d'ici, dans leur langue.
+En **1968**, ***Les Belles-sœurs*** de **Michel Tremblay** met en scène quinze femmes d'un quartier populaire de Montréal qui parlent joual. Le scandale est immense, le succès aussi. Le théâtre d'ici parle enfin des gens d'ici, dans leur langue.
 
 ### c | Lieux de diffusion culturelle
 Le nouveau ministère des Affaires culturelles soutient les créateurs. On inaugure la **Place des Arts** (1963), le Musée d'art contemporain (1964) et le Grand Théâtre de Québec (1971). La télévision et l'Office national du film font connaître les artistes partout.
@@ -410,13 +410,13 @@ Les Premières Nations et les Inuits s'organisent, notamment dans l'**Associatio
 doc: baie james | Les documents sur la Baie-James
 
 ### b | Reconnaissance des droits ancestraux
-Les [[droits ancestraux|Droits des peuples autochtones liés à l'occupation du territoire avant l'arrivée des Européens : chasse, pêche, terres.]] existent depuis bien avant l'arrivée des Européens. En **1973**, la Cour suprême reconnaît, dans l'arrêt **Calder**, qu'un titre autochtone sur la terre peut exister au Canada. Ottawa accepte alors de négocier des revendications.
+Les droits ancestraux existent depuis bien avant l'arrivée des Européens. En **1973**, la Cour suprême reconnaît, dans l'arrêt **Calder**, qu'un titre autochtone sur la terre peut exister au Canada. Ottawa accepte alors de négocier des revendications territoriales.
 
 ### c | Politique indienne du gouvernement du Canada
 Les Premières Nations obtiennent le droit de vote au fédéral en **1960**, sans perdre leur statut, et au Québec en **1969**. La même année, le **Livre blanc** de Pierre Elliott Trudeau propose d'abolir la Loi sur les Indiens et le statut d'Indien, au nom de l'égalité. Les Premières Nations y voient une nouvelle tentative d'assimilation. Leur opposition fait reculer le gouvernement en 1971.
 
 ### d | Gouvernance
-La Convention de 1975 donne aux Cris et aux Inuits de l'argent (225 millions de dollars), des terres, des droits de chasse et de pêche, et surtout des **institutions** : commissions scolaires, services de santé, administration régionale. En échange, ils renoncent à leurs autres revendications sur ce territoire. C'est un pas vers l'[[autonomie gouvernementale|Capacité d'une nation autochtone de gérer elle-même ses affaires : éducation, santé, justice, territoire.]].
+La Convention de 1975 donne aux Cris et aux Inuits de l'argent (225 millions de dollars), des terres, des droits de chasse et de pêche, et surtout des **institutions** : commissions scolaires, services de santé, administration régionale. En échange, ils renoncent à leurs autres revendications sur ce territoire. C'est un pas vers l'autonomie gouvernementale.
 
 fig: 1236 | Un vote dans la communauté de Hiawatha, en Ontario, lors d'une élection fédérale partielle en 1960, l'année où les Premières Nations obtiennent le droit de vote au fédéral.
 

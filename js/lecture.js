@@ -45,6 +45,23 @@
   const main = document.querySelector("main[data-periode]");
   if (main) pageDePeriode(main);
   accueil();
+  examens();
+
+  // ---------- Mini-examens : résultat gardé par js/examen.js ----------
+  function examens() {
+    let resultats = {};
+    try {
+      resultats = JSON.parse(localStorage.getItem("hqc-examens")) || {};
+    } catch (e) { /* aucun résultat à montrer */ }
+    document.querySelectorAll("[data-examen-resultat]").forEach(function (zone) {
+      const x = resultats[zone.dataset.examenResultat];
+      if (!x) return;
+      const scores = [x.score, x.meilleur].filter(function (s) { return typeof s === "number"; });
+      if (scores.length) zone.textContent = "Meilleur résultat : " + String(Math.max.apply(null, scores)).replace(".", ",") + " sur 30";
+      else if (x.fini) zone.textContent = "Il te reste des réponses à évaluer.";
+      else if (x.faites) zone.textContent = "En cours : " + x.faites + (x.faites > 1 ? " questions répondues" : " question répondue") + " sur 10";
+    });
+  }
 
   // ---------- Accueil : où en est l'élève ----------
   function accueil() {
@@ -209,10 +226,12 @@
         bulle = el("div", "bulle");
         bulle.id = "bulle-definition";
         bulle.setAttribute("role", "status");
-        const t = mot.textContent;
+        const t = mot.dataset.nom || mot.textContent;
         bulle.appendChild(el("strong", "", t.charAt(0).toUpperCase() + t.slice(1)));
         document.body.appendChild(bulle);
-        bulle.appendChild(document.createTextNode(mot.dataset.def));
+        const definition = el("span");
+        definition.innerHTML = mot.dataset.def;
+        bulle.appendChild(definition);
         mot.setAttribute("aria-expanded", "true");
         mot.setAttribute("aria-describedby", bulle.id);
         const r = mot.getClientRects()[0];

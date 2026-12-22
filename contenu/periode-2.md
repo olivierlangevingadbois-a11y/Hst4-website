@@ -11,7 +11,7 @@ description: Impérialisme et nationalismes, deuxième industrialisation, guerre
 ## empire | Le statut du Canada dans l'Empire britannique | Canada et Empire
 
 ### a | Impérialisme
-À la fin du 19^e^ siècle, les puissances européennes se partagent la planète. C'est l'[[impérialisme|Politique d'un État qui domine d'autres territoires. Au Canada : volonté de renforcer les liens avec l'Empire britannique.]]. Au Canada, beaucoup d'anglophones sont fiers d'appartenir au plus grand empire du monde. Ils veulent resserrer les liens avec Londres, y compris en envoyant des soldats. Pour eux, un Canada fort est un Canada britannique.
+À la fin du 19^e^ siècle, les puissances européennes se partagent la planète. C'est l'impérialisme. Au Canada, beaucoup d'anglophones sont fiers d'appartenir au plus grand empire du monde. Ils veulent resserrer les liens avec Londres, y compris en envoyant des soldats. Pour eux, un Canada fort est un Canada britannique.
 
 ### b | Nationalisme canadien-français
 **Henri Bourassa** propose autre chose : un Canada autonome face à Londres, où deux peuples, francophone et anglophone, sont égaux partout. Il inspire la **Ligue nationaliste** (1903) et fonde le journal **Le Devoir** en 1910. À ses yeux, le Canada ne doit pas se battre dans les guerres de l'Empire si son propre territoire n'est pas menacé.
@@ -25,7 +25,7 @@ Deux crises mettent le premier ministre **Wilfrid Laurier** entre deux feux.
 - **Loi du Service naval (1910)** : Laurier crée une petite marine canadienne, que Londres pourrait utiliser en temps de guerre. Encore une fois, les deux camps protestent. Laurier perd les élections de 1911.
 
 ### d | Statut de Westminster
-Après la Première Guerre mondiale, le Canada veut décider lui-même de sa politique étrangère. En 1926, Londres reconnaît que les dominions sont ses égaux. Le **Statut de Westminster (1931)** en fait une loi : le Parlement britannique ne peut plus légiférer pour le Canada sans son accord, et le Canada décide seul de ses relations avec les autres pays. Un lien demeure : pour modifier la Constitution, il faut encore passer par Londres. Ce sera le cas jusqu'en 1982.
+Après la Première Guerre mondiale, le Canada veut décider lui-même de sa politique étrangère. En 1926, Londres reconnaît que les dominions sont ses égaux, au sein du Commonwealth. Le **Statut de Westminster (1931)** en fait une loi : le Parlement britannique ne peut plus légiférer pour le Canada sans son accord, et le Canada décide seul de ses relations avec les autres pays. Un lien demeure : pour modifier la Constitution, il faut encore passer par Londres. Ce sera le cas jusqu'en 1982.
 
 q: classer @a,b,c
 Impérialiste ou nationaliste comme Bourassa?
@@ -49,13 +49,13 @@ Que change le Statut de Westminster?
 Les libéraux dominent la politique. À Ottawa, **Wilfrid Laurier** gouverne de 1896 à 1911, puis **William Lyon Mackenzie King** pendant plus de vingt ans, entre 1921 et 1948. À Québec, le Parti libéral reste au pouvoir sans interruption de **1897 à 1936**, notamment avec Lomer Gouin et Louis-Alexandre Taschereau. Leur recette : attirer les investisseurs et laisser les entreprises agir librement.
 
 ### b | Pouvoirs fiscaux
-Avant 1917, Ottawa vit surtout des droits de douane. La guerre coûte si cher qu'il crée un **impôt sur le revenu** en 1917, présenté comme temporaire. Il existe toujours. Pendant la Seconde Guerre mondiale, les provinces acceptent de laisser au fédéral le champ de l'impôt sur le revenu, en échange de subventions. Le pouvoir se concentre à Ottawa : c'est la [[centralisation|Tendance à concentrer les pouvoirs et l'argent dans les mains du gouvernement fédéral.]].
+Avant 1917, Ottawa vit surtout des droits de douane. La guerre coûte si cher qu'il crée un **impôt sur le revenu** en 1917, présenté comme temporaire. Il existe toujours. Pendant la Seconde Guerre mondiale, les provinces acceptent de laisser au fédéral le champ de l'impôt sur le revenu, en échange de subventions. Le pouvoir se concentre à Ottawa : c'est la centralisation.
 
 ### c | Minorité franco-catholique
 Hors du Québec, les droits des francophones reculent. Au Manitoba, un compromis de Laurier (1896) permet un peu d'enseignement en français, aboli en 1916. En Saskatchewan et en Alberta, il est presque inexistant. En Ontario, le **Règlement 17 (1912)** interdit le français comme langue d'enseignement après la deuxième année. Des parents et des enseignantes désobéissent. La règle est abandonnée en 1927. Pour les nationalistes du Québec, la preuve est faite : la nation est en danger.
 
 ### d | Gouverne des populations des Premières Nations et de la nation inuite
-Ottawa durcit la Loi sur les Indiens. En **1920**, il oblige les enfants des Premières Nations à fréquenter l'école, souvent un pensionnat loin de leur famille. À partir de **1927**, il est interdit de recueillir de l'argent pour défendre une revendication territoriale en cour. Les **Inuits**, eux, ne sont pas visés par cette loi. En 1939, la Cour suprême décide qu'ils relèvent aussi du gouvernement fédéral.
+Les derniers traités numérotés sont signés de 1899 à 1921, et Ottawa durcit la Loi sur les Indiens. En **1920**, il oblige les enfants des Premières Nations à fréquenter l'école, souvent un pensionnat loin de leur famille. À partir de **1927**, il est interdit de recueillir de l'argent pour défendre une revendication territoriale en cour. Les **Inuits**, eux, ne sont pas visés par cette loi. En 1939, la Cour suprême décide qu'ils relèvent aussi du gouvernement fédéral.
 
 ### e | Territoire canadien
 Le pays continue de se dessiner : le Yukon (1898), puis l'**Alberta** et la **Saskatchewan** (1905). Le Québec s'agrandit vers le nord en 1898 et en **1912**, jusqu'au détroit d'Hudson. En **1927**, un tribunal de Londres donne le Labrador à Terre-Neuve, qui n'est pas encore une province canadienne. Le Québec n'a jamais accepté cette frontière.
@@ -86,10 +86,10 @@ De 1896 à 1914, près de trois millions de personnes arrivent au Canada. Le min
 Les immigrants débarquent à Québec, à Halifax ou à Saint-Jean. Ils passent une inspection médicale, et les malades vont en quarantaine à Grosse-Île. Des bâtiments les hébergent en attendant le train. Ensuite, ce sont surtout les communautés qui s'entraident : sociétés de secours juives, paroisses italiennes, journaux dans la langue d'origine. À Montréal, les quartiers s'organisent le long du boulevard Saint-Laurent.
 
 ### c | Contrôle de l'immigration
-La porte n'est pas ouverte à tous. Les **Chinois** doivent payer une [[taxe d'entrée|Somme exigée seulement des immigrants chinois : 50 $ en 1885, 100 $ en 1900, 500 $ en 1903.]] qui atteint 500 $ en 1903, puis sont presque complètement exclus de **1923 à 1947**. D'autres règles visent les Indiens d'Asie et les Noirs américains. Pendant la crise des années 1930, le Canada ferme presque ses frontières.
+La porte n'est pas ouverte à tous. Les **Chinois** doivent payer une taxe d'entrée qui atteint 500 $ en 1903, puis sont presque complètement exclus de **1923 à 1947**. D'autres règles visent les Indiens d'Asie et les Noirs américains. Pendant la crise des années 1930, le Canada ferme presque ses frontières.
 
 ### d | Montée de la xénophobie
-La [[xénophobie|Hostilité envers les étrangers ou envers ceux qu'on perçoit comme tels.]] augmente en temps de crise et de guerre. En 1907, une foule attaque les quartiers chinois et japonais de Vancouver. Pendant la Première Guerre, plus de 8 000 personnes, surtout des Ukrainiens, sont internées, dont plusieurs à Spirit Lake, en Abitibi. En 1939, le Canada refuse d'accueillir les réfugiés juifs du paquebot *Saint-Louis*. En 1942, environ 22 000 Canadiens d'origine japonaise sont déplacés de force et perdent leurs biens.
+La xénophobie augmente en temps de crise et de guerre. En 1907, une foule attaque les quartiers chinois et japonais de Vancouver. Pendant la Première Guerre, plus de 8 000 personnes, surtout des Ukrainiens, sont internées, dont plusieurs à Spirit Lake, en Abitibi. En 1939, le Canada refuse d'accueillir les réfugiés juifs du paquebot *Saint-Louis*. En 1942, environ 22 000 Canadiens d'origine japonaise sont déplacés de force et perdent leurs biens.
 
 q: choix @a
 Pourquoi Clifford Sifton fait-il de la publicité à l'étranger?
@@ -107,9 +107,9 @@ Une taxe d'entrée vise uniquement les immigrants {chinois/britanniques/américa
 ## industrialisation | La deuxième phase d'industrialisation | Deuxième industrialisation
 
 ### a | Ressources naturelles
-La première phase s'appuyait sur la vapeur et la main-d'œuvre des villes. La deuxième s'appuie sur les **ressources des régions** :
+La première phase s'appuyait sur la vapeur et la main-d'œuvre des villes. La deuxième phase d'industrialisation s'appuie sur les **ressources des régions** :
 
-- **les forêts** : la pâte et le papier, en Mauricie et au Saguenay;
+- **les forêts** : les pâtes et papiers, en Mauricie et au Saguenay;
 - **les rivières** : l'**hydroélectricité**, à Shawinigan dès 1901;
 - **les mines** : l'amiante dans les Cantons-de-l'Est, le cuivre et l'or en Abitibi;
 - **l'aluminium**, qui exige énormément d'électricité, à Shawinigan et à Arvida.
@@ -125,10 +125,10 @@ Les usines traditionnelles (textile, chaussure, tabac) continuent. S'y ajoutent 
 Les deux guerres mondiales font tourner les usines à plein régime : obus, avions, navires, uniformes. De 1939 à 1945, le gouvernement fédéral dirige la production. Des usines civiles sont converties, et des usines de munitions ouvrent à Saint-Paul-l'Ermite et à Sainte-Thérèse. Le chômage de la crise disparaît.
 
 ### d | Capitalisme de monopole
-Les grandes entreprises achètent les petites, jusqu'à contrôler un secteur au complet. C'est le [[monopole|Situation où une seule entreprise contrôle tout un marché et peut fixer ses prix.]]. À Montréal, la **Montreal Light, Heat and Power** domine l'électricité et le gaz et impose ses tarifs. Dans les années 1930, on dénonce ces « trusts ». En **1944**, le gouvernement d'Adélard Godbout nationalise la compagnie : c'est la naissance d'**Hydro-Québec**.
+Les grandes entreprises achètent les petites, jusqu'à contrôler un secteur au complet. C'est le monopole. À Montréal, la **Montreal Light, Heat and Power** domine l'électricité et le gaz et impose ses tarifs. Dans les années 1930, on dénonce ces « trusts ». En **1944**, le gouvernement d'Adélard Godbout nationalise la compagnie : c'est la naissance d'**Hydro-Québec**.
 
 ### e | Investissements étrangers
-Ces projets demandent des sommes énormes. L'argent vient d'abord du Royaume-Uni, puis surtout des **États-Unis** à partir des années 1920. Le Québec y gagne des emplois. Mais les patrons et les cadres sont anglophones, les profits partent à l'étranger, et les ouvriers francophones travaillent en anglais.
+Ces projets demandent des sommes énormes, donc des investissements étrangers. L'argent vient d'abord du Royaume-Uni, puis surtout des **États-Unis** à partir des années 1920. Le Québec y gagne des emplois. Mais les patrons et les cadres sont anglophones, les profits partent à l'étranger, et les ouvriers francophones travaillent en anglais.
 
 ### f | Rôle de l'État
 Le gouvernement québécois encourage les compagnies : terres et rivières louées à bas prix, impôts faibles, routes. Il intervient peu dans l'économie. Une exception compte : en **1910**, il interdit d'exporter le bois à pâte coupé sur les terres publiques. Les compagnies américaines doivent donc construire leurs usines de papier ici.
@@ -165,7 +165,7 @@ Quelle conséquence des investissements étrangers les nationalistes dénoncent-
 ## syndicats | Le mouvement syndical | Mouvement syndical
 
 ### a | Syndicats américains et catholiques
-Deux modèles se font concurrence. Les **syndicats internationaux**, affiliés aux grandes centrales américaines, sont les plus nombreux. Ils n'hésitent pas à faire la grève. L'Église les trouve dangereux, parce qu'ils sont étrangers et sans religion. Elle fonde donc ses propres syndicats, réunis en **1921** dans la **Confédération des travailleurs catholiques du Canada (CTCC)**. Un aumônier les conseille, et ils préfèrent la bonne entente avec le patron.
+Deux modèles se font concurrence. Les **syndicats internationaux**, affiliés aux grandes centrales américaines, sont les plus nombreux. Ils n'hésitent pas à faire la grève. L'Église les trouve dangereux, parce qu'ils sont étrangers et sans religion. Elle fonde donc ses propres syndicats, réunis en **1921** dans la **Confédération des travailleurs catholiques du Canada (CTCC)**. C'est le syndicalisme catholique : un aumônier conseille les membres, et on préfère la bonne entente avec le patron.
 
 ### b | Grèves
 Les ouvriers réclament de meilleurs salaires et la reconnaissance de leur syndicat. En 1919, une grève générale paralyse **Winnipeg** et fait peur aux gouvernements. Au Québec, en **1937**, 5 000 ouvrières de la robe, les midinettes, gagnent leur grève à Montréal avec des militantes comme Léa Roback. La même année, celle du textile à la Dominion Textile se termine presque sans gain. Même la CTCC devient plus combative.
@@ -219,15 +219,15 @@ q: choix @a
 ## culture | La culture de masse | Culture de masse
 
 ### a | Radio
-La station **CKAC**, première radio de langue française en Amérique, ouvre à Montréal en **1922**. En quelques années, l'appareil entre dans les cuisines. On écoute les nouvelles, le hockey, le chapelet, les chansons de **La Bolduc** et les radioromans. Ottawa crée **Radio-Canada** en 1936, pour offrir du contenu canadien face aux ondes américaines.
+La station **CKAC**, première radio de langue française en Amérique, ouvre à Montréal en **1922**. En quelques années, l'appareil entre dans les cuisines. On écoute les nouvelles, le hockey, le chapelet, les chansons de **La Bolduc** et les radioromans : c'est le début de la culture de masse. Ottawa crée **Radio-Canada** en 1936, pour offrir du contenu canadien face aux ondes américaines.
 
 fig: 1134 | Des vedettes de cinéma américaines au micro de CKAC, à Montréal.
 
 ### b | Cinéma
-**Léo-Ernest Ouimet** ouvre à Montréal en 1906 le Ouimetoscope, l'une des premières grandes salles de cinéma d'Amérique du Nord. Les films viennent presque tous d'Hollywood. L'Église s'inquiète de leur influence morale et du fait qu'on les projette le dimanche. En **1927**, l'incendie du cinéma **Laurier Palace** tue 78 enfants. L'année suivante, une loi interdit les salles aux moins de 16 ans.
+**Léo-Ernest Ouimet** ouvre à Montréal en 1906 le Ouimetoscope, l'une des premières grandes salles de cinéma d'Amérique du Nord. Les films viennent presque tous d'Hollywood. Des nationalistes craignent l'américanisation. L'Église s'inquiète de leur influence morale et du fait qu'on les projette le dimanche. En **1927**, l'incendie du cinéma **Laurier Palace** tue 78 enfants. L'année suivante, une loi interdit les salles aux moins de 16 ans.
 
 ### c | Romans du terroir
-Pendant que la ville grandit, les [[romans du terroir|Romans qui glorifient la vie à la campagne, la terre, la famille et la religion.]] célèbrent la campagne : *Maria Chapdelaine* de Louis Hémon (1914), *Un homme et son péché* de Claude-Henri Grignon (1933). Ils portent les valeurs du clergé. Avec *Trente arpents* (1938), Ringuet montre au contraire un cultivateur ruiné et exilé : la fin d'un monde.
+Pendant que la ville grandit, les romans du terroir célèbrent la campagne : *Maria Chapdelaine* de Louis Hémon (1914), *Un homme et son péché* de Claude-Henri Grignon (1933). Ils portent les valeurs du clergé. Avec *Trente arpents* (1938), Ringuet montre au contraire un cultivateur ruiné et exilé : la fin d'un monde.
 
 ### d | Sport professionnel
 Le sport devient un spectacle payant. Les **Canadiens de Montréal** sont fondés en 1909, et la Ligue nationale de hockey, en 1917. Le Forum ouvre en 1924. Dans les années 1940, **Maurice Richard** devient le héros des francophones. On suit aussi la boxe et le baseball.
@@ -257,7 +257,7 @@ Associe chaque élément à son domaine.
 ## clerico-nationalisme | Le clérico-nationalisme | Clérico-nationalisme
 
 ### a | L'Action française
-Le [[clérico-nationalisme|Nationalisme qui unit la défense de la nation canadienne-française et celle de la religion catholique.]] est porté par le clergé et par des intellectuels. La revue ***L'Action française***, dirigée de 1920 à 1928 par l'abbé **Lionel Groulx**, défend la langue française, la foi, la famille et la vie rurale. Groulx, historien, enseigne la fierté du passé. Il se méfie de la ville, des capitaux étrangers et de la culture américaine.
+Le clérico-nationalisme est porté par le clergé et par des intellectuels. La revue ***L'Action française***, dirigée de 1920 à 1928 par l'abbé **Lionel Groulx**, défend la langue française, la foi, la famille et la vie rurale. Groulx, historien, enseigne la fierté du passé. Il se méfie de la ville, des capitaux étrangers et de la culture américaine.
 
 ### b | Programme de restauration sociale
 En **1933**, en pleine crise, des jésuites et des laïques publient le **Programme de restauration sociale**. Inspirés par une lettre du pape, ils rejettent à la fois le communisme et les abus du capitalisme. Ils proposent d'aider les agriculteurs, de protéger les ouvriers et de briser les trusts, en particulier celui de l'électricité. Un nouveau parti, l'**Action libérale nationale**, reprend ces idées. Il s'allie à Maurice Duplessis en 1935.
@@ -285,10 +285,10 @@ Contre quoi le Programme de restauration sociale est-il dirigé?
 Le Québec compte des dizaines de milliers de prêtres, de frères et de religieuses, un des taux les plus élevés au monde. Presque chaque famille a un enfant en religion. Ce personnel nombreux et peu payé fait fonctionner les écoles, les hôpitaux et les orphelinats catholiques.
 
 ### b | Influence morale et culturelle
-Le curé connaît tout le monde. L'Église encadre la vie de la naissance à la mort : baptême, confession, mariage. Elle dénonce la danse, l'alcool, certains films et certains livres. Elle encourage les familles nombreuses et condamne la contraception. Elle encadre aussi les loisirs et les jeunes, avec des mouvements comme la Jeunesse ouvrière catholique et la Jeunesse étudiante catholique.
+Le curé connaît tout le monde. L'Église encadre la vie de la naissance à la mort : baptême, confession, mariage. Elle dénonce la danse, l'alcool, certains films et certains livres. Elle encourage les familles nombreuses et condamne la contraception. Elle encadre aussi les loisirs et les jeunes, avec des mouvements d'Action catholique comme la Jeunesse ouvrière catholique et la Jeunesse étudiante catholique.
 
 ### c | Coopératives
-L'Église soutient les [[coopératives|Entreprises qui appartiennent à leurs membres. Chaque membre a un vote, peu importe la somme investie.]], qui permettent aux gens modestes de s'entraider sans dépendre des grandes banques. **Alphonse Desjardins** fonde la première **caisse populaire** à Lévis en **1900**. Beaucoup de caisses ouvrent dans le sous-sol de l'église, avec l'aide du curé. Les agriculteurs créent aussi des coopératives, puis l'Union catholique des cultivateurs en 1924.
+L'Église soutient les coopératives, qui permettent aux gens modestes de s'entraider sans dépendre des grandes banques. **Alphonse Desjardins** fonde la première **caisse populaire** à Lévis en **1900**. Beaucoup de caisses ouvrent dans le sous-sol de l'église, avec l'aide du curé. Les agriculteurs créent aussi des coopératives, puis l'Union catholique des cultivateurs en 1924.
 
 q: choix @c
 Quel besoin les caisses populaires comblent-elles?
@@ -331,10 +331,10 @@ Sans collège classique, pas d'université. En **1908**, la Congrégation de Not
 Vers 1931, une personne sur cinq dans la main-d'œuvre est une femme. Aux usines et au service domestique s'ajoutent les bureaux, les magasins et les centrales téléphoniques. Leur salaire vaut environ la moitié de celui des hommes. Pendant les deux guerres, elles remplacent les hommes dans les usines d'armement, puis on leur demande de rentrer à la maison.
 
 ### c | Reconnaissance juridique
-La femme mariée est toujours une mineure selon le Code civil. La **commission Dorion** (1929-1931) étudie la question et refuse les grands changements. Un gain tout de même : à partir de **1931**, une femme mariée peut disposer de son propre salaire. En **1929**, l'affaire « Personnes » reconnaît que les femmes sont des « personnes » au sens de la Constitution et peuvent siéger au Sénat.
+L'émancipation des femmes avance lentement. Le Code civil maintient l'incapacité juridique de la femme mariée, traitée comme une mineure. La **commission Dorion** (1929-1931) étudie la question et refuse les grands changements. Un gain tout de même : à partir de **1931**, une femme mariée peut disposer de son propre salaire. En **1929**, l'affaire « Personnes » reconnaît que les femmes sont des « personnes » au sens de la Constitution et peuvent siéger au Sénat.
 
 ### d | Droit de vote et d'éligibilité
-Les [[suffragettes|Femmes qui militent pour obtenir le droit de vote.]] gagnent d'abord au **fédéral en 1918**. Au Québec, le clergé et les politiciens résistent : la place de la femme est au foyer, disent-ils. La **Fédération nationale Saint-Jean-Baptiste** (1907), puis **Idola Saint-Jean** et **Thérèse Casgrain**, reviennent à la charge chaque année à Québec. Elles obtiennent le droit de vote et d'éligibilité le **25 avril 1940**, sous Adélard Godbout. Les Québécoises sont les dernières au pays à l'obtenir.
+Le suffrage féminin est d'abord gagné par les suffragettes au **fédéral, en 1918**. Au Québec, le clergé et les politiciens résistent : la place de la femme est au foyer, disent-ils. La **Fédération nationale Saint-Jean-Baptiste** (1907), puis **Idola Saint-Jean** et **Thérèse Casgrain**, reviennent à la charge chaque année à Québec. Elles obtiennent le droit de vote et d'éligibilité le **25 avril 1940**, sous Adélard Godbout. Les Québécoises sont les dernières au pays à l'obtenir.
 
 fig: 1172 | *Le Devoir* du 26 avril 1940 annonce le droit de vote des Québécoises.
 
@@ -364,7 +364,7 @@ L'Europe de 1914 est une poudrière. Les grandes puissances se disputent des col
 Le premier ministre **Robert Borden** fait voter la **Loi sur les mesures de guerre**. Elle permet au gouvernement de décider sans le Parlement : censure des journaux, internement de personnes jugées ennemies, contrôle de l'économie. Pour payer l'effort, il vend des obligations de la victoire et crée l'impôt sur le revenu (1917).
 
 ### c | Crise de la conscription
-Les volontaires manquent. En **1917**, Borden impose la [[conscription|Service militaire obligatoire.]]. Le pays se déchire. Le Canada anglais appuie la mesure. Au Québec, on s'y oppose massivement : on se sent peu lié à l'Empire, l'armée fonctionne en anglais, et le Règlement 17 est encore frais. Au printemps **1918**, des émeutes éclatent à **Québec**. L'armée tire : au moins quatre civils sont tués.
+Les volontaires manquent. En **1917**, Borden impose la conscription. Le pays se déchire. Le Canada anglais appuie la mesure. Au Québec, on s'y oppose massivement : on se sent peu lié à l'Empire, l'armée fonctionne en anglais, et le Règlement 17 est encore frais. Au printemps **1918**, des émeutes éclatent à **Québec**. L'armée tire : au moins quatre civils sont tués.
 
 fig: 1070 | Robert Borden en 1901. Il sera premier ministre du Canada de 1911 à 1920.
 
@@ -377,7 +377,7 @@ Plus de 600 000 personnes servent dans l'armée, et environ 60 000 sont tuées. 
 À leur retour, les soldats retrouvent un pays en difficulté : prix élevés, chômage. Beaucoup sont mutilés ou traumatisés. Le gouvernement offre des pensions, des hôpitaux, de la formation et des terres. C'est souvent jugé insuffisant.
 
 ### f | Société des Nations
-Le Canada signe lui-même le **traité de Versailles** en **1919** et obtient son propre siège à la [[Société des Nations|Organisation internationale créée en 1919 pour maintenir la paix. Elle échoue et est remplacée par l'ONU en 1945.]]. C'est un pas important vers l'autonomie : on commence à le traiter comme un pays distinct du Royaume-Uni.
+Le Canada signe lui-même le **traité de Versailles** en **1919** et obtient son propre siège à la Société des Nations. C'est un pas important vers l'autonomie : on commence à le traiter comme un pays distinct du Royaume-Uni.
 
 q: classer @c
 Cause ou conséquence de la crise de la conscription?
@@ -398,15 +398,15 @@ En quoi la guerre fait-elle avancer l'autonomie du Canada?
 ## depression | La Grande Dépression | Grande Dépression
 
 ### a | Krach boursier de 1929
-Dans les années 1920, on achète des actions à crédit, et leur prix monte bien plus vite que la valeur réelle des entreprises. Fin **octobre 1929**, tout le monde veut vendre en même temps à la Bourse de New York : c'est le [[krach|Effondrement soudain des prix à la Bourse.]]. Les banques et les usines ferment, et la crise gagne le monde entier.
+Les années 1920 sont celles de la spéculation. On achète des actions à crédit, et leur prix monte bien plus vite que la valeur réelle des entreprises. Fin **octobre 1929**, tout le monde veut vendre en même temps à la Bourse de New York : c'est le krach. Des banques et des usines ferment, et la crise gagne le monde entier. La Grande Dépression commence.
 
 ### b | Problèmes socioéconomiques
-Le Canada exporte beaucoup vers les États-Unis : il est frappé durement. En 1933, plus du quart des travailleurs sont au **chômage**. Les salaires baissent, des familles sont expulsées de leur logement, on fait la file pour une soupe. On se marie plus tard et on a moins d'enfants.
+Le Canada exporte beaucoup vers les États-Unis : il est frappé durement. En 1930, les deux pays haussent leurs droits de douane, et ce protectionnisme aggrave la crise. En 1933, plus du quart des travailleurs sont au **chômage**. Les salaires baissent, des familles sont expulsées de leur logement, on fait la file pour une soupe. On se marie plus tard et on a moins d'enfants.
 
 fig: 1206 | Une soupe populaire à Montréal, en 1931.
 
 ### c | Colonisation
-L'Église et l'État proposent le retour à la terre. Les plans **Gordon** (1932) et **Vautrin** (1934) installent des milliers de familles de chômeurs en **Abitibi**, au Témiscamingue, dans le Bas-Saint-Laurent et en Gaspésie. Plusieurs abandonnent : le climat est dur, les sols sont pauvres et ces citadins ne connaissent pas l'agriculture.
+L'Église et l'État proposent le retour à la terre et relancent la colonisation. Les plans **Gordon** (1932) et **Vautrin** (1934) installent des milliers de familles de chômeurs en **Abitibi**, au Témiscamingue, dans le Bas-Saint-Laurent et en Gaspésie. Plusieurs abandonnent : le climat est dur, les sols sont pauvres et ces citadins ne connaissent pas l'agriculture.
 
 fig: 1202 | Un camp de colons en Abitibi, en 1935.
 
@@ -438,10 +438,10 @@ Pourquoi les plans de colonisation donnent-ils des résultats décevants?
 ## capitalisme | La remise en question du capitalisme | Capitalisme en question
 
 ### a | Keynésianisme
-Selon le [[libéralisme économique|Idée que l'État doit intervenir le moins possible dans l'économie.]], l'économie se corrige toute seule. La crise prouve le contraire. L'économiste britannique **John Maynard Keynes** propose autre chose : en période de crise, l'État doit **dépenser** pour créer des emplois et soutenir la consommation, même s'il fait un déficit. Quand l'économie va bien, il rembourse. Le [[keynésianisme|Théorie selon laquelle l'État doit intervenir dans l'économie, surtout en période de crise.]] prépare le terrain de l'État-providence.
+Selon le libéralisme économique, l'économie se corrige toute seule. La crise prouve le contraire. L'économiste britannique **John Maynard Keynes** propose autre chose : en période de crise, l'État doit **dépenser** pour créer des emplois et soutenir la consommation, même s'il fait un déficit. Quand l'économie va bien, il rembourse. Le keynésianisme prépare le terrain de l'État-providence.
 
 ### b | Idéologies sociopolitiques
-La crise pousse à chercher d'autres modèles.
+La crise pousse à chercher d'autres modèles, comme le communisme ou le corporatisme.
 
 tab: Cinq réponses à la crise
 | Idéologie | Idée centrale | Au Canada |
@@ -451,7 +451,7 @@ tab: Cinq réponses à la crise
 | Corporatisme | Patrons et ouvriers collaborent par métier | Appuyé par le clergé |
 | Créditisme | L'État verse de l'argent aux citoyens | Crédit social, au pouvoir en Alberta en 1935 |
 
-Au Québec, **Maurice Duplessis** profite du mécontentement. Il fonde l'**Union nationale**, qui met fin au règne libéral en **1936**. En 1937, sa **loi du cadenas** permet à la police de fermer tout local soupçonné de servir à la propagande communiste.
+Au Québec, **Maurice Duplessis** profite du mécontentement. Il dénonce le patronage du gouvernement libéral, une pratique qu'il reprendra plus tard. Il fonde l'**Union nationale**, qui met fin au règne libéral en **1936**. En 1937, sa **loi du cadenas** permet à la police de fermer tout local soupçonné de servir à la propagande communiste.
 
 q: choix @a
 Que recommande Keynes en période de crise?
@@ -475,12 +475,12 @@ q: classer @b
 L'Allemagne sort humiliée de 1919 et ruinée par la crise. **Adolf Hitler** arrive au pouvoir en 1933 avec un programme raciste et agressif. L'Italie de Mussolini et le Japon mènent aussi des conquêtes. La Société des Nations est impuissante. Le 1^er^ septembre **1939**, l'Allemagne envahit la Pologne. Le Royaume-Uni et la France lui déclarent la guerre le 3 septembre. Le Canada le fait à son tour, de lui-même, le **10 septembre**.
 
 ### b | Gouvernement de guerre
-Le premier ministre **Mackenzie King** utilise de nouveau la Loi sur les mesures de guerre. Ottawa dirige l'économie : contrôle des prix et des salaires, **rationnement** du sucre, de l'essence et de la viande, obligations de la victoire, propagande. Il interne des opposants, des Italiens et des Allemands, et déplace les Canadiens d'origine japonaise.
+Le premier ministre **Mackenzie King** utilise de nouveau la Loi sur les mesures de guerre. Ottawa met en place une économie de guerre : contrôle des prix et des salaires, **rationnement** du sucre, de l'essence et de la viande, obligations de la victoire, propagande. Il interne des opposants, des Italiens et des Allemands, et déplace les Canadiens d'origine japonaise.
 
 fig: 1188 | Une affiche sur le rationnement (1942).
 
 ### c | Plébiscite sur la conscription
-En 1939, King promet qu'il n'y aura pas de conscription pour servir outre-mer. En 1942, la pression monte. Il demande aux Canadiens, par [[plébiscite|Vote par lequel la population répond à une question. Le gouvernement n'est pas obligé de suivre le résultat.]], de le libérer de sa promesse. Le **27 avril 1942**, le Canada dit oui à environ 64 %, le Québec dit **non à plus de 70 %**. King retarde la décision le plus longtemps possible. Il envoie des conscrits en Europe seulement à la fin de 1944. Au Québec, les opposants fondent le **Bloc populaire**.
+En 1939, King promet qu'il n'y aura pas de conscription pour servir outre-mer. En 1942, la pression monte. Il demande aux Canadiens, par plébiscite, de le libérer de sa promesse. Le **27 avril 1942**, le Canada dit oui à environ 64 %, le Québec dit **non à plus de 70 %**. King retarde la décision le plus longtemps possible. Il envoie des conscrits en Europe seulement à la fin de 1944. Au Québec, les opposants fondent le **Bloc populaire**.
 
 ### d | Effort de guerre des hommes et des femmes
 Plus d'un million de personnes servent dans les forces armées, et plus de 45 000 meurent. Les Canadiens subissent un désastre à **Dieppe** (1942), puis participent au débarquement de **Normandie** (6 juin 1944). Les femmes entrent en grand nombre dans les usines d'armement, et environ 50 000 s'enrôlent dans des corps féminins. L'État ouvre même des garderies pour les ouvrières.

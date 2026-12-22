@@ -38,7 +38,7 @@ def slug(s):
 
 def mots(s):
     s = re.sub(r"[«»“”\"]", " ", normaliser(s).replace("’", "'"))
-    return re.sub(r"\s+", " ", s).strip()
+    return re.sub(r" ([.,;:])", r"\1", re.sub(r"\s+", " ", s)).strip()
 
 
 EXTRAITS = [mots(re.sub(r"\[[^\]]*\]", " ", e.get("excerpt") or "")) for e in BANQUE]
@@ -214,21 +214,24 @@ class Revision(Redacteur):
             h.append(f'<span class="chip{" " + m.group(1) if m.group(1) else ""}">{self.ligne(m.group(2))}</span>')
         return "".join(h)
 
+    def document(self, genre, champs, suite, numero):
+        if genre == "cit":
+            return self.citation(*champs, numero)
+        if genre == "texte":
+            return f'<div class="doc-texte">{numero}<span class="doc-titre">{self.ligne(champs[0])}</span><p>{self.ligne(champs[1])}</p></div>'
+        if genre == "fig":
+            return self.figure(champs[0], champs[1], numero)
+        if genre == "tab":
+            source = f'<p class="source">{self.ligne(champs[1])}</p>' if len(champs) > 1 else ""
+            return self.tableau(champs[0], suite, numero).replace("</table></div>", f"</table>{source}</div>")
+        return self.graphique(champs, numero)
+
     def documents(self, ex):
         docs, h = ex["docs"], []
         for k, (genre, champs, suite) in enumerate(docs, 1):
             numero = f'<span class="doc-num">Document {k}</span> ' if len(docs) > 1 else ""
-            if genre == "cit":
-                h.append(self.citation(*champs, numero))
-            elif genre == "texte":
-                h.append(f'<div class="doc-texte">{numero}<span class="doc-titre">{self.ligne(champs[0])}</span><p>{self.ligne(champs[1])}</p></div>')
-                ex["resume"] = True
-            elif genre == "fig":
-                h.append(self.figure(champs[0], champs[1], numero))
-            elif genre == "tab":
-                h.append(self.tableau(champs[0], suite, numero))
-            else:
-                h.append(self.graphique(champs, numero))
+            h.append(self.document(genre, champs, suite, numero))
+            ex["resume"] |= genre == "texte"
         if not h:
             return ""
         note = '<p class="note-docs">Les textes sans source sont des résumés rédigés pour ce site.</p>\n' if ex["resume"] else ""
@@ -262,6 +265,7 @@ class Revision(Redacteur):
             corps.append("</section>")
         filtres = '<button type="button" data-p="" aria-pressed="true">Toutes</button>' + "".join(
             f'<button type="button" data-p="{n}" aria-pressed="false">{an}</button>' for n, an in ANNEES.items())
+        examens = "".join(f'<li><a href="mini-examen-{n}.html">Chapitre {n}, {an}</a></li>' for n, an in ANNEES.items())
         html = f"""  <div class="entete-periode">
     <div class="contenu">
       <h1>Révision par opérations intellectuelles</h1>
@@ -278,6 +282,8 @@ class Revision(Redacteur):
       <ol class="s-liste">
 {liste}
         <li><a href="#melange" data-melange>Série mélangée</a></li>
+        <li><span class="s-partie">Mini-examens</span>
+        <ol>{examens}</ol></li>
       </ol>
       </nav>
       <button type="button" class="effacer-progres" hidden>Effacer ma progression</button>
