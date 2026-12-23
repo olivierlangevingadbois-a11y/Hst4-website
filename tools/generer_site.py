@@ -6,15 +6,19 @@
 3. révision              (contenu/revision.md, data/cartes.json)
 4. lexique               (contenu/lexique.md)
 5. mini-examens          (contenu/examen-N.md)
-6. navigation et pied de page des pages écrites à la main (tools/gabarit.py)
+6. page Projet           (contenu/projet.md, entre les repères « fiches »)
+7. cartes éclair         (lexique, dates des périodes et concepts du projet)
+8. navigation et pied de page des pages écrites à la main (tools/gabarit.py)
 """
 import os
 import re
 
+import generer_cartes
 import generer_documents
 import generer_examens
 import generer_lexique
 import generer_periodes
+import generer_projet
 import generer_revision
 from gabarit import RACINE, maj_page_fixe
 
@@ -23,6 +27,8 @@ generer_documents.generer()
 revision = generer_revision.generer()
 lexique = generer_lexique.generer()
 generer_examens.generer()
+realites = generer_projet.generer()
+cartes = generer_cartes.generer(realites)
 
 for chemin, actif, dans_pages in [("index.html", "", False), ("404.html", "", False),
                                   ("pages/methode.html", "methode", True),
@@ -44,5 +50,8 @@ if k != 1:
 s, k = re.subn(r'(<p data-lexique>).*?(</p>)', rf'\g<1>{lexique["mots"]} mots du cours avec une définition courte. Cache les définitions pour te tester.\2', s, flags=re.S)
 if k != 1:
     raise SystemExit("index.html : description du lexique introuvable")
+s, k = re.subn(r'(<p data-cartes>).*?(</p>)', rf'\g<1>{cartes["cartes"]} cartes : les mots et les dates du cours, et les concepts du projet. Celles que tu rates reviennent plus vite.\2', s, flags=re.S)
+if k != 1:
+    raise SystemExit("index.html : description des cartes introuvable")
 open(accueil, "w", encoding="utf-8").write(s)
 print("navigation et pied de page à jour")

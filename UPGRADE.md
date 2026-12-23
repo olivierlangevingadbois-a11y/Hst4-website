@@ -82,13 +82,18 @@
   les 166 mots de la liste de l'enseignant, cliquables dans le cours et réunies sur une
   page avec recherche. Un mini-examen original par chapitre : 8 documents, 10 questions,
   30 points, l'opération suggérée à chaque question et la correction à la fin.
+- [x] **Étape 16 : page Projet et cartes éclair** (`contenu/projet.md`,
+  `tools/generer_projet.py`, `tools/generer_cartes.py`, `js/cartes.js`, `js/projet.js`) :
+  chaque réalité a ses questions de recherche, ses dates et huit concepts définis, que
+  l'élève classe dans une branche et copie dans le cahier d'équipe. 357 cartes éclair
+  (mots, dates, concepts du projet) avec répétition espacée. Page Projet corrigée pour
+  le téléphone.
 
 ## Idées pour la suite
 
 Rien n'est commencé. À choisir avant de commencer.
 
-- **Étudier** : cartes éclair à partir des définitions et des dates, qui reviennent
-  selon les erreurs; plan d'étude avant l'examen de fin d'année; examen blanc
+- **Étudier** : plan d'étude avant l'examen de fin d'année; examen blanc
   chronométré sur les quatre périodes (les mini-examens portent sur un seul chapitre).
 - **Enseigner** : bilan que l'élève copie dans Teams; lien direct vers un exercice;
   mode projection pour la classe. Les corrigés restent hors du dépôt.

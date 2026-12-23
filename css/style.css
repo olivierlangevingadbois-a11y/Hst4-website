@@ -130,7 +130,7 @@ h1, h2, h3, h4 {
   text-wrap: balance;
 }
 
-sup { font-size: 0.7em; line-height: 0; }
+sup, sub { font-size: 0.7em; line-height: 0; }
 
 .contenu {
   max-width: var(--largeur);
@@ -149,6 +149,7 @@ sup { font-size: 0.7em; line-height: 0; }
   padding: 0.7rem 1.2rem;
 }
 .evitement:focus { left: 0; }
+.hors-ecran { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 :focus-visible {
   outline: 3px solid var(--ocre);
@@ -656,6 +657,69 @@ sup { font-size: 0.7em; line-height: 0; }
 .entree.cachee .definition, .entree.cachee dd a { display: none; }
 
 
+/* ---------- Cartes éclair ---------- */
+.page-cartes { padding-block: 1.6rem 3rem; }
+.sans-js .avec-js, .page-cartes [hidden] { display: none !important; }
+.reglages { margin-bottom: 1.8rem; }
+.reglages .filtres { margin-bottom: 0.6rem; }
+.reglages .filtres-titre { flex: 0 0 9.5rem; }
+.paquet { border-top: 1px solid var(--filet); padding: 1.1rem 0 1.2rem; scroll-margin-top: calc(var(--haut-frise) + 1rem); }
+.paquet:target { background: var(--ocre-pale); box-shadow: 0 0 0 0.8rem var(--ocre-pale); border-color: transparent; border-radius: 1px; }
+.paquet-tete { display: flex; justify-content: space-between; align-items: center; gap: 0.8rem 2rem; }
+.paquet h2 { font-size: 1.6rem; }
+.paquet .quand { font-weight: 500; color: var(--ardoise); white-space: nowrap; }
+.paquet-etat { margin-top: 0.15rem; }
+.paquet.a-revoir .paquet-etat { font-weight: 700; }
+.paquet .commencer { flex: none; }
+.paquet .commencer:disabled { background: #8fa3b1; cursor: default; }
+.paquet details { margin-top: 0.5rem; }
+.paquet summary, .aide-cartes summary { cursor: pointer; color: var(--bleu); text-decoration: underline; text-underline-offset: 0.18em; text-decoration-thickness: 1px; width: fit-content; }
+.paquet details p, .aide-cartes p { margin-top: 0.7rem; max-width: 43rem; }
+.aide-cartes { border-top: 1px solid var(--filet); padding-top: 1.2rem; }
+.liste-cartes { list-style: none; padding: 0; margin-top: 0.8rem; }
+.liste-cartes li { display: grid; grid-template-columns: 15rem minmax(0, 40rem); gap: 0 2rem; padding: 0.5rem 0; border-top: 1px solid var(--filet); }
+.liste-cartes .recto { font-weight: 700; color: var(--nuit); overflow-wrap: break-word; min-width: 0; }
+
+.seance { max-width: 44rem; margin-inline: auto; scroll-margin-top: calc(var(--haut-frise) + 1rem); }
+.seance-tete { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.seance-ou { font-family: var(--titre); font-weight: 600; font-size: 1.25rem; line-height: 1.2; color: var(--nuit); }
+.lien-bouton { background: none; border: 0; padding: 0.3rem 0; color: var(--bleu); text-decoration: underline; }
+.seance progress { display: block; width: 100%; height: 6px; margin: 0.5rem 0 1rem; appearance: none; border: 0; background: var(--filet); border-radius: 3px; overflow: hidden; }
+.seance progress::-webkit-progress-bar { background: var(--filet); }
+.seance progress::-webkit-progress-value { background: var(--ocre); }
+.seance progress::-moz-progress-bar { background: var(--ocre); }
+.carte-eclair { background: #fff; border: 2px solid var(--nuit); border-radius: var(--rayon); min-height: 19rem; padding: 1.3rem clamp(1.1rem, 4vw, 2.2rem) 1.6rem; display: flex; flex-direction: column; }
+.carte-genre { color: var(--ardoise); font-size: 0.97rem; }
+.carte-question { font-family: var(--titre); font-weight: 600; font-size: clamp(1.9rem, 5vw, 2.7rem); line-height: 1.1; color: var(--nuit); margin-top: auto; padding-top: 1rem; overflow-wrap: break-word; text-wrap: balance; }
+.carte-question.longue { font-family: var(--texte); font-weight: 400; font-size: 1.25rem; line-height: 1.5; color: var(--encre); text-wrap: wrap; }
+.carte-consigne { margin-top: 0.4rem; margin-bottom: auto; color: var(--ardoise); }
+.carte-reponse { border-top: 2px solid var(--ocre); margin-top: 1.2rem; padding-top: 1rem; animation: retourner 0.22s ease-out; }
+.carte-reponse:focus { outline: none; }
+.carte-verso { font-size: 1.2rem; line-height: 1.5; }
+.carte-verso.court { font-family: var(--titre); font-weight: 700; font-size: 2.2rem; line-height: 1.1; color: var(--nuit); }
+.carte-cours { margin-top: 0.5rem; font-size: 0.97rem; }
+@keyframes retourner { from { opacity: 0; transform: translateY(0.6rem); } }
+.carte-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1rem; }
+.seance > .carte-actions .btn { flex: 1 1 9rem; text-align: center; }
+.carte-touches { margin-top: 0.9rem; color: var(--ardoise); font-size: 0.95rem; }
+@media (hover: none) { .carte-touches { display: none; } }
+.bilan-cartes h2 { font-size: clamp(1.7rem, 4vw, 2.2rem); }
+.bilan-cartes h2:focus { outline: none; }
+.bilan-cartes > p { margin-top: 0.6rem; }
+.ratees { margin-top: 0.6rem; border-bottom: 1px solid var(--filet); }
+.ratees > div { padding: 0.7rem 0; border-top: 1px solid var(--filet); }
+.ratees dt { font-family: var(--titre); font-weight: 600; font-size: 1.25rem; line-height: 1.2; color: var(--nuit); }
+.ratees dd { margin: 0; }
+.ratees dd a { white-space: nowrap; font-size: 0.95rem; }
+@media (max-width: 640px) {
+  .paquet-tete { flex-direction: column; align-items: flex-start; }
+  .reglages .filtres-titre { flex: 1 0 100%; }
+  .reglages .filtres { margin-bottom: 0.9rem; }
+  .reglages .filtres button { padding: 0.45rem 0.65rem; }
+  .liste-cartes li { grid-template-columns: minmax(0, 1fr); }
+  .carte-eclair { min-height: 17rem; }
+}
+
 .savoirs { columns: 2; column-gap: 2rem; margin-top: 1.2rem; font-size: 1rem; line-height: 1.4; }
 .savoirs fieldset { border: 0; padding: 0; break-inside: avoid; margin-bottom: 1.3rem; min-width: 0; }
 .savoirs legend { font-family: var(--titre); font-weight: 600; font-size: 1.2rem; line-height: 1.2; padding: 0 0 0.25rem; }
@@ -1132,4 +1196,11 @@ thead td { border-bottom: 2px solid var(--nuit); }
   .entree { break-inside: avoid; padding: 0.25rem 0; grid-template-columns: 4.6cm 1fr; }
   .entree dt { font-size: 11pt; }
   .entree.cachee { min-height: 1.6cm; }
+  .reglages, .paquet-tous, .aide-cartes, .paquet summary, .paquet details .avec-js, .seance { display: none !important; }
+  .imprime-paquet .paquet:not(.a-imprimer), .imprime-paquet .entete-periode { display: none; }
+  .imprime-paquet .paquet { border: 0; padding: 0; }
+  .imprime-paquet .paquet-etat { display: none; }
+  .imprime-paquet .liste-cartes li { grid-template-columns: 1fr 1fr; gap: 0; padding: 0; border: 1px dashed #777; margin-top: -1px; break-inside: avoid; min-height: 2.4cm; }
+  .imprime-paquet .liste-cartes span { display: block; align-content: center; padding: 0.3cm 0.5cm; }
+  .imprime-paquet .liste-cartes .recto { font-family: var(--titre); font-size: 15pt; line-height: 1.15; border-right: 1px solid #ccc; }
 }

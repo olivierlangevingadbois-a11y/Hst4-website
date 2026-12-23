@@ -24,6 +24,7 @@ def generer():
     <div class="contenu">
       <h1>Lexique</h1>
       <p class="accroche">Les {total} mots à maîtriser, chapitre par chapitre. Chaque définition renvoie au passage du cours qui l’explique.</p>
+      <p class="entete-actions"><a class="btn" href="cartes.html">Réviser avec les cartes éclair</a></p>
     </div>
   </div>
 

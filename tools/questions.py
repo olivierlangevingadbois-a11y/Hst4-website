@@ -97,6 +97,7 @@ class Redacteur:
         s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
         s = re.sub(r"\*(.+?)\*", r"<em>\1</em>", s)
         s = re.sub(r"\^(.+?)\^", r"<sup>\1</sup>", s)
+        s = re.sub(r"~(.+?)~", r"<sub>\1</sub>", s)
         s = re.sub(r"« ", "«\u00a0", s)
         s = re.sub(r" ([»:%$])", "\u00a0\\1", s)
         s = re.sub(r"(\d) (\d{3})\b", "\\1\u00a0\\2", s)
