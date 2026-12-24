@@ -7,15 +7,18 @@ Site **statique** : HTML, CSS et JavaScript, sans dépendance externe.
 
 Le texte des quatre pages de période se trouve dans `contenu/periode-1.md` à
 `periode-4.md`, les exercices de la page Révision dans `contenu/revision.md`, les
-mini-examens dans `contenu/examen-1.md` à `examen-4.md` et les définitions dans
-`contenu/lexique.md`. Après une modification :
+mini-examens dans `contenu/examen-1.md` à `examen-4.md`, les définitions dans
+`contenu/lexique.md` et les fiches du projet dans `contenu/projet.md`. Après une
+modification :
 
 ```bash
 python3 tools/generer_site.py
 ```
 
 Ne modifie pas à la main `pages/periode-*.html`, `mini-examen-*.html`, `revision.html`,
-`lexique.html` ni `documents*.html` : elles sont réécrites à chaque fois.
+`lexique.html`, `cartes.html` ni `documents*.html` : elles sont réécrites à chaque fois.
+Dans `projet.html`, seules les 12 fiches sont réécrites, entre `fiches:debut` et
+`fiches:fin`.
 
 | Dans le fichier | Résultat |
 |---|---|
@@ -45,6 +48,15 @@ Mot | Définition | formes à reconnaître dans le texte (facultatif) | passage 
 Le mot devient cliquable la première fois qu'il apparaît dans le chapitre, et il s'ajoute
 à la page Lexique. Un `+` au début indique un mot qui ne vient pas de la liste de base.
 Le script s'arrête si un mot est absent du passage indiqué.
+
+## Cartes éclair
+
+`pages/cartes.html` n'a pas de contenu à elle : les cartes viennent du lexique, des
+lignes `date:` des périodes et des concepts du projet. Corrige le texte à la source,
+puis relance le script. Une carte ratée revient dans la même série, puis le lendemain;
+une carte sue revient après 2, 4, 8 et 16 jours (`DELAIS`, en haut de `js/cartes.js`).
+
+Lien direct vers un paquet : `cartes.html#chapitre-2` ou `cartes.html#projet`.
 
 ## Modifier un mini-examen
 
@@ -87,19 +99,19 @@ un atelier oublie une période ou si une réponse modèle ne suit pas sa propre 
 ## Structure
 
 ```
-contenu/       matière, lexique, mini-examens et exercices de révision (à modifier ici)
+contenu/       matière, lexique, mini-examens, révision et fiches du projet (à modifier ici)
 data/          programme.json (connaissances), repertoire_images.json (435 documents), cartes.json
 tools/         generer_site.py lance tout; gabarit.py contient la navigation et le pied de page
-pages/         pages du site; methode et projet sont écrites à la main
+pages/         pages du site; methode est écrite à la main, projet aussi, sauf ses 12 fiches
 css/ js/       style.css, projet.css; questions.js (tous les types de questions), lecture.js
                (pages de période), examen.js (mini-examens), revision.js (ateliers), lexique.js,
-               main.js, projet.js
+               cartes.js, main.js, projet.js
 polices/       Barlow Condensed et Atkinson Hyperlegible Next (licence OFL)
 gabarits/      cahier-equipe.pptx
 ```
 
-La progression des élèves et leurs réponses aux mini-examens sont gardées dans leur
-navigateur (`localStorage`). Les brouillons de la page Révision disparaissent à la
+La progression des élèves, leurs cartes éclair, leurs concepts du projet et leurs réponses
+aux mini-examens sont gardés dans leur navigateur (`localStorage`). Les brouillons de la page Révision disparaissent à la
 fermeture de l'onglet (`sessionStorage`). Rien n'est
 envoyé ailleurs.
 
@@ -122,6 +134,11 @@ Les cartes viennent de Natural Earth (domaine public).
 
 La page `pages/projet.html` guide les élèves pendant 4 périodes. Leur travail se fait
 dans `gabarits/cahier-equipe.pptx`, qu'ils gardent dans leur OneDrive.
+
+Les 12 fiches (questions de recherche, dates, huit concepts définis, sources) sont dans
+`contenu/projet.md`. Un concept reprend la définition du lexique (`* déficit = Mot du
+lexique`) ou a la sienne (`* déficit | Définition | passage du cours`). Le format complet
+est décrit au début de `tools/generer_projet.py`.
 
 Deux boutons sont cachés tant que leur lien est vide. Pour les activer, colle les
 adresses en haut de `js/projet.js`, dans `LIENS_PROJET` :

@@ -75,6 +75,7 @@ def pied(dans_pages=True):
           <li><a href="{pages}methode.html">Méthode et opérations intellectuelles</a></li>
           <li><a href="{pages}revision.html">Révision</a></li>
           <li><a href="{pages}lexique.html">Lexique</a></li>
+          <li><a href="{pages}cartes.html">Cartes éclair</a></li>
           <li><a href="{pages}projet.html">Projet : cahier d'étude</a></li>
         </ul>
       </nav>

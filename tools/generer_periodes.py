@@ -241,11 +241,12 @@ class Page(Redacteur):
         <ol class="ligne-temps">
 {dates}
         </ol>
+        <p class="suite"><a class="btn" href="cartes.html#chapitre-{n}">Mémoriser les mots et les dates</a> <span>avec les cartes éclair de ce chapitre</span></p>
       </section>
 
       <section id="lexique">
         <h2 class="partie">Lexique de la période</h2>
-        <p>Pour te tester, ouvre la <a href="lexique.html#chapitre-{n}">page Lexique</a> et cache les définitions.</p>
+        <p>Pour te tester, prends les <a href="cartes.html#chapitre-{n}">cartes éclair</a>, ou cache les définitions dans la <a href="lexique.html#chapitre-{n}">page Lexique</a>.</p>
         <details class="lexique"><summary>Afficher les {len(self.mots)} définitions</summary>
         <dl>
 {lexique}

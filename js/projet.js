@@ -1,5 +1,6 @@
 /* ===================================================================
-   Page « Projet » : onglets, axe, atelier de réseau, références APA
+   Page « Projet » : onglets, axe, choix des concepts, atelier de réseau,
+   références APA
    Rien n'est envoyé : tout reste dans le navigateur de l'élève.
    =================================================================== */
 
@@ -46,8 +47,12 @@ document.addEventListener("DOMContentLoaded", function () {
     const active = etape || etapes[0];
     etapes.forEach(function (s) { s.classList.toggle("active", s === active); });
     onglets.forEach(function (a) {
-      if (a.getAttribute("href") === "#" + active.id) a.setAttribute("aria-current", "step");
-      else a.removeAttribute("aria-current");
+      const ici = a.getAttribute("href") === "#" + active.id;
+      if (!ici) { a.removeAttribute("aria-current"); return; }
+      a.setAttribute("aria-current", "step");
+      // sur un téléphone, l'onglet actif doit rester visible
+      const barre = a.parentNode;
+      barre.scrollLeft = a.offsetLeft - (barre.clientWidth - a.offsetWidth) / 2;
     });
     if (active.id === "periode-1") dessiner();
     if (/^realite-\d+$/.test(id)) choisirRealite(id.split("-")[1]);
@@ -76,7 +81,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
     const faits = curseurs.filter(function (r) { return etat["axe-" + r.dataset.axe] !== undefined; });
     $(".retour-axe").textContent = faits.length === curseurs.length
-      ? "Compare avec ton voisin. Si vos réponses diffèrent, c'est normal : tout dépend du groupe auquel vous pensez. C'est ça, la perspective."
+      ? "Compare avec ton voisin. Si vos réponses diffèrent, c’est normal : tout dépend du groupe auquel vous pensez. C’est ça, la perspective."
       : "";
   }
   curseurs.forEach(function (r) {
@@ -98,8 +103,97 @@ document.addEventListener("DOMContentLoaded", function () {
   choix.addEventListener("change", function () { choisirRealite(choix.value); });
   choisirRealite(etat.realite);
 
+  // --- Copier du texte; si le navigateur refuse, on le sélectionne ---
+  async function copier(noeud, texte, statut) {
+    try {
+      if (window.ClipboardItem && navigator.clipboard.write) {
+        await navigator.clipboard.write([new ClipboardItem({
+          "text/html": new Blob([noeud.innerHTML], { type: "text/html" }),
+          "text/plain": new Blob([texte], { type: "text/plain" }),
+        })]);
+      } else {
+        await navigator.clipboard.writeText(texte);
+      }
+      statut.textContent = "Copié.";
+    } catch (e) {
+      const plage = document.createRange();
+      plage.selectNodeContents(noeud);
+      const sel = getSelection();
+      sel.removeAllRanges();
+      sel.addRange(plage);
+      statut.textContent = "Texte sélectionné : fais Ctrl+C.";
+    }
+  }
+
+  // --- Concepts gardés : une branche par concept ---
+  const BRANCHES = { causes: "Causes", consequences: "Conséquences", perspectives: "Perspectives" };
+  const MINIMUM = 5;
+  if (!etat.concepts || typeof etat.concepts !== "object") etat.concepts = {};
+  function element(nom, classe, texte) {
+    const n = document.createElement(nom);
+    if (classe) n.className = classe;
+    if (texte) n.textContent = texte;
+    return n;
+  }
+  $$(".fiche").forEach(function (fiche) {
+    const numero = fiche.id.split("-")[1];
+    const gardes = function () { return etat.concepts[numero] || {}; };
+    const lignes = $$("[data-concept]", fiche);
+    const panneau = $(".mes-concepts", fiche);
+    const compte = element("p", "compte-concepts");
+    compte.setAttribute("role", "status");
+    const resume = element("div", "resume-concepts");
+    const actions = element("p", "boutons");
+    const bouton = element("button", "btn-petit", "Copier ma liste");
+    bouton.type = "button";
+    const statut = element("span", "copie-ok");
+    statut.setAttribute("role", "status");
+    actions.append(bouton, statut);
+    panneau.append(element("h4", "", "Mes concepts"), compte, resume, actions,
+      element("p", "note-site", "Colle ta liste dans le cahier d’équipe, puis explique chaque concept dans tes mots."));
+
+    function maj() {
+      const g = gardes();
+      lignes.forEach(function (li) {
+        const branche = g[li.dataset.concept];
+        li.classList.toggle("garde", !!branche);
+        $$("button", li).forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.branche === branche)); });
+      });
+      const total = lignes.filter(function (li) { return g[li.dataset.concept]; }).length;
+      panneau.hidden = !total;
+      compte.textContent = total < MINIMUM
+        ? total + (total > 1 ? " concepts gardés." : " concept gardé.") + " Il t’en faut au moins " + MINIMUM + "."
+        : total + " concepts gardés. Ajoute maintenant les tiens dans le cahier.";
+      resume.textContent = "";
+      Object.keys(BRANCHES).forEach(function (cle) {
+        const noms = lignes.filter(function (li) { return g[li.dataset.concept] === cle; })
+          .map(function (li) { return $("strong", li).textContent; });
+        const p = element("p");
+        p.append(element("strong", "", BRANCHES[cle] + "\u00a0:"), " " + (noms.join(", ") || "rien pour l’instant"));
+        resume.appendChild(p);
+      });
+      statut.textContent = "";
+    }
+    lignes.forEach(function (li) {
+      li.addEventListener("click", function (e) {
+        const b = e.target.closest("button[data-branche]");
+        if (!b) return;
+        const g = Object.assign({}, gardes());
+        if (g[li.dataset.concept] === b.dataset.branche) delete g[li.dataset.concept];
+        else g[li.dataset.concept] = b.dataset.branche;
+        etat.concepts[numero] = g;
+        garder();
+        maj();
+      });
+    });
+    bouton.addEventListener("click", function () {
+      copier(resume, $$("p", resume).map(function (p) { return p.textContent; }).join("\n"), statut);
+    });
+    maj();
+  });
+
   // --- Atelier : boîtes à déplacer et flèches avec un verbe ---
-  const NOMS = ["René Lévesque", "« Maîtres chez nous » (1962)", "Nationalisation de l'électricité (1963)", "Compagnies privées", "Hydro-Québec", "Cadres et ingénieurs francophones"]
+  const NOMS = ["René Lévesque", "« Maîtres chez nous » (1962)", "Nationalisation de l’électricité (1963)", "Compagnies privées", "Hydro-Québec", "Cadres et ingénieurs francophones"]
     .map(function (n) { return n.replace("« ", "«\u00a0").replace(" »", "\u00a0»"); });
   const DEPART = window.matchMedia("(max-width: 720px)").matches
     ? [[25, 14], [25, 48], [75, 14], [75, 82], [75, 48], [25, 82]]
@@ -210,9 +304,9 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!verbe) { msg.textContent = "Écris un verbe."; return; }
     if (de === vers) { msg.textContent = "Choisis deux concepts différents."; return; }
     const meme = etat.fleches.find(function (f) { return (f.de === de && f.vers === vers) || (f.de === vers && f.vers === de); });
-    if (meme) { msg.textContent = "Ces deux concepts sont déjà reliés. Retire d'abord l'autre flèche."; return; }
+    if (meme) { msg.textContent = "Ces deux concepts sont déjà reliés. Retire d’abord l’autre flèche."; return; }
     msg.textContent = /^(est |sont )?li[ée]e?s? /i.test(verbe + " ")
-      ? "Ajouté, mais « est lié à » est un lien faible. Dis plutôt comment l'un agit sur l'autre."
+      ? "Ajouté, mais « est lié à » est un lien faible. Dis plutôt comment l’un agit sur l’autre."
       : "";
     etat.fleches.push({ de: de, verbe: verbe, vers: vers });
     form.elements.verbe.value = "";
@@ -237,7 +331,7 @@ document.addEventListener("DOMContentLoaded", function () {
     journal: ["auteur", "date", "titre", "lieu", "page"],
     loi: ["titre", "lieu"],
   };
-  const LIEU = { article: "Nom du site", encyclopedie: "Nom de l'encyclopédie", rapport: "Éditeur (s'il est différent de l'auteur)", film: "Producteur", journal: "Nom du journal", loi: "Recueil et chapitre (ex. : RLRQ, c. E-12.001)" };
+  const LIEU = { article: "Nom du site", encyclopedie: "Nom de l’encyclopédie", rapport: "Éditeur (s’il est différent de l’auteur)", film: "Producteur", journal: "Nom du journal", loi: "Recueil et chapitre (ex. : RLRQ, c. E-12.001)" };
   const finir = function (s) { return /[.?!]$/.test(s) ? s : s + "."; };
   function majApa() {
     const t = apa.elements.type.value;
@@ -283,33 +377,16 @@ document.addEventListener("DOMContentLoaded", function () {
     $(".apa-texte").textContent = "Dans le réseau et dans le texte : " + (t === "loi" ? "(" + titre + ")" : "(" + (nom || titre) + ", " + an + ")");
     const tout = (v.auteur + " " + v.lieu + " " + v.url).toLowerCase();
     $(".apa-note").textContent = /chatgpt|copilot|gemini|claude\.ai|openai|perplexity/.test(tout)
-      ? "Un robot conversationnel n'est pas une source. Trouve la vraie source, et déclare l'outil sous la bibliographie."
-      : /wikip/.test(tout) ? "Wikipédia aide à démarrer. Descends au bas de l'article et cite plutôt une de ses sources." : "";
+      ? "Un robot conversationnel n’est pas une source. Trouve la vraie source, et déclare l’outil sous la bibliographie."
+      : /wikip/.test(tout) ? "Wikipédia aide à démarrer. Descends au bas de l’article et cite plutôt une de ses sources." : "";
     $(".apa-ok").textContent = "";
   }
   apa.addEventListener("input", majApa);
   apa.addEventListener("submit", function (e) { e.preventDefault(); });
   majApa();
-  $(".apa-copier").addEventListener("click", async function () {
-    const s = $(".apa-sortie"), ok = $(".apa-ok");
-    try {
-      if (window.ClipboardItem && navigator.clipboard.write) {
-        await navigator.clipboard.write([new ClipboardItem({
-          "text/html": new Blob([s.innerHTML], { type: "text/html" }),
-          "text/plain": new Blob([s.textContent.trim()], { type: "text/plain" }),
-        })]);
-      } else {
-        await navigator.clipboard.writeText(s.textContent.trim());
-      }
-      ok.textContent = "Copié.";
-    } catch (e) {
-      const r = document.createRange();
-      r.selectNodeContents(s);
-      const sel = getSelection();
-      sel.removeAllRanges();
-      sel.addRange(r);
-      ok.textContent = "Référence sélectionnée : fais Ctrl+C.";
-    }
+  $(".apa-copier").addEventListener("click", function () {
+    const sortie = $(".apa-sortie");
+    copier(sortie, sortie.textContent.trim(), $(".apa-ok"));
   });
 
   montrer(location.hash.slice(1), false);

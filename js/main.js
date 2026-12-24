@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // --- Impression : déplier les réponses modèles, puis restaurer ---
   window.addEventListener("beforeprint", function () {
-    document.querySelectorAll("details:not([open])").forEach(function (d) {
+    document.querySelectorAll("details:not([open]):not([data-sans-impression])").forEach(function (d) {
       d.dataset.refermer = "1";
       d.open = true;
     });
