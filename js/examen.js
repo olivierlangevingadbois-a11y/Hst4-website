@@ -1,5 +1,5 @@
 /* ===================================================================
-   Mini-examens : rien n'est corrigé avant la fin.
+   Mini-examens et examen blanc : rien n'est corrigé avant la fin.
    Les questions fermées sont corrigées par la page; l'élève s'accorde
    lui-même les points de ses réponses écrites, critère par critère.
    Tout reste dans le navigateur (localStorage) : rien n'est envoyé.
@@ -356,7 +356,7 @@
   const numeros = {};
   main.querySelectorAll(".numeros a").forEach(function (a) { numeros[a.getAttribute("href").slice(1)] = a; });
   const questions = Array.from(main.querySelectorAll(".q-exam")).map(function (section) {
-    const q = { id: section.id, num: section.dataset.num, oi: section.dataset.oi, max: Number(section.dataset.points), e: section };
+    const q = { id: section.id, num: section.dataset.num, oi: section.dataset.oi, periode: section.dataset.periode, max: Number(section.dataset.points), e: section };
     q.moteur = moteurs[section.dataset.type](section, function () {
       m.rep[q.id] = q.moteur.lire();
       avancer();
@@ -370,6 +370,7 @@
   const terminer = main.querySelector(".terminer");
   const bilan = document.getElementById("bilan");
   const nav = main.querySelector(".numeros");
+  const chrono = preparerChrono();
   fin.hidden = false;
 
   function liens(liste) {
@@ -411,6 +412,7 @@
       return;
     }
     m.fini = true;
+    if (chrono) chrono.arreter();
     corriger();
     bilan.focus({ preventScroll: true });
     bilan.scrollIntoView({ block: "start", behavior: "instant" });
@@ -462,35 +464,24 @@
       if (m.meilleur !== null && m.meilleur !== undefined) bilan.appendChild(el("p", "", "Ton meilleur résultat jusqu’ici : " + nombre(m.meilleur) + " sur " + total + "."));
     }
 
-    const table = el("table");
-    const corps = el("tbody");
-    table.appendChild(el("caption", "", "Résultat par opération"));
-    Object.keys(main.dataset).filter(function (k) { return /^oi-?\d$/.test(k); }).sort().forEach(function (k) {
+    if (chrono) bilan.appendChild(el("p", "", chrono.bilan()));
+
+    const cles = Object.keys(main.dataset).sort();
+    const periodes = cles.filter(function (k) { return /^periode-?\d$/.test(k); }).map(function (k) {
       const num = k.slice(-1);
-      const siennes = questions.filter(function (q) { return q.oi === num; });
-      const max = siennes.reduce(function (s, q) { return s + q.max; }, 0);
-      const manque = siennes.some(function (q) { return obtenus[q.id] === null; });
-      const pts = siennes.reduce(function (s, q) { return s + (obtenus[q.id] || 0); }, 0);
-      const tr = el("tr");
-      const th = el("th", "", main.dataset[k]);
-      th.scope = "row";
-      tr.appendChild(th);
-      tr.appendChild(el("td", "note", manque ? "à évaluer" : nombre(pts) + " / " + max));
-      const td = el("td");
-      if (!manque && pts < 0.6 * max) {
-        const a = el("a", "", "Pratiquer");
-        a.href = "revision.html#oi-" + num;
-        a.setAttribute("aria-label", "Pratiquer : " + main.dataset[k]);
-        td.appendChild(a);
-      }
-      tr.appendChild(td);
-      corps.appendChild(tr);
+      return { nom: main.dataset[k], siennes: function (q) { return q.periode === num; }, verbe: "Revoir", lien: "periode-" + num + ".html" };
     });
-    table.appendChild(corps);
-    bilan.appendChild(table);
+    if (periodes.length) {
+      periodes.push({ nom: "Plusieurs périodes à la fois", siennes: function (q) { return q.periode === "0"; } });
+      bilan.appendChild(tableau("Résultat par période", periodes));
+    }
+    bilan.appendChild(tableau("Résultat par opération", cles.filter(function (k) { return /^oi-?\d$/.test(k); }).map(function (k) {
+      const num = k.slice(-1);
+      return { nom: main.dataset[k], siennes: function (q) { return q.oi === num; }, verbe: "Pratiquer", lien: "revision.html#oi-" + num };
+    })));
 
     const barre = el("div", "actions");
-    const b = el("button", "btn-petit clair", "Recommencer le mini-examen");
+    const b = el("button", "btn-petit clair", "Recommencer " + main.dataset.nom);
     b.type = "button";
     b.addEventListener("click", function () {
       const scores = [m.score, m.meilleur].filter(function (x) { return x !== null && x !== undefined; });
@@ -501,10 +492,154 @@
       location.reload();
     });
     barre.appendChild(b);
-    const cours = el("a", "", "Revoir le chapitre");
-    cours.href = "periode-" + n + ".html";
+    const cours = el("a", "", main.dataset.suiteNom);
+    cours.href = main.dataset.suite;
     barre.appendChild(cours);
     bilan.appendChild(barre);
+  }
+
+  /* Une ligne par opération ou par période, avec un lien quand le résultat est sous 60 % */
+  function tableau(titre, lignes) {
+    const table = el("table");
+    const corps = el("tbody");
+    table.appendChild(el("caption", "", titre));
+    lignes.forEach(function (l) {
+      const siennes = questions.filter(l.siennes);
+      const max = siennes.reduce(function (s, q) { return s + q.max; }, 0);
+      const manque = siennes.some(function (q) { return obtenus[q.id] === null; });
+      const pts = siennes.reduce(function (s, q) { return s + (obtenus[q.id] || 0); }, 0);
+      const tr = el("tr");
+      const th = el("th", "", l.nom);
+      th.scope = "row";
+      tr.appendChild(th);
+      tr.appendChild(el("td", "note", manque ? "à évaluer" : nombre(pts) + " / " + max));
+      const td = el("td");
+      if (l.lien && !manque && pts < 0.6 * max) {
+        const a = el("a", "", l.verbe);
+        a.href = l.lien;
+        a.setAttribute("aria-label", l.verbe + " : " + l.nom);
+        td.appendChild(a);
+      }
+      tr.appendChild(td);
+      corps.appendChild(tr);
+    });
+    table.appendChild(corps);
+    return table;
+  }
+
+  // ---------- Chronomètre (examen blanc) ----------
+  function preparerChrono() {
+    const zone = main.querySelector(".chrono");
+    if (!zone) return null;
+    const choix = main.querySelector(".choix-temps");
+    const nom = zone.querySelector(".chrono-nom");
+    const temps = zone.querySelector(".chrono-temps");
+    const pause = zone.querySelector("button");
+    const avis = main.querySelector(".chrono-avis");
+    let dernier = 0;
+    let horloge = null;
+    let finAvis = Infinity;
+
+    function duree(secondes) {
+      const min = Math.floor(secondes / 60);
+      if (min < 60) return min + " min";
+      return Math.floor(min / 60) + " h" + (min % 60 ? " " + String(min % 60).padStart(2, "0") : "");
+    }
+    function restant() { return m.chrono.total - m.chrono.ecoule; }
+    function afficher() {
+      const r = restant();
+      nom.textContent = m.chrono.pause ? "En pause" : r > 0 ? "Temps restant" : r > -60 ? "Temps écoulé" : "Temps dépassé";
+      temps.textContent = r > 0 ? (r < 60 ? "moins d’une minute" : duree(Math.ceil(r / 60) * 60)) : r > -60 ? "" : duree(-r);
+      zone.dataset.etat = r <= 0 ? "fini" : r <= 600 ? "bientot" : "";
+      pause.textContent = m.chrono.pause ? "Reprendre" : "Pause";
+    }
+    // Un avis reste 30 secondes à l'écran, pour ne pas cacher les questions
+    function annoncer(texte) {
+      avis.textContent = texte;
+      finAvis = texte ? m.chrono.ecoule + 30 : Infinity;
+    }
+    function avertir(avant, apres) {
+      [[1800, "Il te reste 30 minutes."], [600, "Il te reste 10 minutes."],
+        [0, "Le temps est écoulé. Termine ta réponse, puis va corriger ton examen."]].forEach(function (a) {
+        if (avant > a[0] && apres <= a[0]) annoncer(a[1]);
+      });
+    }
+    function battre() {
+      const maintenant = Date.now();
+      const passe = (maintenant - dernier) / 1000;
+      dernier = maintenant;
+      // Un grand trou veut dire que l'appareil était en veille : ce temps ne compte pas
+      if (passe < 0 || passe > 150) return;
+      const avant = restant();
+      m.chrono.ecoule += passe;
+      if (m.chrono.ecoule > finAvis) annoncer("");
+      avertir(avant, restant());
+      afficher();
+      enregistrer();
+    }
+    function lancer() {
+      dernier = Date.now();
+      clearInterval(horloge);
+      horloge = setInterval(battre, 1000);
+    }
+    function geler() {
+      if (horloge === null) return;
+      battre();
+      clearInterval(horloge);
+      horloge = null;
+    }
+    function montrer() {
+      choix.hidden = true;
+      zone.hidden = false;
+      afficher();
+    }
+
+    main.querySelector(".demarrer").addEventListener("click", function () {
+      m.chrono = { total: 60 * Number(choix.querySelector("input:checked").value), ecoule: 0, pause: false };
+      enregistrer();
+      montrer();
+      lancer();
+      annoncer("Le chronomètre est parti. Bon examen!");
+      pause.focus({ preventScroll: true });
+    });
+    pause.addEventListener("click", function () {
+      if (!m.chrono.pause) geler();
+      m.chrono.pause = !m.chrono.pause;
+      annoncer("");
+      if (!m.chrono.pause) lancer();
+      afficher();
+      enregistrer();
+    });
+    window.addEventListener("pagehide", geler);
+    window.addEventListener("pageshow", function (e) {
+      if (e.persisted && m.chrono && !m.chrono.pause && !m.fini) lancer();
+    });
+
+    // La barre change de hauteur : les liens vers les questions en tiennent compte
+    new ResizeObserver(function (e) {
+      main.style.setProperty("--haut-barre", Math.ceil(e[0].borderBoxSize[0].blockSize) + "px");
+    }).observe(main.querySelector(".barre-examen"));
+
+    if (!m.fini) {
+      choix.hidden = Boolean(m.chrono);
+      if (m.chrono) {
+        montrer();
+        if (!m.chrono.pause) lancer();
+      }
+    }
+    return {
+      arreter: function () {
+        geler();
+        zone.hidden = true;
+        avis.textContent = "";
+      },
+      bilan: function () {
+        if (!m.chrono) return "Tu as répondu sans chronomètre.";
+        const trop = -restant();
+        return "Temps utilisé : " + duree(Math.max(60, m.chrono.ecoule)) + " sur " + duree(m.chrono.total) + "."
+          + (trop >= 60 ? " Tu as dépassé le temps de " + duree(trop) + "." : "");
+      },
+    };
   }
 
   // ---------- Consulter un document ----------

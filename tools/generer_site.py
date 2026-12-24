@@ -5,7 +5,7 @@
 2. banque de documents   (data/repertoire_images.json)
 3. révision              (contenu/revision.md, data/cartes.json)
 4. lexique               (contenu/lexique.md)
-5. mini-examens          (contenu/examen-N.md)
+5. mini-examens, examen blanc (contenu/examen-N.md, contenu/examen-blanc.md)
 6. page Projet           (contenu/projet.md, entre les repères « fiches »)
 7. cartes éclair         (lexique, dates des périodes et concepts du projet)
 8. navigation et pied de page des pages écrites à la main (tools/gabarit.py)
@@ -26,7 +26,7 @@ stats = generer_periodes.generer()
 generer_documents.generer()
 revision = generer_revision.generer()
 lexique = generer_lexique.generer()
-generer_examens.generer()
+blanc = generer_examens.generer()
 realites = generer_projet.generer()
 cartes = generer_cartes.generer(realites)
 
@@ -53,5 +53,8 @@ if k != 1:
 s, k = re.subn(r'(<p data-cartes>).*?(</p>)', rf'\g<1>{cartes["cartes"]} cartes : les mots et les dates du cours, et les concepts du projet. Celles que tu rates reviennent plus vite.\2', s, flags=re.S)
 if k != 1:
     raise SystemExit("index.html : description des cartes introuvable")
+s, k = re.subn(r'(<span data-blanc>).*?(</span>)', rf'\g<1>{blanc["questions"]} questions sur les quatre périodes, un dossier de {blanc["documents"]} documents et un chronomètre. Prévois deux heures.\2', s, flags=re.S)
+if k != 1:
+    raise SystemExit("index.html : description de l'examen blanc introuvable")
 open(accueil, "w", encoding="utf-8").write(s)
 print("navigation et pied de page à jour")

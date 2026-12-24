@@ -1,4 +1,4 @@
-# Plan de mise à niveau du site (courshistoire.com)
+# Plan de mise à niveau du site
 
 > **Comment reprendre le travail** (si la session est interrompue) :
 > branche `claude/keen-volta-m2nq66` · chaque étape = 1 commit · cocher la case
@@ -88,13 +88,18 @@
   l'élève classe dans une branche et copie dans le cahier d'équipe. 357 cartes éclair
   (mots, dates, concepts du projet) avec répétition espacée. Page Projet corrigée pour
   le téléphone.
+- [x] **Étape 17 : examen blanc** (`contenu/examen-blanc.md`, `tools/generer_examens.py`,
+  `js/examen.js`) : examen de pratique original sur les quatre périodes. 20 documents,
+  20 questions, 60 points, le même poids pour chaque période. L'opération est cachée
+  jusqu'à la correction. Chronomètre de 2 h ou 2 h 40 avec pause, résultat par période et
+  par opération, version à imprimer.
 
 ## Idées pour la suite
 
 Rien n'est commencé. À choisir avant de commencer.
 
-- **Étudier** : plan d'étude avant l'examen de fin d'année; examen blanc
-  chronométré sur les quatre périodes (les mini-examens portent sur un seul chapitre).
+- **Étudier** : plan d'étude avant l'examen de fin d'année; deuxième version de l'examen
+  blanc, avec d'autres documents.
 - **Enseigner** : bilan que l'élève copie dans Teams; lien direct vers un exercice;
   mode projection pour la classe. Les corrigés restent hors du dépôt.
 - **Matière** : frise des quatre périodes à parcourir par thème; fils conducteurs
@@ -103,13 +108,13 @@ Rien n'est commencé. À choisir avant de commencer.
   de RÉCITUS.
 - **Accessibilité** : lecture à voix haute; taille du texte et contraste au choix.
 - **Technique** : consultation sans réseau; contrôles automatiques à chaque
-  modification; adresse courshistoire.com; indexation par Google.
+  modification; indexation par Google.
 
 ## Notes de contexte
 
 - 435 documents dans la banque (`data/repertoire_images.json`), tous d'origine
   RÉCITUS (domaine public ou Creative Commons, attribution complète).
-- 98 questions dans les pages de période, 67 dans `pages/revision.html` et 40 dans les
-  mini-examens.
+- 98 questions dans les pages de période, 67 dans `pages/revision.html`, 40 dans les
+  mini-examens et 20 dans l'examen blanc.
 - Le site est servi par GitHub Pages; la mise en privé se fait dans les
   réglages GitHub (hors de portée des outils de cette session).

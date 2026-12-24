@@ -7,7 +7,8 @@ Site **statique** : HTML, CSS et JavaScript, sans dépendance externe.
 
 Le texte des quatre pages de période se trouve dans `contenu/periode-1.md` à
 `periode-4.md`, les exercices de la page Révision dans `contenu/revision.md`, les
-mini-examens dans `contenu/examen-1.md` à `examen-4.md`, les définitions dans
+mini-examens dans `contenu/examen-1.md` à `examen-4.md`, l'examen blanc dans
+`contenu/examen-blanc.md`, les définitions dans
 `contenu/lexique.md` et les fiches du projet dans `contenu/projet.md`. Après une
 modification :
 
@@ -15,8 +16,8 @@ modification :
 python3 tools/generer_site.py
 ```
 
-Ne modifie pas à la main `pages/periode-*.html`, `mini-examen-*.html`, `revision.html`,
-`lexique.html`, `cartes.html` ni `documents*.html` : elles sont réécrites à chaque fois.
+Ne modifie pas à la main `pages/periode-*.html`, `mini-examen-*.html`, `examen-blanc.html`,
+`revision.html`, `lexique.html`, `cartes.html` ni `documents*.html` : elles sont réécrites à chaque fois.
 Dans `projet.html`, seules les 12 fiches sont réécrites, entre `fiches:debut` et
 `fiches:fin`.
 
@@ -58,7 +59,7 @@ une carte sue revient après 2, 4, 8 et 16 jours (`DELAIS`, en haut de `js/carte
 
 Lien direct vers un paquet : `cartes.html#chapitre-2` ou `cartes.html#projet`.
 
-## Modifier un mini-examen
+## Modifier un mini-examen ou l'examen blanc
 
 Chaque fichier `contenu/examen-N.md` contient un dossier de 8 documents, puis 10 questions
 qui valent 30 points et couvrent les neuf opérations :
@@ -71,6 +72,12 @@ Dans une réponse écrite, `* 2 | Texte` est un critère de 2 points que l'élè
 lui-même. Le script s'arrête si le total n'est pas de 30, si une opération manque ou si
 une réponse modèle ne suit pas sa recette. Quand une question change, les réponses déjà
 gardées sur les appareils des élèves pour ce mini-examen sont effacées.
+
+L'examen blanc (`contenu/examen-blanc.md`) s'écrit de la même façon, avec 20 documents et
+20 questions qui valent 60 points. Le passage à relire commence par le numéro de la période
+(`3:syndicats-a`). Le script s'arrête si les quatre périodes n'ont pas le même poids. Le nom
+de l'opération reste caché jusqu'à la correction. La durée du chronomètre (120 minutes, plus
+le tiers de temps) est dans `minutes`, dans `tools/generer_examens.py`.
 
 Les bonnes réponses se trouvent dans le code de la page : c'est un outil de pratique, pas
 une évaluation notée.
@@ -99,20 +106,20 @@ un atelier oublie une période ou si une réponse modèle ne suit pas sa propre 
 ## Structure
 
 ```
-contenu/       matière, lexique, mini-examens, révision et fiches du projet (à modifier ici)
+contenu/       matière, lexique, examens de pratique, révision et fiches du projet (à modifier ici)
 data/          programme.json (connaissances), repertoire_images.json (435 documents), cartes.json
 tools/         generer_site.py lance tout; gabarit.py contient la navigation et le pied de page
 pages/         pages du site; methode est écrite à la main, projet aussi, sauf ses 12 fiches
 css/ js/       style.css, projet.css; questions.js (tous les types de questions), lecture.js
-               (pages de période), examen.js (mini-examens), revision.js (ateliers), lexique.js,
+               (pages de période), examen.js (examens de pratique), revision.js (ateliers), lexique.js,
                cartes.js, main.js, projet.js
 polices/       Barlow Condensed et Atkinson Hyperlegible Next (licence OFL)
 gabarits/      cahier-equipe.pptx
 ```
 
 La progression des élèves, leurs cartes éclair, leurs concepts du projet et leurs réponses
-aux mini-examens sont gardés dans leur navigateur (`localStorage`). Les brouillons de la page Révision disparaissent à la
-fermeture de l'onglet (`sessionStorage`). Rien n'est
+aux examens de pratique sont gardés dans leur navigateur (`localStorage`). Les brouillons de
+la page Révision disparaissent à la fermeture de l'onglet (`sessionStorage`). Rien n'est
 envoyé ailleurs.
 
 ## Voir le site sur son ordinateur

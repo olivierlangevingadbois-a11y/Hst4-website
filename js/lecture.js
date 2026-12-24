@@ -57,9 +57,9 @@
       const x = resultats[zone.dataset.examenResultat];
       if (!x) return;
       const scores = [x.score, x.meilleur].filter(function (s) { return typeof s === "number"; });
-      if (scores.length) zone.textContent = "Meilleur résultat : " + String(Math.max.apply(null, scores)).replace(".", ",") + " sur 30";
+      if (scores.length) zone.textContent = "Meilleur résultat : " + String(Math.max.apply(null, scores)).replace(".", ",") + " sur " + (zone.dataset.sur || 30);
       else if (x.fini) zone.textContent = "Il te reste des réponses à évaluer.";
-      else if (x.faites) zone.textContent = "En cours : " + x.faites + (x.faites > 1 ? " questions répondues" : " question répondue") + " sur 10";
+      else if (x.faites) zone.textContent = "En cours : " + x.faites + (x.faites > 1 ? " questions répondues" : " question répondue") + " sur " + (zone.dataset.questions || 10);
     });
   }
 

@@ -265,7 +265,7 @@ class Revision(Redacteur):
             corps.append("</section>")
         filtres = '<button type="button" data-p="" aria-pressed="true">Toutes</button>' + "".join(
             f'<button type="button" data-p="{n}" aria-pressed="false">{an}</button>' for n, an in ANNEES.items())
-        examens = "".join(f'<li><a href="mini-examen-{n}.html">Chapitre {n}, {an}</a></li>' for n, an in ANNEES.items())
+        examens = "".join(f'<li><a href="mini-examen-{n}.html">Mini-examen {n}, {an}</a></li>' for n, an in ANNEES.items())
         html = f"""  <div class="entete-periode">
     <div class="contenu">
       <h1>Révision par opérations intellectuelles</h1>
@@ -282,8 +282,8 @@ class Revision(Redacteur):
       <ol class="s-liste">
 {liste}
         <li><a href="#melange" data-melange>Série mélangée</a></li>
-        <li><span class="s-partie">Mini-examens</span>
-        <ol>{examens}</ol></li>
+        <li><span class="s-partie">Examens de pratique</span>
+        <ol>{examens}<li><a href="examen-blanc.html">Examen blanc, quatre périodes</a></li></ol></li>
       </ol>
       </nav>
       <button type="button" class="effacer-progres" hidden>Effacer ma progression</button>

@@ -265,6 +265,7 @@ class Page(Redacteur):
         <h2 class="partie">Mini-examen</h2>
         <p>Dix questions sur ce chapitre seulement, avec un dossier de documents. Chaque question te suggère l’opération intellectuelle à utiliser. La correction vient à la fin, avec des réponses modèles et les passages à relire.</p>
         <p class="suite"><a class="btn" href="mini-examen-{n}.html">Faire le mini-examen</a> <span class="resultat-examen" data-examen-resultat="{n}"></span></p>
+        <p>Tu as terminé les quatre chapitres? Passe à l’<a href="examen-blanc.html">examen blanc</a>, qui porte sur toute la matière.</p>
       </section>
 
       <p class="suite"><a href="revision.html">Pratiquer une opération à la fois</a> <a href="documents-periode-{n}.html">Analyser les documents de la période</a></p>
