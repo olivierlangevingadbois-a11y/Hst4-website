@@ -78,6 +78,15 @@ def reconnaitre(texte, motifs):
     return False
 
 
+def verifier_equilibre(nom, genres):
+    """Documents écrits (citations, résumés) et visuels (images, cartes, graphiques, tableaux) :
+    on vise la moitié de chaque sorte, et jamais moins du tiers."""
+    visuels = sum(g in ("fig", "tab", "graph") for g in genres)
+    if not len(genres) <= 3 * visuels <= 2 * len(genres):
+        erreur(f"{nom} : {visuels} documents visuels sur {len(genres)}; il en faut entre le tiers et les deux tiers")
+    return f"{visuels} documents visuels sur {len(genres)}"
+
+
 class Redacteur:
     """Transforme le texte de contenu/ en HTML."""
 
@@ -108,7 +117,8 @@ class Redacteur:
         return self.ligne(s, False).replace("&", "&amp;").replace('"', "&quot;").replace("<", "&lt;").replace(">", "&gt;")
 
     # ---------- documents ----------
-    def figure(self, ident, legende, numero=""):
+    def figure(self, ident, legende, numero="", description="", note=""):
+        """description : ce que montre l'image, pour qui ne la voit pas. note : aide visible, comme une traduction."""
         e = PAR_ID.get(ident) or erreur(f"période {self.n} : image {ident} absente de la banque")
         if self.n and e["period"] != f"Période {self.n}":
             print(f"  note : l'image {ident} vient de {e['period']}")
@@ -117,8 +127,10 @@ class Redacteur:
             erreur(f"image {ident} sans source")
         url = esc(e["image_url"].replace("http://", "https://"))
         titre = f'<span class="doc-titre">{self.ligne(legende)}</span>' if numero else self.ligne(legende)
-        return (f'<figure class="document">\n<img loading="lazy" src="{url}" alt="{esc(re.sub(r"[*^]", "", legende))}" />\n'
-                f'<figcaption>{numero}{titre} <span class="source">{esc(credit)}</span></figcaption>\n</figure>')
+        note = f' <span class="doc-aide">{self.ligne(note)}</span>' if note else ""
+        alt = esc(re.sub(r"[*^]", "", description or legende))
+        return (f'<figure class="document">\n<img loading="lazy" src="{url}" alt="{alt}" />\n'
+                f'<figcaption>{numero}{titre}{note} <span class="source">{esc(credit)}</span></figcaption>\n</figure>')
 
     def tableau(self, legende, lignes, numero=""):
         rangees = [[c.strip() for c in l.strip().strip("|").split("|")] if l.count("|") > 2 else [] for l in lignes]

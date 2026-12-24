@@ -533,6 +533,11 @@ sup, sub { font-size: 0.7em; line-height: 0; }
 .document { background: #eef2f5; border-radius: var(--rayon); overflow: hidden; }
 .document img { width: 100%; max-height: 420px; object-fit: contain; cursor: zoom-in; background: #dde5ea; min-height: 180px; }
 .document figcaption { padding: 0.6rem 0.9rem 0.7rem; font-size: 1rem; line-height: 1.45; }
+.agrandir { float: right; margin: 0 0 0.3rem 0.8rem; border: 1px solid var(--ardoise); border-radius: var(--rayon); background: #fff; color: var(--nuit); font-size: 0.92rem; line-height: 1.2; padding: 0.35rem 0.7rem; }
+.agrandir:hover { background: var(--nuit); color: #fff; }
+.sans-image img, .sans-image .agrandir { display: none; }
+.image-absente { padding: 0.9rem; background: #dde5ea; font-size: 1rem; line-height: 1.5; }
+.doc-aide { display: block; font-size: 0.98rem; line-height: 1.45; margin-block: 0.15rem 0.3rem; }
 .document .source, figure .source { display: block; color: var(--ardoise); font-size: 0.88rem; line-height: 1.4; }
 
 /* ---------- Questions de lecture ---------- */
@@ -908,6 +913,7 @@ thead td { border-bottom: 2px solid var(--nuit); }
 .layout-examen .doc .tableau-wrap, .relecture-contenu .doc .tableau-wrap { background: #eef2f5; border-radius: var(--rayon); padding: 0.8rem 1rem 0.9rem; }
 .doc .document { background: #eef2f5; border-radius: var(--rayon); padding: 0.8rem 1rem 0.9rem; }
 .doc .document img { max-height: 300px; min-height: 160px; }
+.doc .document figcaption { padding: 0.6rem 0 0; }
 .doc caption .doc-num { font-family: var(--texte); font-weight: 400; }
 .doc td, .doc th { border-color: #c3d0d9; }
 .doc .tableau-wrap .source { color: var(--ardoise); font-size: 0.88rem; line-height: 1.4; margin-top: 0.4rem; }
@@ -1075,15 +1081,21 @@ thead td { border-bottom: 2px solid var(--nuit); }
 .doc-source { font-size: 0.88rem; line-height: 1.4; color: var(--ardoise); margin-top: 0.25rem; overflow-wrap: anywhere; }
 .doc-extrait { font-size: 0.98rem; line-height: 1.5; margin-top: 0.4rem; display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
 
-.visionneuse { position: fixed; inset: 0; z-index: 200; display: none; align-items: center; justify-content: center; gap: 0.5rem; background: rgb(3 30 53 / 0.94); padding: 1rem; }
-.visionneuse.ouverte { display: flex; }
+.visionneuse { width: 100vw; max-width: none; height: 100vh; height: 100dvh; max-height: none; margin: 0; border: 0; padding: 1rem; background: #031e35; color: #fff; }
+.visionneuse[open] { display: flex; align-items: center; justify-content: center; gap: 0.5rem; }
 .visionneuse figure { flex: 1 1 auto; min-width: 0; max-width: 1100px; max-height: 100%; display: flex; flex-direction: column; gap: 0.8rem; }
-.visionneuse img { margin-inline: auto; max-height: 74vh; object-fit: contain; }
-.visionneuse figcaption { color: #fff; text-align: center; font-size: 0.98rem; max-height: 16vh; overflow-y: auto; }
+.v-cadre { min-height: 0; overflow: auto; }
+.v-cadre img { display: block; margin-inline: auto; max-height: 74vh; object-fit: contain; background: #fff; cursor: zoom-in; }
+.zoom .v-cadre { max-height: 80vh; }
+.zoom .v-cadre img { max-width: none; max-height: none; cursor: zoom-out; }
+.visionneuse figcaption { flex: none; text-align: center; font-size: 0.98rem; line-height: 1.4; max-height: 16vh; overflow-y: auto; }
+.visionneuse figcaption span { display: block; }
+.v-source { font-size: 0.88rem; color: #dbe6ee; }
 .visionneuse button { flex: none; width: 3rem; height: 3rem; border: 0; border-radius: 50%; background: rgb(255 255 255 / 0.14); color: #fff; font-size: 1.7rem; line-height: 1; }
 .visionneuse button:hover:enabled { background: rgb(255 255 255 / 0.3); }
 .visionneuse button:disabled { opacity: 0.3; cursor: default; }
-.visionneuse .v-fermer { position: absolute; top: 0.8rem; right: 0.8rem; z-index: 1; background: rgb(3 46 82 / 0.9); }
+.visionneuse .v-fermer, .visionneuse .v-zoom { position: absolute; top: 0.8rem; right: 0.8rem; z-index: 1; background: rgb(3 46 82 / 0.9); }
+.visionneuse .v-zoom { right: auto; left: 0.8rem; }
 
 /* ---------- Pied de page ---------- */
 .site-footer { background: var(--nuit); color: #dbe6ee; }
@@ -1162,7 +1174,9 @@ thead td { border-bottom: 2px solid var(--nuit); }
   .carte .point .nom { font-size: 24px; }
   .carte text.repere { font-size: 19px; }
   .relecture-contenu { padding-inline: 1.1rem; }
-  .visionneuse { padding: 0.5rem 0.2rem; }
+  .visionneuse { padding: 0.5rem; }
+  .v-cadre img { max-height: 66vh; }
+  .visionneuse figcaption { padding-inline: 3.4rem; min-height: 3.6rem; max-height: 24vh; }
   .visionneuse .v-prec, .visionneuse .v-suiv { position: absolute; bottom: 0.8rem; z-index: 1; }
   .visionneuse .v-prec { left: 0.8rem; }
   .visionneuse .v-suiv { right: 0.8rem; }
@@ -1187,7 +1201,7 @@ thead td { border-bottom: 2px solid var(--nuit); }
 @media print {
   .barre, .frise, .site-footer, .nav-periodes, .sommaire, .filtres, .barre-recherche, .entete-image,
   .fresque, .entete-actions, .btn, .mode-emploi, .vers-docs, .suite, .revenir, .bulle, .verif .retour, .verif .actions,
-  .lexique summary, .tirage-suite, .corrige, .indices .nom-lieu, .vers-fiche { display: none !important; }
+  .lexique summary, .tirage-suite, .corrige, .indices .nom-lieu, .vers-fiche, .agrandir { display: none !important; }
   body, .lecture { font-size: 10.5pt; line-height: 1.45; color: #000; }
   .avec-image, .layout-cours { display: block; padding: 0; }
   .entete-periode, .verif, .encadre, .document, .doc-texte, .graphe, .tableau-wrap { background: none !important; }
@@ -1213,7 +1227,9 @@ thead td { border-bottom: 2px solid var(--nuit); }
   .layout-examen { display: block; padding: 0; font-size: 10.5pt; }
   .dossier-examen { position: static; max-height: none; overflow: visible; padding: 0; font-size: 10pt; }
   .dossier-examen .doc { box-shadow: none !important; break-inside: avoid; }
-  .doc .document img { max-height: 6cm; }
+  .docs-dossier { columns: 2; column-gap: 0.6cm; }
+  .docs-dossier .doc { margin-top: 0; margin-bottom: 0.4cm; }
+  .doc .document img { max-height: 9cm; min-height: 0; background: none; }
   .questions-examen { break-before: page; }
   .nom-eleve { display: flex; gap: 0.3cm; margin-block: 0.4cm 0.6cm; }
   .q-exam[data-type="ordre"] .consigne { font-size: 0; }

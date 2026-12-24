@@ -175,7 +175,7 @@
       if (!document.getElementById("melange").hidden) nouvelleSerie();
     });
   });
-  boutonImprimer.addEventListener("click", function () { window.print(); });
+  boutonImprimer.addEventListener("click", function () { window.imprimerPage(); });
 
   // ---------- Un atelier à la fois ----------
   function montrer(id, bouger) {

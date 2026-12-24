@@ -71,8 +71,8 @@
 - [x] **Étape 14 : révision refaite** (`contenu/revision.md`,
   `tools/generer_revision.py`, `tools/questions.py`, `js/questions.js`,
   `js/revision.js`) : remplace les étapes 1, 3 et 8. Dix ateliers (reconnaître la
-  consigne, puis un par opération), 63 exercices, 67 questions, les quatre périodes
-  dans chaque atelier. Réponses à écrire avec repérage de la recette, chaînes de
+  consigne, puis un par opération), 63 exercices et 67 questions (68 et 72 depuis
+  l'étape 18), les quatre périodes dans chaque atelier. Réponses à écrire avec repérage de la recette, chaînes de
   causalité, dossiers avec intrus, cartes, série mélangée. Un seul moteur de questions
   pour tout le site.
 
@@ -93,6 +93,12 @@
   20 questions, 60 points, le même poids pour chaque période. L'opération est cachée
   jusqu'à la correction. Chronomètre de 2 h ou 2 h 40 avec pause, résultat par période et
   par opération, version à imprimer.
+- [x] **Étape 18 : équilibre entre écrits et visuels** (`contenu/examen-*.md`,
+  `contenu/revision.md`, `tools/questions.py`, `js/main.js`) : 10 documents visuels sur 20
+  dans l'examen blanc, 4 sur 8 dans chaque mini-examen, 30 sur 77 dans la révision. Les
+  scripts s'arrêtent si l'un des deux types passe sous le tiers. Cinq exercices ajoutés pour
+  lire une carte, une caricature, une affiche. Bouton « Agrandir » avec zoom, description à
+  la place d'une image qui ne se charge pas, dossier imprimé sur deux colonnes.
 
 ## Idées pour la suite
 
@@ -114,7 +120,7 @@ Rien n'est commencé. À choisir avant de commencer.
 
 - 435 documents dans la banque (`data/repertoire_images.json`), tous d'origine
   RÉCITUS (domaine public ou Creative Commons, attribution complète).
-- 98 questions dans les pages de période, 67 dans `pages/revision.html`, 40 dans les
+- 98 questions dans les pages de période, 72 dans `pages/revision.html`, 40 dans les
   mini-examens et 20 dans l'examen blanc.
 - Le site est servi par GitHub Pages; la mise en privé se fait dans les
   réglages GitHub (hors de portée des outils de cette session).

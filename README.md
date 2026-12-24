@@ -82,6 +82,20 @@ le tiers de temps) est dans `minutes`, dans `tools/generer_examens.py`.
 Les bonnes réponses se trouvent dans le code de la page : c'est un outil de pratique, pas
 une évaluation notée.
 
+### Documents écrits et documents visuels
+
+Vise la moitié de documents visuels (image, affiche, caricature, carte, graphique, tableau).
+Le script affiche le compte de chaque dossier et s'arrête si les écrits ou les visuels
+passent sous le tiers. La même règle vaut pour l'ensemble de la page Révision.
+
+```
+fig: 932 | Titre du document | Description de l'image | Note affichée sous le titre
+```
+
+Les deux derniers champs sont facultatifs. La description est lue aux élèves qui ne voient
+pas l'image, et elle s'affiche si l'image ne se charge pas : elle dit ce qu'on voit, sans
+donner la réponse. La note sert à traduire les mots anglais ou à préciser un détail.
+
 ## Modifier la révision
 
 `contenu/revision.md` contient un atelier par opération intellectuelle. Les questions

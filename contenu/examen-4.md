@@ -2,9 +2,9 @@
 
 cit: Le point de vue des Mohawks, juillet 1990 | « Les Mohawks affirment que le terrain qu'on veut annexer au golf leur appartient. » | Marie-Claude Lortie, « Les Mohawks d'Oka revendiquent des terrains plus vastes que les dix hectares du golf », *La Presse*, 12 juillet 1990, p. A4.
 cit: Le point de vue de la municipalité d'Oka, juillet 1990 | « Ce chemin traverse le territoire revendiqué par les Mohawks, qui inclut notamment un vaste terrain boisé par les Sulpiciens, dont la municipalité affirme être propriétaire. » | Marie-Claude Lortie, même article, *La Presse*, 12 juillet 1990, p. A4.
-cit: Le vieillissement et les dépenses en santé, 2013 | « Dans moins de 20 ans, les coûts du système de santé vont doubler, révèle une étude du CIRANO, publiée hier. » | Stéphanie Grammond, « Le mur des dépenses en santé », *La Presse*, 10 décembre 2013.
+fig: 1366 | L'âge de la population du Québec en 1971 et en 2016 | Deux pyramides des âges. En 1971, la base est large : les groupes les plus nombreux ont de 5 à 19 ans, et il y a très peu de gens de plus de 70 ans. En 2016, la base est plus étroite que le milieu : les groupes les plus nombreux ont de 50 à 59 ans, et les gens de plus de 70 ans sont beaucoup plus nombreux qu'en 1971.
 cit: Des immigrants pour travailler, 2015 | « Le Québec va bientôt accueillir davantage d'immigrants. C'est ce qu'a annoncé dimanche le premier ministre Philippe Couillard [...]. Pour combler ses besoins de main-d'oeuvre, le Québec devra ouvrir ses portes aux étrangers » | Jocelyne Richer, « Le Québec va accueillir davantage d'immigrants », *La Presse.ca*, 14 juin 2015.
-cit: L'ALENA | « ALENA : mis en oeuvre en 1994 entre les gouvernements des États-Unis, du Canada et du Mexique, cet accord commercial a réduit considérablement les barrières tarifaires, facilitant ainsi le commerce des biens, des services et des capitaux. » | Équipe Perspective monde, « Brève définition de l'ALENA », *Perspective monde*, 2016.
+fig: 1364 | Un logo de l'ALENA, l'accord commercial entré en vigueur en 1994 | Dessin. Trois drapeaux n'en forment qu'un seul : celui des États-Unis, celui du Mexique et celui du Canada.
 graph: Part du Québec dans la population du Canada (en %) | 1981=26,4 | 2001=23,8 | 2024=21,9 | Institut de la statistique du Québec.
 cit: Des mesures pour les familles, 1996 | « À l'automne 1996, le gouvernement du Parti québécois annonce trois nouvelles dispositions: instauration d'une nouvelle allocation familiale, développement de services éducatifs et de garde à la petite enfance et création d'un nouveau régime d'assurance parentale. » | Muriel Gaudel, « Politique familiale au Québec », *L'Encyclopédie canadienne*.
 tab: Trois référendums au Québec | Résultats au Québec seulement, arrondis pour 1980 et 1992.
@@ -26,12 +26,13 @@ Indique un effet de l'ALENA sur le commerce et nomme les trois pays touchés.
 = Un effet de l'ALENA **est :** la baisse des tarifs douaniers, qui facilite le commerce entre le Canada, les États-Unis et le Mexique.
 * 1 | Je donne un effet exact : des tarifs plus bas ou un commerce plus facile.
 * 1 | Je nomme les trois pays : le Canada, les États-Unis et le Mexique.
+> Les drapeaux du logo donnent les pays. L'effet, lui, vient de tes connaissances.
 
 q: docs | 2 | 3 | 4:demographie-a 4:demographie-b 4:demographie-c
 Quels documents parlent d'un défi lié à la population du Québec, ou d'une mesure pour y répondre?
 - 1 // Il parle de la propriété d'un terrain.
 - 2 // Il parle de la propriété d'un terrain.
-+ 3 // Une population qui vieillit a besoin de plus de soins.
++ 3 // La population vieillit : il y a moins de jeunes et plus de gens âgés.
 + 4 // L'immigration comble le manque de main-d'œuvre.
 - 5 // Il parle du commerce.
 + 6 // Le poids du Québec diminue dans la population du Canada.
