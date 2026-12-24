@@ -60,7 +60,7 @@ Les derniers traités numérotés sont signés de 1899 à 1921, et Ottawa durcit
 ### e | Territoire canadien
 Le pays continue de se dessiner : le Yukon (1898), puis l'**Alberta** et la **Saskatchewan** (1905). Le Québec s'agrandit vers le nord en 1898 et en **1912**, jusqu'au détroit d'Hudson. En **1927**, un tribunal de Londres donne le Labrador à Terre-Neuve, qui n'est pas encore une province canadienne. Le Québec n'a jamais accepté cette frontière.
 
-fig: 1158 | L'expansion du Canada vers l'Ouest.
+fig: 1158 | Les provinces canadiennes vers 1905, avec l'Alberta et la Saskatchewan.
 
 q: choix @c
 Que fait le Règlement 17 en Ontario?

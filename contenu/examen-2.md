@@ -2,16 +2,16 @@
 
 cit: L'Empire selon Clive Phillipps-Wolley, 1907 | « Je crois que l'Empire britannique est l'œuvre ultime de la race [du peuple] britannique; l'expression de l'idéal britannique; […] l'espoir de l'humanité en un futur meilleur » | Discours de Clive Phillipps-Wolley, vice-président de la Ligue navale du Canada, 14 mai 1907, dans James A. Boutilier (dir.), *The Royal Canadian Navy in Retrospect, 1910-1968*, 1982, p. 19.
 cit: La nation selon Henri Bourassa, 1904 | « Notre nationalisme à nous est le nationalisme canadien, fondé sur la dualité des races [des peuples]. La nation que nous voulons voir se développer c'est la nation canadienne, composée des Canadiens français et Canadiens anglais » | Henri Bourassa, *Le Nationaliste*, 3 avril 1904, p. 2.
-cit: La radio au Québec | « En 1922, la radio prit son essor avec l'inauguration de stations montréalaises : CKAC pour l'auditoire francophone et CFCF pour l'auditoire anglophone. Dès 1931, 37% des foyers urbains possédaient un poste de radio, en comparaison de 8% seulement en région. » | John A. Dickinson et Brian Young, *Brève histoire socio-économique du Québec*, Septentrion, 2003, p. 265.
+graph: Foyers du Québec qui possèdent un poste de radio en 1931 (en %) | En ville=37 | En région=8 | John A. Dickinson et Brian Young, *Brève histoire socio-économique du Québec*, Septentrion, 2003, p. 265.
 tab: Le plébiscite du 27 avril 1942 | Résultats du plébiscite fédéral. Les électeurs disent s'ils libèrent le gouvernement de ses promesses sur le service militaire.
 | | Oui | Non |
 | Québec | 27,9 % | 72,1 % |
 | Alberta | 71,1 % | 28,9 % |
 | Ensemble du Canada | environ 64 % | environ 36 % |
 cit: Le Service national sélectif, 1942 | « En mars 1942, le gouvernement met sur pied le Service national sélectif (SNS) qui a pour mandat de mobiliser et de contrôler la main-d'œuvre canadienne. En fait, c'est le recrutement de la main-d'œuvre féminine qui constitue le but principal du projet » | Geneviève Auger et Raymonde Lamothe, *De la poêle à frire à la ligne de feu*, Boréal Express, 1981, p. 121-122.
-fig: 1766 | Une riveteuse dans un chantier naval, 1943
+fig: 1766 | Une riveteuse dans un chantier naval, 1943 | Photo. Une femme coiffée d'une casquette, accroupie sur une plaque de métal, pose des rivets avec un outil à air comprimé.
 texte: Deux entrées en guerre | Le 4 août 1914, le Royaume-Uni déclare la guerre à l'Allemagne. Le Canada, un dominion, se trouve automatiquement en guerre. Le 3 septembre 1939, le Royaume-Uni déclare de nouveau la guerre à l'Allemagne. Cette fois, le Parlement canadien se réunit, et le Canada déclare lui-même la guerre le 10 septembre.
-cit: Quand la crise éclate | « Au moment où éclate la crise, la société est prise au dépourvu: elle n'a aucun système de sécurité sociale. En cette matière, la conception traditionnelle prévaut. L'individu est le seul responsable de son bien-être et de celui de ses dépendants. » | Paul-André Linteau, René Durocher, Jean-Claude Robert et François Ricard, *Histoire du Québec contemporain*, tome II, Boréal, 1989, p. 83.
+fig: 1138 | Le chômage au Canada et aux États-Unis, de 1929 à 1939 (en % des travailleurs) | Graphique à deux lignes presque superposées. Au Canada, le taux de chômage passe d'environ 4 % en 1929 à plus de 26 % en 1933. Il redescend à environ 13 % en 1937, puis remonte à 16 % en 1939. La ligne des États-Unis suit le même mouvement.
 
 q: classer | 3 | 1 | 2:empire-c 2:politique-interieure-b 2:guerre-1-c 2:guerre-1-f 2:femmes-d
 Situe chaque fait par rapport à la **Première Guerre mondiale**.
@@ -39,7 +39,7 @@ Quels documents montrent que des femmes participent à l'effort de guerre?
 + 5 // Le Service national sélectif cherche surtout à recruter des femmes.
 + 6 // Une femme travaille dans un chantier naval en 1943.
 - 7 // Il parle des déclarations de guerre.
-- 8 // Il parle de la crise des années 1930.
+- 8 // Il parle du chômage pendant la crise des années 1930.
 
 q: rediger | 2 | 4 | 2:guerre-2-c | 4
 Explique pourquoi le gouvernement de Mackenzie King tient un plébiscite en 1942.

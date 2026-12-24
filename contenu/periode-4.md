@@ -35,7 +35,7 @@ Dernière tentative : en **1992**, l'accord de Charlottetown propose une sociét
 ### g | Référendum sur la souveraineté
 Le premier ministre **Jacques Parizeau** tient un deuxième référendum le **30 octobre 1995**. Il propose la souveraineté, avec une offre de partenariat au Canada. Lucien Bouchard mène la campagne du Oui et rallie bien des électeurs au camp souverainiste. Le scrutin est très serré : **50,6 % pour le Non**, 49,4 % pour le Oui, avec une participation de 93,5 %. Environ 54 000 voix séparent les deux camps. Parizeau démissionne le lendemain.
 
-fig: 1408 | La question posée aux Québécois le 30 octobre 1995.
+fig: 1408 | Des affiches du Oui et du Non au référendum du 30 octobre 1995.
 
 ### h | Actions postréférendaires
 Ottawa réagit. La Cour suprême déclare en 1998 que le Québec ne peut pas faire sécession seul, mais que le Canada devrait négocier après un vote clair. La **Loi sur la clarté (2000)** donne à Ottawa le pouvoir de juger si la question et la majorité sont claires. Québec répond par une loi qui affirme son droit de décider (loi 99). Ottawa finance aussi sa visibilité au Québec, ce qui mène au **scandale des commandites** (2004). En **2006**, la Chambre des communes reconnaît que les Québécois « forment une nation au sein d'un Canada uni ».

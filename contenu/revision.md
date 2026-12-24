@@ -147,6 +147,17 @@ Indique une faute qui coûte 25 cents à une tisserande.
 * J'ai donné une seule faute, tirée du document.
 * Je n'ai pas ajouté mon opinion.
 
+ex: 1 | Lire une carte : partir pour les États | 1:migrations-b
+fig: 1032 | L'émigration des Canadiens français vers la Nouvelle-Angleterre, de 1840 à 1900 | Carte. Des flèches partent du Québec vers six États américains. Nombre de Canadiens français arrivés : 275 000 au Massachusetts, 77 000 au Maine, 76 000 au New Hampshire, 61 000 au Rhode Island, 45 000 au Vermont et 39 000 au Connecticut.
+
+q: choix
+Selon cette carte, quel État accueille le plus de Canadiens français?
+- Le Maine // C'est le plus grand sur la carte, et il touche au Québec. Mais compare les nombres : il en accueille 77 000.
++ Le Massachusetts // Exact. « L'État qui en accueille le plus **est :** le Massachusetts, avec 275 000 personnes. »
+- Le Vermont // Il est tout près de Montréal, mais il en accueille seulement 45 000.
+- Le Connecticut // C'est l'État qui en accueille le moins : 39 000.
+> Sur une carte, lis d'abord le titre, puis la légende. Ici, « C.F. » veut dire « Canadiens français ».
+
 ex: 2 | Lire un graphique : l'immigration | 2:migrations-a 2:migrations-c
 graph: Immigrants arrivés au Canada | 1896=16800 | 1901=55700 | 1906=211700 | 1913=400900 | 1915=36700 | 1928=166800 | 1935=11300 | Statistique Canada, *150 ans d'immigration au Canada* et *Annuaire du Canada*. Nombres arrondis.
 
@@ -180,6 +191,17 @@ Nomme le droit que les employés du secteur public obtiennent en 1964.
 * Ma phrase reprend les mots de la question.
 * J'ai choisi le fait qui concerne les employés du secteur public, et pas un autre.
 
+ex: 3 | Lire une caricature | 3:revolution-tranquille-a
+fig: 1212 | Le 22 juin 1960, caricature de John Collins, *The Gazette* | Caricature. Un écolier souriant, au chandail marqué « Liberals », court en brandissant une feuille : « June 22nd results ». Il crie « I passed! ». Derrière lui, ses livres portent les mots « Election promises, Highways, Health, Education ». À droite, un élève coiffé d'un bonnet d'âne marqué « The experts » a l'air dépité. | *I passed!* : j'ai réussi! *Liberals* : libéraux. *June 22nd results* : résultats du 22 juin. *Election promises* : promesses électorales (autoroutes, santé, éducation).
+
+q: choix
+Selon cette caricature, qu'arrive-t-il aux libéraux le 22 juin 1960?
+- Ils créent le ministère de l'Éducation // Il est créé en 1964. Ici, l'éducation est seulement une promesse, écrite sur un livre.
+- Ils suivent les conseils des experts // Regarde l'expert : il porte un bonnet d'âne. Il s'est trompé.
++ Ils gagnent l'élection // Exact. L'écolier, c'est le Parti libéral. « Ce qui arrive aux libéraux **est :** ils remportent l'élection. »
+- Ils perdent contre l'Union nationale // L'écolier sourit et crie « j'ai réussi! ». C'est le contraire.
+> Pour lire une caricature, trouve qui est représenté, lis les mots, puis demande-toi de qui on se moque.
+
 ex: 4 | Deux référendums dans un tableau | 4:statut-politique-a 4:statut-politique-g
 tab: Résultats des référendums (en % des voix)
 | | 1980 | 1995 |
@@ -200,34 +222,34 @@ piege: Un document peut parler de la bonne époque, et même des bonnes personne
 
 ex: 1 | Refuser l'assimilation | 1:gouvernement-responsable-a 1:migrations-b 1:culture-a
 texte: Un historien répond à Durham | À partir de 1845, François-Xavier Garneau publie une *Histoire du Canada* pour montrer que les Canadiens français ont un passé.
-texte: Le Grand Tronc | Dans les années 1850, un chemin de fer relie Montréal à Toronto et à la côte est américaine.
+fig: 1006 | Les principales lignes de chemin de fer du nord de l'Amérique, vers 1885 | Carte. Des lignes relient Halifax, Québec, Montréal, Ottawa et Toronto entre elles, et aux villes américaines de Portland, Boston, New York, Buffalo, Détroit et Chicago. Montréal est au croisement de plusieurs lignes.
 texte: Une alliance | La Fontaine s'allie aux réformistes du Canada-Ouest. Les francophones deviennent indispensables pour former une majorité.
 texte: Les « Petits Canadas » | En Nouvelle-Angleterre, les émigrants ouvrent des paroisses et des écoles où l'on parle français.
-texte: Le traité de réciprocité | En 1854, les produits naturels circulent sans droits de douane entre la colonie et les États-Unis.
+fig: 1008 | Le port de Montréal en 1896 | Photo en noir et blanc. Un grand bateau à vapeur est à quai. Devant lui, des centaines de caisses de bois sont empilées, et des hommes les chargent sur des charrettes tirées par des chevaux.
 
 q: docs
 Quels documents montrent que des Canadiens français résistent à l'assimilation?
 + 1 // Garneau défend la mémoire de son peuple.
-- 2 // Un chemin de fer n'a pas de lien avec l'assimilation.
+- 2 // La carte montre un réseau de transport, sans lien avec l'assimilation.
 + 3 // L'alliance leur donne un poids politique.
 + 4 // Ils gardent leur langue et leur religion, même aux États-Unis.
-- 5 // Ce document parle de commerce.
+- 5 // La photo montre le commerce.
 > Le même sujet peut prendre plusieurs formes : culturelle (1), politique (3) et sociale (4).
 
 ex: 2 | L'État protège-t-il les travailleurs? | 2:syndicats-c 2:industrialisation-f
 texte: Loi de 1909 | Un travailleur blessé à l'usine peut recevoir une indemnité.
 texte: La CTCC | En 1921, l'Église réunit ses syndicats. Un aumônier les conseille.
 texte: Loi de 1944 | L'employeur doit négocier avec le syndicat choisi par la majorité.
-texte: Les midinettes | En 1937, 5 000 ouvrières de la robe font la grève et obtiennent de meilleures conditions.
-texte: Le bois à pâte | En 1910, Québec interdit d'exporter le bois à pâte coupé sur les terres publiques.
+fig: 1120 | Une chaîne de production à la brasserie Dawes, à Lachine, vers 1920 | Photo en noir et blanc. Des ouvriers en casquette surveillent des bouteilles qui avancent sur un convoyeur, entourés de grosses machines et de caisses de bois.
+fig: 1098 | Une usine de papier à Jonquière, sur une carte postale ancienne | Carte postale en couleurs. Un haut bâtiment de brique et de longs ateliers de bois, près d'une forêt et d'un tas de billots.
 
 q: docs
 Quels documents montrent que l'État commence à protéger les travailleurs?
 + 1 // Une loi oblige à indemniser les blessés.
 - 2 // Il y est question des travailleurs, mais c'est l'Église qui agit, pas l'État.
 + 3 // Une loi force l'employeur à négocier.
-- 4 // Les ouvrières gagnent par la grève, sans l'aide d'une loi.
-- 5 // L'État agit, mais pour développer l'industrie du papier.
+- 4 // On voit des gens au travail, mais aucune mesure de l'État.
+- 5 // L'État encourage ces usines depuis 1910, mais pour développer l'industrie, pas pour protéger les travailleurs.
 > Le sujet a deux parties : **l'État** et **la protection des travailleurs**. Un bon document doit avoir les deux.
 
 ex: 3 | Trois visages du duplessisme | 3:duplessisme-c 3:duplessisme-d 3:duplessisme-f
@@ -245,9 +267,10 @@ q: classer
 
 ex: 3 | Les Autochtones devant les tribunaux | 3:autochtones-a 3:autochtones-b 3:autochtones-c
 texte: Le juge Malouf | En 1973, un juge ordonne l'arrêt des travaux de la Baie-James, à la demande des Cris et des Inuits.
-texte: Le droit de vote | En 1960, les Premières Nations peuvent voter au fédéral sans perdre leur statut.
+fig: 1236 | Des membres de la Première Nation de Hiawatha, en Ontario, votent à une élection fédérale, en 1960 | Photo en noir et blanc. Autour d'une table, une personne dépose un bulletin dans une boîte de scrutin marquée « Dominion of Canada ». Quatre autres personnes l'entourent.
 texte: L'arrêt Calder | En 1973, la Cour suprême reconnaît qu'un titre autochtone sur la terre peut exister au Canada.
 texte: Le Livre blanc | En 1969, Ottawa propose d'abolir la Loi sur les Indiens. Les Premières Nations font reculer le gouvernement.
+fig: 1262 | L'évacuateur de crues de la centrale Robert-Bourassa, à la Baie-James | Photo en couleurs. Un immense escalier taillé dans le roc descend d'un barrage, au milieu de la forêt.
 
 q: docs
 Quels documents montrent que des tribunaux reconnaissent des droits aux Autochtones?
@@ -255,7 +278,8 @@ Quels documents montrent que des tribunaux reconnaissent des droits aux Autochto
 - 2 // C'est un gain, mais il vient du Parlement.
 + 3 // La plus haute cour du pays se prononce.
 - 4 // C'est une victoire politique, obtenue par l'opposition des Premières Nations.
-> Les quatre documents parlent des droits des Autochtones. Seuls deux répondent à la question, parce qu'elle précise **par les tribunaux**.
+- 5 // Ce projet est au cœur du conflit, mais la photo ne montre pas la décision d'un tribunal.
+> Les cinq documents touchent aux droits ou aux terres des Autochtones. Seuls deux répondent à la question, parce qu'elle précise **par les tribunaux**.
 
 ex: 3 | Trouver le sujet commun | 3:revolution-tranquille-f 4:relations-internationales-a
 texte: Paris, 1961 | Le Québec ouvre une Maison du Québec dans la capitale française.
@@ -271,8 +295,8 @@ Quel sujet relie ces trois documents?
 
 ex: 4 | Les effets de la mondialisation | 4:mondialisation-b 4:mondialisation-c 4:culture-b
 texte: Des usines déménagent | Des manufactures de textile ferment, parce que la production se déplace vers des pays où les salaires sont plus bas.
-texte: L'aéronautique | Des avions conçus et assemblés au Québec se vendent partout sur la planète.
-texte: L'équité salariale | En 1996, une loi oblige à payer également des emplois différents, mais de valeur équivalente.
+fig: 1424 | Un jet d'affaires Challenger, de Bombardier | Photo en couleurs. Un avion d'affaires blanc à deux réacteurs, en vol, le train d'atterrissage sorti. | Ce modèle est assemblé à Montréal et vendu partout sur la planète.
+fig: 1358 | Un dessin sur l'équité salariale | Dessin. Une balance en équilibre. D'un côté, un homme debout sur un billet de banque. De l'autre, une femme debout sur un billet identique. | Une loi québécoise de 1996 oblige à payer également des emplois différents, mais de valeur équivalente.
 texte: Les plateformes | Sur Netflix ou Spotify, le contenu québécois est difficile à repérer.
 texte: La laïcité | En 2019, une loi interdit le port de signes religieux à certains employés de l'État.
 
@@ -335,6 +359,17 @@ Pourquoi une majorité de Québécois s'opposent-ils à la conscription en 1917?
 * J'ai écrit « parce que ».
 * J'ai donné un fait précis. « Ils n'aimaient pas la guerre » est trop vague.
 
+ex: 2 | Au pas, ménagères! | 2:guerre-2-b 2:guerre-2-d
+fig: 1182 | Une affiche du gouvernement du Canada, 1940-1941 | Affiche. Trois femmes marchent au pas, comme des soldats, les bras chargés de journaux, de casseroles et d'un balai. Texte : « Mesdames s'en vont en guerre. Au pas, ménagères, au pas! Récupérez métaux, chiffons, verre, os, caoutchouc, papier. Tout doit servir. »
+
+q: choix
+Pourquoi le gouvernement demande-t-il aux ménagères de récupérer le métal et le caoutchouc?
+- Les familles n'ont plus d'argent à cause de la crise // La crise se termine avec la guerre : les usines embauchent.
+- Les femmes remplacent les hommes à l'usine // C'est vrai, mais c'est une autre conséquence de la guerre. Cela n'explique pas la récupération.
++ Les usines d'armement ont besoin de ces matières // Exact. Il le demande **parce que :** l'industrie de guerre manque de matières premières.
+- Les déchets polluent les villes // On parle surtout d'environnement à partir des années 1970.
+> L'affiche donne l'indice : « Mesdames s'en vont en guerre ». Même la vie à la maison sert l'effort de guerre.
+
 ex: 3 | Après la nationalisation de 1963 | 3:revolution-tranquille-a 2:industrialisation-d
 
 q: choix
@@ -381,13 +416,14 @@ recette: Premier élément + cle:cela entraîne + Deuxième élément + cle:cela
 piege: Lis ta réponse à voix haute avec « cela entraîne » à chaque flèche. Si une flèche sonne faux, il manque un maillon.
 
 ex: 1 | Changer de client | 1:economie-coloniale-a 1:economie-coloniale-b
+fig: 970 | Les exportations canadiennes vers les États-Unis, de 1851 à 1857 | Graphique en ligne, en millions de dollars : 4,96 en 1851, 5,28 en 1853, 12,18 en 1855 et 18,29 en 1857. La hausse commence après 1853.
 
 q: chaine
 Explique comment le libre-échange britannique mène au traité de réciprocité.
 1. Londres abolit les *Corn Laws* // 1846
 2. Le blé de la colonie perd son avantage au Royaume-Uni // C'est le choc : le client privilégié disparaît.
 3. La Province du Canada cherche un nouveau marché // Elle regarde vers le sud.
-4. Un traité ouvre le marché américain aux produits naturels // 1854
+4. Un traité ouvre le marché américain aux produits naturels // 1854. Sur le graphique, les ventes bondissent juste après.
 0. Les États-Unis mettent fin au traité // Ça se passe en 1866, après la signature.
 0. Le Canada augmente ses droits de douane // C'est la Politique nationale, en 1879.
 
@@ -403,6 +439,7 @@ Explique comment le sort de Louis Riel renforce l'autonomie provinciale.
 0. La Politique nationale est adoptée // Elle date de 1879 et porte sur l'économie.
 
 ex: 2 | Transformer le bois ici | 2:industrialisation-f 2:industrialisation-a
+fig: 1094 | La consommation de papier aux États-Unis, par personne, de 1899 à 1946 | Graphique à colonnes, en livres de papier par personne : 57 en 1899, 119 en 1919, 243 en 1939 et 377 en 1946.
 
 q: chaine
 Explique comment une loi de 1910 développe des régions du Québec.
@@ -410,7 +447,7 @@ Explique comment une loi de 1910 développe des régions du Québec.
 2. Les compagnies américaines doivent le transformer sur place // Sinon, elles n'ont pas de matière première.
 3. Des usines de papier ouvrent en Mauricie et au Saguenay // Près de la forêt et des rivières.
 4. Des emplois et des villes apparaissent dans ces régions // C'est l'effet final.
-0. Les compagnies américaines quittent le Québec // C'est le contraire : elles ont besoin de son bois.
+0. Les compagnies américaines quittent le Québec // C'est le contraire. Le graphique le montre : les États-Unis ont besoin de plus en plus de papier.
 0. Hydro-Québec est créée // C'est 1944, et pour une autre raison.
 
 ex: 2 | L'engrenage de 1917 | 2:guerre-1-c
@@ -488,6 +525,13 @@ Changement ou continuité entre 1840 et 1890?
 * Les enfants travaillent pour aider leur famille // 2
 * Former un syndicat est permis // 1
 > Une période de grands changements contient toujours des continuités. C'est souvent ce que l'examen veut te faire voir.
+
+ex: 1 | Deux façons de faire des souliers | 1:industrialisation-d
+fig: 950 | L'ancienne et la nouvelle façon, gravures de John Henry Walker, 1880 | Deux gravures. À gauche, « 1780, 2 pairs a day, the old style » : un cordonnier assis sur un banc coud une chaussure à la main. À droite, « 1880, 300 pairs a day, the new way » : un ouvrier debout travaille sur une machine à grande roue. | *2 pairs a day* : 2 paires par jour. *300 pairs a day* : 300 paires par jour.
+
+q: trous
+Il y a {changement/continuité/désaccord} quant à la fabrication des chaussures : en {1780/1851/1896}, un cordonnier en fait {2 paires/30 paires/300 paires} par jour à la main, {tandis qu'/tout comme/parce qu'}en {1880/1840/1910}, un ouvrier en fait {300 paires/2 paires/3 paires} par jour avec une machine.
+> Ces gravures montrent le progrès de la technique. Elles ne disent rien des longues journées ni des amendes. Un document ne montre jamais tout.
 
 ex: 2 | Le Québec devient urbain | 2:villes-a 2:villes-b
 tab: Part de la population du Québec qui vit en ville
@@ -638,6 +682,17 @@ Sur quel point ces électeurs sont-ils en désaccord?
 - L'existence des provinces // Personne ne la remet en question ici.
 - La souveraineté du Québec // L'accord propose de modifier la Constitution, pas de quitter le Canada.
 
+ex: 4 | Deux affiches, un référendum | 4:statut-politique-g
+fig: 1408 | Des affiches du Oui et du Non au référendum de 1995 | Deux affiches. À gauche, sur fond vert : « Oui et ça devient possible ». Le O est un symbole de la paix. À droite, sur fond bleu et rouge : « La séparation? On a raison de dire Non ». Le O réunit une fleur de lys et une feuille d'érable.
+
+q: choix
+Sur quel point précis les deux camps sont-ils en désaccord?
+- La tenue du référendum // Les deux camps y participent. Ils s'opposent sur la réponse à donner.
++ La souveraineté du Québec // Exact. « Ils sont en désaccord **concernant** la souveraineté du Québec. »
+- Le Oui la trouve possible, et le Non a raison de dire non // Tu répètes les slogans. Nomme plutôt le sujet qui les oppose.
+- La place du français dans l'affichage // Aucune des deux affiches n'en parle.
+> Regarde les symboles. Sur l'affiche du Non, la fleur de lys et la feuille d'érable ne font qu'un : on peut, dit-elle, être québécois et canadien.
+
 # oi-8 | 8 | Caractériser une période | caracteriser | Comment était-ce, à cette époque?
 recette: L'élément central + Un aspect à la fois + cle:Des faits pour chaque aspect + rouge:Écarte les intrus
 piege: Un document intrus est vrai, mais il parle d'une autre époque ou d'un autre sujet. Écarte-le avant de commencer à écrire.
@@ -681,9 +736,9 @@ Dresse le portrait de la ville.
 > La télévision arrive en 1952. Un seul intrus, mais bien caché : il parle aussi de loisirs.
 
 ex: 2 | Le Québec pendant la crise | 2:depression-b 2:depression-c 2:depression-d
-fig: 1206 | Une soupe populaire à Montréal, en 1931
+fig: 1206 | Une soupe populaire à Montréal, en 1931 | Photo. Des dizaines d'hommes en manteau et en casquette mangent, serrés autour de longues tables de bois.
 texte: Le chômage | En 1933, plus du quart des travailleurs canadiens n'ont pas d'emploi. Les salaires de ceux qui travaillent baissent.
-fig: 1202 | Un camp de colons en Abitibi, en 1935
+fig: 1202 | Un camp de colons en Abitibi, en 1935 | Photo. Un homme se tient devant une petite cabane au toit de toile, dans un champ défriché. La forêt est au loin.
 texte: Les usines d'armement | Les usines de munitions fonctionnent jour et nuit. Le chômage disparaît.
 
 q: rediger
@@ -745,7 +800,7 @@ piege: C'est la longue réponse. Ne commence pas à écrire tout de suite : fais
 
 ex: 1 | L'usine change la vie | 1:industrialisation-d 1:industrialisation-e 1:industrialisation-g
 texte: De l'atelier à l'usine | Dans l'atelier, le cordonnier fait le soulier au complet. À l'usine, chaque ouvrier répète un seul geste, de 10 à 12 heures par jour, sous l'œil d'un contremaître.
-fig: 1002 | La manufacture de coton Hudon, à Hochelaga, en 1874
+fig: 1002 | La manufacture de coton Hudon, à Hochelaga, en 1874 | Gravure. Un long bâtiment de quatre étages, aux nombreuses fenêtres, avec une haute cheminée qui fume. Des bateaux sont amarrés devant.
 tab: Population de Montréal
 | | 1851 | 1901 |
 | Habitants | 58 000 | 268 000 |
@@ -776,11 +831,11 @@ q: rediger long
 * J'ai laissé l'intrus de côté.
 
 ex: 2 | Ce que la Grande Guerre change | 2:guerre-1-b 2:guerre-1-c 2:guerre-1-d 2:guerre-1-f
-texte: Versailles, 1919 | Le Canada signe lui-même le traité de paix. Il obtient ensuite son propre siège à la Société des Nations.
+fig: 1168 | Le premier ministre King et des délégués canadiens devant la Société des Nations, vers 1930 | Photo en noir et blanc. Six hommes en complet et chapeau posent devant un édifice où l'on lit « Société des Nations ». | Le Canada y a son propre siège depuis la fin de la guerre. En 1919, il a signé lui-même le traité de Versailles.
 texte: L'impôt, 1917 | Pour payer la guerre, Ottawa crée un impôt sur le revenu. Il le présente comme temporaire.
 texte: Les ouvrières | Des dizaines de milliers de femmes fabriquent des munitions. En 1918, les femmes obtiennent le droit de vote au fédéral.
 texte: Québec, printemps 1918 | Des émeutes éclatent contre la conscription. L'armée tire. Au moins quatre civils meurent.
-fig: 1188 | Une affiche sur le rationnement, en 1942
+fig: 1188 | Une affiche sur le rationnement, en 1942 | Photo. Dans une vitrine d'épicerie, un commis tient une affiche en anglais : sucre, thé et café rationnés. Une cliente la regarde.
 
 q: classer
 Étape 1. Fais ton plan : à quel aspect chaque document sert-il?
@@ -806,9 +861,9 @@ q: rediger long
 * J'ai laissé l'affiche de 1942 de côté.
 
 ex: 3 | L'État prend sa place | 3:revolution-tranquille-a 3:revolution-tranquille-b 3:revolution-tranquille-g 3:duplessisme-e
-fig: 1334 | Le visuel de la campagne libérale de 1962
+fig: 1334 | Le visuel de la campagne libérale de 1962 | Affiche. Un poing serré tient des éclairs. On lit : « Maintenant ou jamais! Maîtres chez nous ».
 texte: La Caisse de dépôt | En 1965, l'État crée la Caisse de dépôt et placement. Elle fait fructifier l'argent des rentes et investit dans des entreprises d'ici.
-texte: L'école avant 1964 | Le Québec n'a plus de ministère de l'Éducation depuis 1875. Le clergé dirige les écoles catholiques, et peu de jeunes francophones terminent le secondaire.
+fig: 1254 | Une classe du collège Villa-Maria, dirigé par des religieuses, vers 1955 | Photo en noir et blanc. Une religieuse en habit noir, vue de dos, fait face à une classe d'une trentaine de jeunes filles en uniforme. Un crucifix est accroché au-dessus du tableau. | Le Québec n'a plus de ministère de l'Éducation depuis 1875. Peu de jeunes francophones terminent le secondaire.
 texte: L'école après le rapport Parent | L'État crée un ministère de l'Éducation (1964), des polyvalentes, des cégeps (1967) et l'Université du Québec (1968).
 texte: Un impôt en 1954 | Duplessis crée un impôt provincial sur le revenu pour défendre l'autonomie du Québec.
 
@@ -836,11 +891,11 @@ q: rediger long
 * J'ai laissé l'impôt de 1954 de côté.
 
 ex: 4 | Le Québec branché sur la planète | 4:mondialisation-b 4:mondialisation-c 4:culture-b 4:culture-c
-texte: L'ALENA, 1994 | Le Canada, les États-Unis et le Mexique éliminent la plupart de leurs droits de douane. Les exportations du Québec augmentent.
+fig: 1364 | Un logo de l'ALENA, l'accord commercial entré en vigueur en 1994 | Dessin. Trois drapeaux n'en forment qu'un seul : celui des États-Unis, celui du Mexique et celui du Canada. | L'accord élimine la plupart des droits de douane entre les trois pays. Les exportations du Québec augmentent.
 texte: Des usines ferment | La fabrication de vêtements, de meubles et de chaussures se déplace vers des pays où les salaires sont plus bas.
 texte: Les plateformes | Les séries et la musique du monde entier arrivent par Netflix, YouTube et Spotify. Le contenu québécois y est difficile à repérer.
 texte: Une convention, 2005 | L'UNESCO adopte une convention pour protéger la diversité culturelle. Le Québec y joue un rôle important.
-texte: Oka, 1990 | Des Mohawks bloquent un chemin pour défendre une pinède et un cimetière.
+fig: 1388 | La crise d'Oka, en 1990 | Carte. Le projet d'agrandissement du golf est coincé entre le territoire de Kanesatake, à l'ouest, et le golf existant, à l'est. Un cimetière mohawk se trouve juste à la limite du projet, près de la route.
 
 q: classer
 Étape 1. Fais ton plan : à quel aspect chaque document sert-il?

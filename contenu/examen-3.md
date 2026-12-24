@@ -1,10 +1,10 @@
 <!-- Mini-examen du chapitre 3. Format : voir tools/generer_examens.py -->
 
-cit: L'électrification des fermes | « De 1945 à 1960, l'Office de l'électrification rurale fait passer de 20% à 98% la proportion des fermes québécoises alimentées en électricité. » | Pierre Louis Lapointe, « L'Office de l'électrification rurale (1945-1964) », dans Xavier Gélinas et Lucia Ferretti (dir.), *Duplessis, son milieu, son époque*, Septentrion, 2010, p. 152-153.
-fig: 1298 | Les Galeries d'Anjou, un centre commercial de l'est de Montréal, 1970
-cit: Le crédit | « L'essor de la consommation est fortement soutenu par la croissance du crédit. Les banques et les caisses populaires, avec leurs énormes réservoirs d'épargne, interviennent de plus en plus dans ce champ d'activité » | Paul-André Linteau, René Durocher, Jean-Claude Robert et François Ricard, *Histoire du Québec contemporain*, tome II, Boréal, 1989, p. 626.
+graph: Fermes du Québec qui ont l'électricité (en %) | 1945=20 | 1960=98 | Pierre Louis Lapointe, « L'Office de l'électrification rurale (1945-1964) », dans Xavier Gélinas et Lucia Ferretti (dir.), *Duplessis, son milieu, son époque*, Septentrion, 2010, p. 152-153.
+fig: 1298 | Les Galeries d'Anjou, un centre commercial de l'est de Montréal, 1970 | Photo aérienne. Un centre commercial entouré d'un immense stationnement, à côté d'un échangeur d'autoroutes.
+fig: 3062 | Ce que possèdent les foyers du Québec, de 1941 à 1961 | Dessins et chiffres. Part des foyers qui possèdent un téléphone : 33 % en 1941 et 84 % en 1960. Une automobile : 19 % en 1941 et 58 % en 1961. Un réfrigérateur : 17 % en 1941 et 93 % en 1961. Une baignoire ou une douche : 49 % en 1941 et 89 % en 1961. Un téléviseur : 10 % en 1953 et 89 % en 1961.
 texte: La femme mariée et la loi | Jusqu'en 1964, une femme mariée ne peut pas signer un contrat ou exercer une profession sans l'accord de son mari. La députée Claire Kirkland-Casgrain présente alors la loi 16. Cette loi met fin à l'incapacité juridique de la femme mariée, qui peut désormais agir en son nom.
-cit: Duplessis et Ottawa | « Maurice Duplessis et l'Union nationale déploient des efforts considérables pour résister à l'assaut centralisateur d'Ottawa. […] À la volonté fédérale de monopoliser les grands impôts directs, le Québec, en effet, oppose un refus catégorique » | Paul-André Linteau, René Durocher, Jean-Claude Robert et François Ricard, *Histoire du Québec contemporain*, tome II, Boréal, 1989, p. 383-385.
+fig: 1244 | Québec et Ottawa face à face, caricature de John Collins, vers 1954 | Caricature en noir et blanc. Deux cow-boys se font face, prêts à dégainer : l'un porte le nom « Ottawa », l'autre le nom « Quebec ». Entre eux, un petit homme vêtu seulement d'un baril s'éponge le front. | Sur l'étui du cow-boy « Québec », on lit *tax guns*, « pistolets à impôts ».
 cit: Le frère Untel, 1960 | « L'État québécois devrait exiger, par loi, le respect de la langue française, comme il exige, par loi, le respect des truites et des orignaux. » | Jean-Paul Desbiens, *Les insolences du frère Untel*, Les Éditions de l'Homme, 1960, p. 20.
 texte: Le gouvernement Trudeau, 1969 | Dans son Livre blanc, le gouvernement fédéral propose d'abolir la Loi sur les Indiens et le statut d'Indien. Selon lui, les Autochtones auraient alors les mêmes droits et les mêmes services que tous les Canadiens.
 texte: Des chefs des Premières Nations, 1970 | Des chefs, comme le Cri Harold Cardinal, rejettent le Livre blanc. Selon eux, le statut protège des droits et des terres reconnus par des traités. L'abolir mènerait à l'assimilation.
@@ -31,9 +31,9 @@ q: docs | 2 | 3 | 3:consommation-c 3:agglomeration-a
 Quels documents parlent de la société de consommation?
 - 1 // Il parle d'un service public et de la modernisation des fermes.
 + 2 // Un centre commercial : on y va en auto pour acheter.
-+ 3 // Le crédit permet d'acheter davantage.
++ 3 // Les foyers s'équipent : auto, réfrigérateur, téléviseur.
 - 4 // Il parle des droits de la femme mariée.
-- 5 // Il parle d'impôts et d'autonomie provinciale.
+- 5 // Il montre un affrontement entre Québec et Ottawa au sujet des impôts.
 - 6 // Il parle de la langue.
 - 7 // Il parle du statut d'Indien.
 - 8 // Il parle du statut d'Indien.
@@ -43,6 +43,7 @@ Explique pourquoi le gouvernement de Duplessis crée un impôt provincial sur le
 = Le gouvernement de Duplessis crée un impôt provincial **parce que :** il veut défendre l'autonomie du Québec et avoir ses propres revenus, alors qu'Ottawa cherche à garder les grands impôts pour lui.
 * 1 | Je parle de l'autonomie provinciale, ou de la résistance à Ottawa.
 * 1 | Je dis que le Québec veut ses propres revenus, ou qu'Ottawa veut garder les grands impôts.
+> Dans la caricature, l'homme au baril représente le contribuable. Coincé entre les deux gouvernements, il n'a plus que son baril sur le dos.
 
 q: choix | 1 | 4 | 3:agglomeration-a 3:regions-b
 Quelle est une **conséquence** de l'étalement urbain?

@@ -695,7 +695,7 @@
 
   const imprimer = document.querySelector(".imprimer");
   imprimer.hidden = false;
-  imprimer.addEventListener("click", function () { window.print(); });
+  imprimer.addEventListener("click", function () { window.imprimerPage(); });
 
   if (m.fini) corriger();
   else avancer();

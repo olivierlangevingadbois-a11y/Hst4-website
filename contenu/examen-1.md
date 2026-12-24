@@ -6,10 +6,10 @@ tab: Population et députés du Canada-Uni en 1861 | Statistique Canada, recense
 | | Canada-Est | Canada-Ouest |
 | Population | 1 111 566 | 1 396 091 |
 | Députés | 65 | 65 |
-texte: Qui choisit les ministres? | En 1841, le gouverneur nommé par Londres choisit lui-même ses ministres. Il n'a pas besoin de l'accord des députés élus. En mars 1848, lord Elgin confie le gouvernement à La Fontaine et à Baldwin. Ces deux chefs réformistes ont la majorité à l'Assemblée.
+fig: 982 | Le gouvernement responsable en 1848 | Schéma. De haut en bas : le Roi, le gouvernement britannique, puis le gouverneur, qui est nommé et qui nomme le Conseil législatif. En bas, la population du Canada-Ouest et celle du Canada-Est élisent chacune 42 députés à la Chambre d'assemblée. Une flèche monte de la Chambre d'assemblée vers le Conseil exécutif, avec ces mots : « Le Conseil exécutif est issu de la majorité de la Chambre. » | Le Conseil exécutif réunit les ministres. Le schéma dit « Roi », mais en 1848, c'est la reine Victoria qui règne.
 cit: À la rivière Rouge, 1869 | « À l'automne 1869, les premiers arpenteurs débarquent à la colonie de la rivière Rouge pour prendre possession des terres agricoles que les Métis ont reçues de la Compagnie [de la Baie d'Hudson] en récompense de leurs services » | Denis Combet et Ismène Toussaint, « Louis Riel, l'inoubliable chef des Métis », *Encyclopédie de l'Amérique française*.
 graph: Chemins de fer dans les colonies britanniques d'Amérique du Nord (en kilomètres) | 1850=106 | 1860=3323 | Statistique Canada, longueurs converties en kilomètres.
-fig: 1028 | Une locomotive du Grand Tronc à Montréal, vers 1860
+fig: 1028 | Une locomotive du Grand Tronc à Montréal, vers 1860 | Photo. Une locomotive à vapeur, avec une grosse cheminée évasée, est arrêtée près d'un bâtiment de pierre.
 texte: La Loi sur les Indiens, 1876 | Cette loi fédérale place les Premières Nations sous la tutelle du gouvernement. L'État décide qui a le statut d'Indien, et un de ses agents surveille chaque réserve. Pour voter, un homme doit renoncer à son statut.
 
 q: ordre | 3 | 1 | 1:economie-coloniale-a 1:economie-coloniale-b 1:aanb-b 1:politique-nationale-b 1:politique-nationale-c
@@ -32,7 +32,7 @@ Quels documents parlent du nombre de députés que chaque population devrait avo
 + 1 // Dorion veut une réforme électorale basée sur la population.
 + 2 // Cartier refuse cette même réforme.
 + 3 // Le tableau compare la population et les sièges des deux sections.
-- 4 // Il parle du choix des ministres, pas du nombre de députés.
+- 4 // Il montre combien de députés sont élus, mais pas combien chaque population devrait en avoir. Il explique surtout d'où viennent les ministres.
 - 5 // Il parle des terres des Métis.
 - 6 // Il parle des transports.
 - 7 // Il parle des transports.
@@ -90,7 +90,7 @@ Tu dois caractériser le Canada de **1867 à 1896**. À quel aspect chaque élé
 
 q: rediger long | 7 | 9 | 1:gouvernement-responsable-a 1:gouvernement-responsable-b 1:gouvernement-responsable-c 1:aanb-c | 1 2 3 4
 Explique comment la vie politique change au Canada entre **1840 et 1867**. Présente un changement dans la façon de choisir le gouvernement et un changement dans l'organisation du pays. Dis pourquoi chacun a lieu.
-= Un premier changement, dans la façon de choisir le gouvernement, **est :** le gouvernement responsable. En 1841, le gouverneur nomme ses ministres sans l'accord des élus. À partir de 1848, les ministres viennent du parti qui a la majorité à l'Assemblée. Ce changement a lieu **parce que :** les réformistes de La Fontaine et de Baldwin s'allient et obtiennent cette majorité. Un deuxième changement, dans l'organisation du pays, **est :** la création d'une fédération. L'Acte d'Union avait réuni deux colonies sous une seule assemblée. En 1867, l'Acte de l'Amérique du Nord britannique partage les pouvoirs entre Ottawa et les provinces. Ce changement a lieu **parce que :** les deux sections ont le même nombre de députés et des intérêts différents, si bien que les gouvernements tombent sans cesse.
+= Un premier changement, dans la façon de choisir le gouvernement, **est :** le gouvernement responsable. En 1841, le gouverneur nomme ses ministres sans l'accord des élus. À partir de 1848, les ministres, réunis au Conseil exécutif, viennent du parti qui a la majorité à la Chambre d'assemblée. Ce changement a lieu **parce que :** les réformistes de La Fontaine et de Baldwin s'allient et obtiennent cette majorité. Un deuxième changement, dans l'organisation du pays, **est :** la création d'une fédération. L'Acte d'Union avait réuni deux colonies sous une seule assemblée. En 1867, l'Acte de l'Amérique du Nord britannique partage les pouvoirs entre Ottawa et les provinces. Ce changement a lieu **parce que :** les deux sections ont le même nombre de députés et des intérêts différents, si bien que les gouvernements tombent sans cesse.
 * 2 | J'explique le gouvernement responsable : les ministres doivent avoir l'appui de la majorité des députés.
 * 1 | Je donne une cause, comme l'alliance des réformistes.
 * 2 | J'explique la fédération : Ottawa et les provinces se partagent les pouvoirs.

@@ -19,8 +19,9 @@ touche plusieurs, ses points vont dans « Plusieurs périodes ».
 
 Le script s'arrête si le total n'est pas le bon (30 ou 60 points), si une des neuf
 opérations manque, si les quatre périodes de l'examen blanc n'ont pas le même
-poids, si les critères ne donnent pas le total de la question ou si une réponse
-modèle ne suit pas la recette de son opération.
+poids, si les critères ne donnent pas le total de la question, si une réponse
+modèle ne suit pas la recette de son opération ou si moins du tiers des documents
+sont visuels (image, carte, graphique, tableau), ou moins du tiers écrits.
 """
 import hashlib
 import os
@@ -29,7 +30,7 @@ import re
 
 from gabarit import PERIODES, RACINE, page
 from generer_revision import PROGRAMME, Revision
-from questions import erreur, lire
+from questions import erreur, lire, verifier_equilibre
 
 CONSIGNES = {
     "choix": "Choisis la bonne réponse.",
@@ -62,6 +63,7 @@ class Examen(Revision):
         self.source = f"examen-{n}.md"
         self.fichier = f"mini-examen-{n}.html"
         self.docs = []
+        self.genres = []
         self.titres = []
         self.questions = []
 
@@ -140,6 +142,10 @@ class Examen(Revision):
 </div>
 </section>"""})
 
+    def figure(self, *champs):
+        """Les images d'un dossier se chargent tout de suite : l'élève peut l'imprimer sans l'avoir parcouru."""
+        return super().figure(*champs).replace(' loading="lazy"', "")
+
     def aide(self, operation):
         return f"Opération suggérée : <strong>{operation}</strong>"
 
@@ -162,6 +168,7 @@ class Examen(Revision):
             if genre not in ("cit", "texte", "fig", "tab", "graph"):
                 erreur(f"examen {self.n} : ligne incomprise, {l}")
             champs, suite = [x.strip() for x in reste.split(" | ")], []
+            self.genres.append(genre)
             while genre == "tab" and i < len(lignes) and lignes[i].startswith("|"):
                 suite.append(lignes[i])
                 i += 1
@@ -173,6 +180,7 @@ class Examen(Revision):
             erreur(f"examen {self.n} : {sum(q['points'] for q in self.questions)} points au lieu de {self.total}")
         if {q["oi"] for q in self.questions} != set(OPERATIONS):
             erreur(f"examen {self.n} : une opération manque")
+        self.equilibre = verifier_equilibre(f"examen {self.n}", self.genres)
 
     # ---------- rendu ----------
     def rendre(self):
@@ -199,6 +207,7 @@ class Examen(Revision):
         # la période n'entre pas dans la version : elle ne change rien aux réponses déjà données
         version = hashlib.md5(re.sub(r' data-periode="\d"', "", corps).encode()).hexdigest()[:8]
         numeros = "".join(f'<li><a href="#q{k}" aria-label="Question {k}">{k}</a></li>' for k in range(1, len(self.questions) + 1))
+        resumes = '<p class="note-docs">Les textes sans source sont des résumés rédigés pour ce site.</p>' if "texte" in self.genres else ""
         noms = " ".join(f'data-oi-{k}="{self.attribut(v["titre"])}"' for k, v in OPERATIONS.items())
         return f"""  <div class="entete-periode">
     <div class="contenu">
@@ -210,8 +219,10 @@ class Examen(Revision):
   <main id="contenu-principal" class="layout-examen lecture" data-examen="{self.n}" data-version="{version}" {donnees} {noms}>
     <aside class="dossier-examen" id="dossier" aria-label="Dossier documentaire" tabindex="-1">
       <details open><summary>Dossier documentaire</summary>
+<div class="docs-dossier">
 {chr(10).join(self.docs)}
-      <p class="note-docs">Les textes sans source sont des résumés rédigés pour ce site.</p></details>
+</div>
+      {resumes}</details>
     </aside>
 
     <div class="questions-examen">
@@ -243,10 +254,10 @@ class ExamenBlanc(Examen):
         self.source = "examen-blanc.md"
         self.fichier = "examen-blanc.html"
 
-    def figure(self, ident, legende, numero=""):
+    def figure(self, *champs):
         n, self.n = self.n, ""  # une image de n'importe quelle période convient
         try:
-            return super().figure(ident, legende, numero)
+            return super().figure(*champs)
         finally:
             self.n = n
 
@@ -303,7 +314,7 @@ def generer():
         e.charger()
         with open(os.path.join(RACINE, "pages", e.fichier), "w", encoding="utf-8") as f:
             f.write(e.rendre())
-        print(f"{e.fichier} : {len(e.questions)} questions, {e.total} points, {len(e.docs)} documents")
+        print(f"{e.fichier} : {len(e.questions)} questions, {e.total} points, {e.equilibre}")
     return {"questions": len(e.questions), "documents": len(e.docs)}
 
 

@@ -8,13 +8,16 @@ Format du contenu
   ex: 2 | Titre | 2:guerre-1-c      exercice : période, titre, passages à relire
   cit: Titre | « … » | Source       citation; elle doit se trouver mot pour mot dans la banque
   texte: Titre | …                  résumé rédigé pour le site
-  fig: 1206 | Légende               image de la banque
+  fig: 1206 | Légende | Ce qu'on voit | Note
+                                    image de la banque; la description sert à qui ne voit pas
+                                    l'image, et la note (facultative) s'affiche sous le titre
   tab: Titre                        tableau (lignes suivantes : | … |)
   graph: Titre | an=valeur | … | Source
   q: type                           question (voir tools/questions.py); « q: rediger long »
 
 Le script s'arrête si une citation ne correspond pas à la banque, si un passage
-à relire n'existe pas ou si une réponse modèle ne respecte pas sa propre recette.
+à relire n'existe pas, si une réponse modèle ne respecte pas sa propre recette ou
+si moins du tiers des documents sont visuels, ou moins du tiers écrits.
 """
 import json
 import os
@@ -22,7 +25,7 @@ import re
 from collections import Counter
 
 from gabarit import PERIODES, RACINE, esc, page
-from questions import BANQUE, Redacteur, erreur, lire, normaliser
+from questions import BANQUE, Redacteur, erreur, lire, normaliser, verifier_equilibre
 
 PROGRAMME = json.loads(lire("data", "programme.json"))
 CARTES = json.loads(lire("data", "cartes.json"))
@@ -196,6 +199,7 @@ class Revision(Redacteur):
                     erreur(f"ligne incomprise : {l}")
                 ex["docs"].append((genre, champs, suite))
                 ex["titres"].append(champs[1] if genre == "fig" else champs[0])
+        self.equilibre = verifier_equilibre("révision", [d[0] for a in self.ateliers for e in a["ex"] for d in e["docs"]])
         for a in self.ateliers:
             for e in a["ex"]:
                 e["docs"] = self.documents(e)
@@ -220,7 +224,7 @@ class Revision(Redacteur):
         if genre == "texte":
             return f'<div class="doc-texte">{numero}<span class="doc-titre">{self.ligne(champs[0])}</span><p>{self.ligne(champs[1])}</p></div>'
         if genre == "fig":
-            return self.figure(champs[0], champs[1], numero)
+            return self.figure(champs[0], champs[1], numero, *champs[2:4])
         if genre == "tab":
             source = f'<p class="source">{self.ligne(champs[1])}</p>' if len(champs) > 1 else ""
             return self.tableau(champs[0], suite, numero).replace("</table></div>", f"</table>{source}</div>")
@@ -309,7 +313,7 @@ class Revision(Redacteur):
   </main>"""
         description = (f"{nb_ex} exercices sur les neuf opérations intellectuelles d’histoire de 4e secondaire : "
                        "documents, cartes, chaînes de causalité et réponses à écrire.")
-        print(f"revision.html : {nb_ex} exercices, {nb_q} questions " + str(dict(self.compte)))
+        print(f"revision.html : {nb_ex} exercices, {nb_q} questions, {self.equilibre} " + str(dict(self.compte)))
         return page("Révision par opérations intellectuelles | Histoire, 4e secondaire", description, html,
                     actif="revision", scripts=("main.js", "questions.js", "revision.js"))
 
