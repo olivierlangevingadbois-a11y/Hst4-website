@@ -981,6 +981,34 @@ thead td { border-bottom: 2px solid var(--nuit); }
 .bilan .note { white-space: nowrap; font-weight: 700; font-variant-numeric: tabular-nums; }
 .bilan .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.2rem; margin-top: 1.1rem; }
 .resultat-examen { color: var(--ardoise); }
+.nom-eleve { display: none; }
+
+/* ---------- Examen blanc : chronomètre et deux rangées de numéros ---------- */
+.choix-temps { border: 0; min-width: 0; margin: 1rem 0 0; padding: 0.8rem 1rem 1rem; background: var(--bleu-pale); border-radius: var(--rayon); }
+.choix-temps[hidden], .chrono[hidden] { display: none; }
+.choix-temps legend { float: left; width: 100%; padding: 0; font-weight: 700; }
+.choix-temps legend + * { clear: both; }
+.choix-temps label { display: flex; align-items: center; gap: 0.6rem; padding: 0.25rem 0; cursor: pointer; }
+.choix-temps input { width: 1.15rem; height: 1.15rem; margin: 0; flex: none; accent-color: var(--nuit); }
+.choix-temps .btn-petit { margin-top: 0.5rem; }
+.choix-temps p { font-size: 1rem; color: var(--ardoise); margin-top: 0.6rem; }
+.barre-examen { position: sticky; top: var(--haut-frise); z-index: 20; background: #fff; padding: 0.6rem 0; margin-top: 0.8rem; }
+.barre-examen .numeros.actif { position: static; padding: 0; margin: 0; }
+.barre-examen .numeros ol { display: grid; grid-template-columns: repeat(10, minmax(0, 2.6rem)); gap: 0.3rem; }
+.barre-examen .numeros a { width: auto; height: 1.9rem; }
+.chrono { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.6rem; padding-bottom: 0.5rem; }
+.chrono-temps { font-family: var(--titre); font-weight: 600; font-size: 1.4rem; line-height: 1; color: var(--nuit); font-variant-numeric: tabular-nums; }
+.chrono[data-etat="bientot"] .chrono-temps { color: var(--ocre-texte); }
+.chrono[data-etat="fini"] .chrono-temps { color: var(--brique); }
+.chrono .btn-petit { margin-left: auto; padding-block: 0.15rem; }
+.chrono-avis:not(:empty) { font-size: 1rem; padding-bottom: 0.5rem; }
+.blanc .q-exam.verif { scroll-margin-top: var(--haut-barre, 6rem); }
+.barre-examen + .q-exam.verif { margin-top: 1rem; }
+.apres-correction, .corrige-ouvert .avant-correction { display: none; }
+.corrige-ouvert .apres-correction { display: inline; }
+.vers-blanc { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.2rem; margin: 1.2rem 0 3rem; }
+.vers-blanc p { flex: 1 1 20rem; }
+.vers-blanc .resultat-examen { display: block; font-size: 0.95rem; }
 .vers-examen { margin-top: 0.5rem; font-size: 1rem; line-height: 1.35; }
 .vers-examen .resultat-examen { display: block; font-size: 0.95rem; }
 
@@ -1187,6 +1215,12 @@ thead td { border-bottom: 2px solid var(--nuit); }
   .dossier-examen .doc { box-shadow: none !important; break-inside: avoid; }
   .doc .document img { max-height: 6cm; }
   .questions-examen { break-before: page; }
+  .nom-eleve { display: flex; gap: 0.3cm; margin-block: 0.4cm 0.6cm; }
+  .q-exam[data-type="ordre"] .consigne { font-size: 0; }
+  .q-exam[data-type="ordre"] .consigne::after { content: "Numérote les événements, du plus ancien au plus récent."; font-size: 0.95rem; }
+  .nom-eleve span { flex: 1; border-bottom: 1px solid #000; }
+  .nom-eleve span:not(:first-child) { flex: 0 0 2cm; }
+  .blanc main:not(.corrige-ouvert) .voir-recette, .barre-examen { display: none; }
   .consignes-examen, .numeros, .fin-examen, .voir-recette > :not(summary), .bilan .actions, .relire-liens, .a-consulter + .consigne { display: none !important; }
   .corrige-ouvert .corrige { display: block !important; }
   .q-exam.verif { break-inside: avoid; border: 0; border-top: 1.5pt solid #000; margin-top: 0.6cm; }
